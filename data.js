@@ -1,6 +1,6 @@
 window.ATLASDATA={
- "updated": "2026-11-26",
- "generated": "2026-11-27T10:44:07Z",
+ "updated": "2026-11-30",
+ "generated": "2026-11-30T08:05:05Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -2236,13 +2236,13 @@ window.ATLASDATA={
      "field": "venue"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-11-30",
    "id": "big-5-global-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -2440,13 +2440,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-11-30",
    "id": "geoworld-future-fm-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -2533,13 +2533,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-11-30",
    "id": "hvacr-world-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -3628,13 +3628,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": "2026-11-23",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Friends House, 173-177, Euston Road, St Pancras, London Borough of Camden, Greater London, England, WC1H 0AN, United Kingdom (query: Friends House, 173 Euston Road, London).",
    "source_accessed_at": "2026-11-23T18:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-11-30",
    "id": "ae-global-summit-2026",
    "also_categories": [],
    "price_eur_min": 52.2,
@@ -6198,13 +6198,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: مركز إكسبو الشارقة, شارع التعاون, الخان, مدينة الشارقة, الشارقة, الإمارات العربية المتحدة (query: Expo Centre Sharjah, Sharjah, United Arab Emirates). Pin is the official venue (Expo Centre Sharjah).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-11-30",
    "id": "hive-furniture-show-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -122764,6 +122764,64 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-spring-io-2027",
+   "slug": "spring-io-2027",
+   "name": "Spring I/O 2027",
+   "website_url": "https://springio.net/",
+   "start_date": "2027-04-28",
+   "end_date": "2027-04-30",
+   "city": "Valencia",
+   "country": "Spain",
+   "region": "europe",
+   "venue": "Palau de Congressos de València",
+   "industry": "Tech",
+   "format": "In-person",
+   "organizer": "Spring I/O",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://springio.net/",
+   "last_scraped_at": "2026-11-30T09:30:00+01:00",
+   "notes": "Workshops 28 Apr; conference 29–30 Apr 2027. Moves from Barcelona to Valencia (Palau de Congressos) per the official site.",
+   "lat": 39.4961994,
+   "lng": -0.4020571,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "Spring",
+    "Java",
+    "software development"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://springio.net/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-30 (query: Palau de Congressos de València).",
+   "source_accessed_at": "2026-11-30T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-30",
+   "id": "spring-io-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
+  },
+  {
    "event_id": "GCE-ju-education-digital-ai-conference-2027",
    "slug": "ju-education-digital-ai-conference-2027",
    "name": "University of Jordan Educational Sciences Conference 2027: Teaching and Learning in the Era of Digital Transformation and AI",
@@ -140324,6 +140382,11 @@ window.ATLASDATA={
     {
      "label": "Official",
      "url": "https://jprime.dev/tickets",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://jprime.io/",
      "field": "official"
     }
    ],
@@ -210967,6 +211030,145 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-edinburgh-international-2027",
+   "slug": "edinburgh-international-2027",
+   "name": "Edinburgh International Festival 2027",
+   "website_url": "https://www.eif.co.uk/",
+   "start_date": "2027-08-06",
+   "end_date": "2027-09-04",
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "region": "europe",
+   "venue": null,
+   "industry": "Arts",
+   "format": "In-person",
+   "organizer": "Edinburgh International Festival",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.eif.co.uk/",
+   "last_scraped_at": "2026-11-30T09:30:00+01:00",
+   "notes": "Official site mentions several 2027 performance dates but did not clearly state a single festival-wide start and end in the fetched HTML. Dates left blank pending a clear official festival window.",
+   "lat": 55.9533456,
+   "lng": -3.1883749,
+   "precise": false,
+   "category": "arts",
+   "topics": [
+    "performing arts",
+    "classical music",
+    "theatre"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-2-t.jpg",
+     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/First-Night-at-The-Hub-11.08.26-c-Tommy-Ga-Ken-Wan-4-2.jpg?w=760&h=460&q=100&auto=format&fit=crop&dm=1795099867&s=92daa97f5823ffb15574a47ce1cef77e",
+     "page": "https://www.eif.co.uk/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-3-t.jpg",
+     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/2026/Alan-and-Ewan-McGregor.jpeg?w=600&h=360&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5178&fp-y=0.4673&dm=1795003807&s=f7a13ed36cd2f7537d34f5f8bf4f94a1",
+     "page": "https://www.eif.co.uk/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-4-t.jpg",
+     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/2026/2026-Festival-photography/Together-We-Rise-09.08.2026-c-Tommy-Ga-Ken-Wan-1.jpg?w=600&h=360&q=100&auto=format&fit=crop&dm=1788177220&s=892f14b66814fa906ae7ed5cdcac4773",
+     "page": "https://www.eif.co.uk/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-5-t.jpg",
+     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/About-us/Home-page/Scottish-Ballet-Calton-Hill_2019_Ryan-Buchanan_1400x933.jpg?w=1920&h=480&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.7221&fp-y=0.4179&dm=1703086633&s=b2143aa5b9ff9adb01849fa146eb510f",
+     "page": "https://www.eif.co.uk/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-6-t.jpg",
+     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/2027/2027-Event-Images/SB_2026-11-17-172653_ttrf.jpeg?w=1920&h=576&q=100&auto=format&fit=crop&dm=1794936413&s=67bda0b7c7f640594dc7134da8e28916",
+     "page": "https://www.eif.co.uk/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.eif.co.uk/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: City of Edinburgh, Alba / Scotland, United Kingdom (query: Edinburgh, United Kingdom).",
+   "source_accessed_at": "2026-11-30T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-30",
+   "id": "edinburgh-international-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "x",
+     "url": "https://x.com/edintfest",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.eif.co.uk/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/EdintFest",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.eif.co.uk/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/edintfest",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.eif.co.uk/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/edinburghintfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.eif.co.uk/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/edintfest",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.eif.co.uk/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-festival-dranouter-2027",
    "slug": "festival-dranouter-2027",
    "name": "Festival Dranouter 2027",
@@ -247396,6 +247598,138 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.worldbank.org/en/meetings/splash/about",
      "accessed_at": "2026-11-24T14:20:30+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-san-sebastian-gastronomika-2027",
+   "slug": "san-sebastian-gastronomika-2027",
+   "name": "San Sebastian Gastronomika 2027",
+   "website_url": "https://www.sansebastiangastronomika.com/",
+   "start_date": "2027-10-04",
+   "end_date": "2027-10-06",
+   "city": "San Sebastián",
+   "country": "Spain",
+   "region": "europe",
+   "venue": null,
+   "industry": "Food",
+   "format": "In-person",
+   "organizer": "San Sebastian Gastronomika",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.sansebastiangastronomika.com/",
+   "last_scraped_at": "2026-11-30T09:30:00+01:00",
+   "notes": "Official site still presented the 5–7 October 2026 edition when fetched. No official 2027 dates were published.",
+   "lat": 43.3224219,
+   "lng": -1.9838889,
+   "precise": false,
+   "category": "food",
+   "topics": [
+    "gastronomy",
+    "congress"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-1-t.jpg",
+     "orig": "https://www.sansebastiangastronomika.com/Content/2026/img/bg/s1.webp",
+     "page": "https://www.sansebastiangastronomika.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-2-t.jpg",
+     "orig": "https://www.sansebastiangastronomika.com/Content/2026/img/bg/s2.webp",
+     "page": "https://www.sansebastiangastronomika.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-3-t.jpg",
+     "orig": "https://www.sansebastiangastronomika.com/Content/2026/img/bg/s3.webp",
+     "page": "https://www.sansebastiangastronomika.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-4-t.jpg",
+     "orig": "https://www.sansebastiangastronomika.com/media/588ee47c-5ac7-4185-92b3-2f613d825bcb.jpg",
+     "page": "https://www.sansebastiangastronomika.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-5-t.jpg",
+     "orig": "https://www.sansebastiangastronomika.com/media/983584ec-d6ce-47c3-a893-33f7637b9499.jpg",
+     "page": "https://www.sansebastiangastronomika.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-6-t.jpg",
+     "orig": "https://www.sansebastiangastronomika.com/media/ccaf4f3a-875d-46ee-8fd6-2c8f139f33d1.jpg",
+     "page": "https://www.sansebastiangastronomika.com/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.sansebastiangastronomika.com/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Donostia / San Sebastián, Gipuzkoa, Euskadi, España (query: San Sebastián, Spain).",
+   "source_accessed_at": "2026-11-30T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-30",
+   "id": "san-sebastian-gastronomika-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/ssgastronomika",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sansebastiangastronomika.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/ssgastronomika",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sansebastiangastronomika.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/SanSebastianGastronomika",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sansebastiangastronomika.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -291196,145 +291530,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-edinburgh-international-2027",
-   "slug": "edinburgh-international-2027",
-   "name": "Edinburgh International Festival 2027",
-   "website_url": "https://www.eif.co.uk/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "region": "europe",
-   "venue": null,
-   "industry": "Arts",
-   "format": "In-person",
-   "organizer": "Edinburgh International Festival",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.eif.co.uk/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official site mentions several 2027 performance dates but did not clearly state a single festival-wide start and end in the fetched HTML. Dates left blank pending a clear official festival window.",
-   "lat": 55.9533456,
-   "lng": -3.1883749,
-   "precise": false,
-   "category": "arts",
-   "topics": [
-    "performing arts",
-    "classical music",
-    "theatre"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-2-t.jpg",
-     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/First-Night-at-The-Hub-11.08.26-c-Tommy-Ga-Ken-Wan-4-2.jpg?w=760&h=460&q=100&auto=format&fit=crop&dm=1795099867&s=92daa97f5823ffb15574a47ce1cef77e",
-     "page": "https://www.eif.co.uk/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-3-t.jpg",
-     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/2026/Alan-and-Ewan-McGregor.jpeg?w=600&h=360&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.5178&fp-y=0.4673&dm=1795003807&s=f7a13ed36cd2f7537d34f5f8bf4f94a1",
-     "page": "https://www.eif.co.uk/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-4-t.jpg",
-     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/2026/2026-Festival-photography/Together-We-Rise-09.08.2026-c-Tommy-Ga-Ken-Wan-1.jpg?w=600&h=360&q=100&auto=format&fit=crop&dm=1788177220&s=892f14b66814fa906ae7ed5cdcac4773",
-     "page": "https://www.eif.co.uk/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-5-t.jpg",
-     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/About-us/Home-page/Scottish-Ballet-Calton-Hill_2019_Ryan-Buchanan_1400x933.jpg?w=1920&h=480&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.7221&fp-y=0.4179&dm=1703086633&s=b2143aa5b9ff9adb01849fa146eb510f",
-     "page": "https://www.eif.co.uk/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/edinburgh-international-2027-6-t.jpg",
-     "orig": "https://edinburgh-festival.transforms.svdcdn.com/production/Images/2027/2027-Event-Images/SB_2026-11-17-172653_ttrf.jpeg?w=1920&h=576&q=100&auto=format&fit=crop&dm=1794936413&s=67bda0b7c7f640594dc7134da8e28916",
-     "page": "https://www.eif.co.uk/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.eif.co.uk/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: City of Edinburgh, Alba / Scotland, United Kingdom (query: Edinburgh, United Kingdom).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "edinburgh-international-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "x",
-     "url": "https://x.com/edintfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.eif.co.uk/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/EdintFest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.eif.co.uk/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/edintfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.eif.co.uk/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/edinburghintfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.eif.co.uk/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/edintfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.eif.co.uk/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-el-gouna-film-festival-2027",
    "slug": "el-gouna-film-festival-2027",
    "name": "El Gouna Film Festival 2027",
@@ -318040,138 +318235,6 @@ window.ATLASDATA={
      "url": "https://x.com/sanferminlive",
      "verified_via": "official_site_checked",
      "source_url": "https://www.sanfermin.com/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-san-sebastian-gastronomika-2027",
-   "slug": "san-sebastian-gastronomika-2027",
-   "name": "San Sebastian Gastronomika 2027",
-   "website_url": "https://www.sansebastiangastronomika.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "San Sebastián",
-   "country": "Spain",
-   "region": "europe",
-   "venue": null,
-   "industry": "Food",
-   "format": "In-person",
-   "organizer": "San Sebastian Gastronomika",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.sansebastiangastronomika.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official site still presented the 5–7 October 2026 edition when fetched. No official 2027 dates were published.",
-   "lat": 43.3224219,
-   "lng": -1.9838889,
-   "precise": false,
-   "category": "food",
-   "topics": [
-    "gastronomy",
-    "congress"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-1-t.jpg",
-     "orig": "https://www.sansebastiangastronomika.com/Content/2026/img/bg/s1.webp",
-     "page": "https://www.sansebastiangastronomika.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-2-t.jpg",
-     "orig": "https://www.sansebastiangastronomika.com/Content/2026/img/bg/s2.webp",
-     "page": "https://www.sansebastiangastronomika.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-3-t.jpg",
-     "orig": "https://www.sansebastiangastronomika.com/Content/2026/img/bg/s3.webp",
-     "page": "https://www.sansebastiangastronomika.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-4-t.jpg",
-     "orig": "https://www.sansebastiangastronomika.com/media/588ee47c-5ac7-4185-92b3-2f613d825bcb.jpg",
-     "page": "https://www.sansebastiangastronomika.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-5-t.jpg",
-     "orig": "https://www.sansebastiangastronomika.com/media/983584ec-d6ce-47c3-a893-33f7637b9499.jpg",
-     "page": "https://www.sansebastiangastronomika.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-sebastian-gastronomika-2027-6-t.jpg",
-     "orig": "https://www.sansebastiangastronomika.com/media/ccaf4f3a-875d-46ee-8fd6-2c8f139f33d1.jpg",
-     "page": "https://www.sansebastiangastronomika.com/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.sansebastiangastronomika.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Donostia / San Sebastián, Gipuzkoa, Euskadi, España (query: San Sebastián, Spain).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "san-sebastian-gastronomika-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/ssgastronomika",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sansebastiangastronomika.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/ssgastronomika",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sansebastiangastronomika.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/SanSebastianGastronomika",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sansebastiangastronomika.com/",
      "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
@@ -429660,15 +429723,15 @@ window.ATLASDATA={
  ],
  "sourceMissing": [],
  "counts": {
-  "conference": 1390,
+  "conference": 1391,
   "festival": 1531,
   "sports": 203,
-  "dated": 2562,
-  "dates_tba": 559,
+  "dated": 2565,
+  "dates_tba": 557,
   "postponed": 3,
-  "duplicates_merged": 269,
+  "duplicates_merged": 270,
   "regions": {
-   "europe": 1353,
+   "europe": 1354,
    "asia": 541,
    "middle_east": 157,
    "africa": 180,
@@ -429680,7 +429743,7 @@ window.ATLASDATA={
   "expo": 191,
   "hotels": 1087,
   "venues": 577,
-  "europe": 1353,
+  "europe": 1354,
   "asia": 541,
   "middle_east": 157,
   "africa": 180,
