@@ -1,6 +1,6 @@
 window.ATLASDATA={
- "updated": "2026-12-03",
- "generated": "2026-12-03T08:08:11Z",
+ "updated": "2026-12-07",
+ "generated": "2026-12-07T08:05:18Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -12690,13 +12690,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "13th-evolving-practice-of-ophthalmology-middle-east-conference-epomec-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -13418,13 +13418,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "jewellery-and-bride-arabia-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -58165,6 +58165,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.koeln.de/karneval/rosenmontagszug-koeln/",
      "field": "official"
+    },
+    {
+     "label": "Official city",
+     "url": "https://www.stadt-koeln.de/artikel/08212/index.html",
+     "field": "official city"
     }
    ],
    "status": "upcoming",
@@ -80554,6 +80559,70 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:42:07+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-codemotion-rome-2027",
+   "slug": "codemotion-rome-2027",
+   "name": "Codemotion Rome 2027",
+   "website_url": "https://conferences.codemotion.com/roma/",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-12",
+   "city": "Rome",
+   "country": "Italy",
+   "region": "europe",
+   "venue": "Auditorium Parco della Musica Ennio Morricone",
+   "industry": "Technology",
+   "format": "In-person",
+   "organizer": "Codemotion S.p.A.",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": "Official page shows several overlapping ticket widgets with conflicting figures (stale and current); no single current price recorded.",
+   "ticket_url": "https://conferences.codemotion.com/roma/",
+   "price_source_url": "https://conferences.codemotion.com/roma/",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://conferences.codemotion.com/roma/",
+   "last_scraped_at": "2026-12-07T09:30:00+01:00",
+   "notes": "Official site header: 12 March 2027, Auditorium Parco della Musica, Rome. Sessionize call for speakers confirms event date 12 Mar 2027 and venue.",
+   "lat": 41.9291929,
+   "lng": 12.4751281,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "AI",
+    "software development",
+    "cloud",
+    "DevOps"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://conferences.codemotion.com/roma/",
+     "field": "official"
+    },
+    {
+     "label": "Official call for speakers",
+     "url": "https://sessionize.com/codemotion-roma-2027/",
+     "field": "official call for speakers"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": "2026-12-07",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Auditorium Parco della Musica Ennio Morricone, 30, Viale Pietro de Coubertin, Parioli, Municipio Roma II, Roma, Roma Capitale, Lazio, 00196, Italia (query: Parco della Musica, Roma).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "codemotion-rome-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": true,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-la-mole-supercon-2027",
@@ -130608,6 +130677,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.labiennale.org/en/news/save-dates-2027",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.labiennale.org/en/architecture/2027",
+     "field": "official"
     }
    ],
    "status": "upcoming",
@@ -140956,6 +141030,149 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.festivals.mt/festghana",
      "accessed_at": "2026-11-24T14:56:06+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-glyndebourne-2027",
+   "slug": "glyndebourne-2027",
+   "name": "Glyndebourne Festival 2027",
+   "website_url": "https://www.glyndebourne.com/",
+   "start_date": "2027-05-20",
+   "end_date": "2027-08-29",
+   "city": "Lewes",
+   "country": "United Kingdom",
+   "region": "europe",
+   "venue": "Glyndebourne, Lewes",
+   "industry": "Arts",
+   "format": "In-person",
+   "organizer": "Glyndebourne",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.glyndebourne.com/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official announcement: Festival 2027 runs 20 May - 29 August 2027.",
+   "lat": 50.8777566,
+   "lng": 0.0635412,
+   "precise": true,
+   "category": "arts",
+   "topics": [
+    "opera"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-1-t.jpg",
+     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2019/01/28174449/House-2-Lucy-E-1-e1548844584601.jpg?auto=format&q=75",
+     "page": "https://www.glyndebourne.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-2-t.jpg",
+     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2024/05/22143654/picnic-green-3-800x589.jpg?auto=format&fit=crop&h=800&q=75&w=800",
+     "page": "https://www.glyndebourne.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-3-t.jpg",
+     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2018/08/28173801/161012_0418-butterfly-adj-800x800.jpg?auto=format&fit=crop&h=800&q=75&w=800",
+     "page": "https://www.glyndebourne.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-4-t.jpg",
+     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2022/02/22171620/D3S6651-scaled-hp-800x800.jpg?auto=format&fit=crop&h=800&q=75&w=800",
+     "page": "https://www.glyndebourne.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-5-t.jpg",
+     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2026/08/27125549/A26-homepage-banner-left.jpg?auto=format&fit=crop&h=656&q=75&w=1920",
+     "page": "https://www.glyndebourne.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-6-t.jpg",
+     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2026/08/27125559/MBR-homepage-banner-middle.jpg?auto=format&fit=crop&h=656&q=75&w=1920",
+     "page": "https://www.glyndebourne.com/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.glyndebourne.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.glyndebourne.com/festival/festival-2027-announcement/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Glyndebourne, New Road, Glyndeside Cottages, Glynde, Ringmer, Lewes, East Sussex, England, BN8 5UU, United Kingdom (query: Glyndebourne, Lewes, United Kingdom).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "glyndebourne-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "x",
+     "url": "https://x.com/glyndebourne",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.glyndebourne.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "http://www.youtube.com/user/Glyndebourne",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.glyndebourne.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/glyndebourne",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.glyndebourne.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/glyndebourne",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.glyndebourne.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -162225,10 +162442,10 @@ window.ATLASDATA={
    "expected_attendance": null,
    "ticket_price_min": null,
    "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
+   "currency": "EUR",
+   "ticket_price_text": "Festivalpass from EUR 279.99 incl. camping/parking/waste; VIP Festivalpass EUR 489.99 (via oeticket, official ticket page).",
+   "ticket_url": "https://www.novarock.at/tickets/",
+   "price_source_url": "https://www.novarock.at/tickets/",
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
@@ -162268,6 +162485,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.novarock.at/news/2-line-up-phase/",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.novarock.at/news/erste-acts-fuer-2027/",
+     "field": "official"
     }
    ],
    "status": "upcoming",
@@ -162278,7 +162500,7 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": null,
+   "price_checked_at": "2026-12-07",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Pannonia Fields II, Katastralgemeinde Nickelsdorf, Nickelsdorf, Bezirk Neusiedl am See, Burgenland, 2425, Österreich (query: Pannonia Fields, Nickelsdorf, Nickelsdorf, Austria).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
@@ -175365,7 +175587,7 @@ window.ATLASDATA={
    "city": "Biddinghuizen",
    "country": "Netherlands",
    "region": "europe",
-   "venue": null,
+   "venue": "Holy Grounds, Spijkweg 30, Biddinghuizen",
    "industry": "Music",
    "format": "In-person",
    "organizer": "Q-dance",
@@ -175380,11 +175602,11 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://defqon1.com/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed). Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
-   "lat": 52.4552216,
-   "lng": 5.6921598,
-   "precise": false,
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official Q-dance FAQ: 24-27 June 2027 at the Holy Grounds. Official page says 2027 tickets are sold out (waiting list open).",
+   "lat": 52.4411108,
+   "lng": 5.760744,
+   "precise": true,
    "category": "music",
    "topics": [
     "hardstyle",
@@ -175445,27 +175667,37 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://defqon1.com/",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.q-dance.com/l/defqon1-2027-faq",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.q-dance.com/l/defqon1-2027",
+     "field": "official"
     }
    ],
    "status": "upcoming",
    "kind": "festival",
-   "rank": 3,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Biddinghuizen, Dronten, Flevoland, Nederland (query: Biddinghuizen, Netherlands).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: 30, Spijkweg, Biddinghuizen, Dronten, Flevoland, Nederland, 8256 RJ, Nederland (query: Spijkweg 30, Biddinghuizen, Netherlands).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-07",
    "id": "defqon1-2027",
    "also_categories": [],
    "price_eur_min": null,
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
+   "rank": 3,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "socials": [
     {
      "platform": "youtube",
@@ -181501,6 +181733,171 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-exit-2027",
+   "slug": "exit-2027",
+   "name": "EXIT Festival 2027",
+   "website_url": "https://www.exitfest.org/",
+   "start_date": "2027-07-01",
+   "end_date": "2027-07-04",
+   "city": "Novi Sad",
+   "country": "Serbia",
+   "region": "europe",
+   "venue": "Petrovaradin Fortress, Novi Sad",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "EXIT Festival",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.exitfest.org/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "EXIT announced on its official Instagram on 16 Nov 2026 that EXIT 2027 is 1-4 July 2027 at Petrovaradin Fortress (1 July free for students from Serbia; tickets for 2-4 July not yet on sale; presented as a prelude to a full return in 2028). The official exitfest.org page carries the \"EXIT 2027 – dogodine na tvrđavi\" headline; the dates were read from press quoting the organiser post.",
+   "lat": 45.2521551,
+   "lng": 19.8638279,
+   "precise": true,
+   "category": "music",
+   "topics": [
+    "electronic",
+    "rock",
+    "multi-genre"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-2-t.jpg",
+     "orig": "https://www.exitfest.org/wp-content/uploads/2026/10/exit-is-coming-home-750x422.jpg",
+     "page": "https://www.exitfest.org/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-3-t.jpg",
+     "orig": "https://www.exitfest.org/wp-content/uploads/2026/10/Naslovna-750x500.jpg",
+     "page": "https://www.exitfest.org/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-4-t.jpg",
+     "orig": "https://www.exitfest.org/wp-content/uploads/2026/10/gala-exit-festival-750x422.jpg",
+     "page": "https://www.exitfest.org/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.exitfest.org/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.exitfest.org/exit-2027",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.exitfest.org/en",
+     "field": "official"
+    },
+    {
+     "label": "Press (quotes organiser announcement of 16 Nov 2026)",
+     "url": "https://www.rtv.rs/sr_ci/vojvodina/novi-sad/exit-se-vraca-u-novi-sad-poznati-datumi-povratak-legendarnih-bina-i-besplatan-ulaz-za-studente-1.-jula!_1759188.html",
+     "field": "press (quotes organiser announcement of 16 Nov 2026)"
+    },
+    {
+     "label": "Press",
+     "url": "https://www.b92.net/kultura/aktuelno/285625/exit-se-vraca-na-petrovaradinsku-tvrdjavu-2027-godine-poznati-datumi-vracaju-se-dance-arena-i-no-sleep-stejdz/vest",
+     "field": "press"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.exitfest.org/en/next-year-at-the-fortress-exit-is-coming-home",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Петроварадинска тврђава, Прерадовићева, Подграђе, Стари Мајур, МЗ Петроварадин, Петроварадин, Град Нови Сад, Јужнобачки управни округ, Војводина, 21131, Србија (query: Petrovaradin Fortress, Novi Sad, Serbia).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "exit-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 3,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/exit.festival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/exitfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/user/EXITFestivalTV",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/exitfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@exit_festival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "discord",
+     "url": "https://discord.com/invite/exit-nft-collections",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/exit-festival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.exitfest.org/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-aix-en-provence-2027",
    "slug": "aix-en-provence-2027",
    "name": "Festival d'Aix-en-Provence 2027",
@@ -182860,6 +183257,130 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.beatsforlove.cz/",
      "accessed_at": "2026-11-24T15:04:37+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-copenhagen-jazz-2027",
+   "slug": "copenhagen-jazz-2027",
+   "name": "Copenhagen Jazz Festival 2027",
+   "website_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+   "start_date": "2027-07-02",
+   "end_date": "2027-07-11",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "region": "europe",
+   "venue": null,
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Copenhagen Jazz Festival",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+   "last_scraped_at": "2026-11-24T04:00:00+01:00",
+   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
+   "lat": 55.6867243,
+   "lng": 12.5700724,
+   "precise": false,
+   "category": "music",
+   "topics": [
+    "jazz"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-1-t.jpg",
+     "orig": "https://jazz.dk/wp-content/uploads/2026/09/481342325_1139907227834689_6495415897231980810_n-3-1-1466x942.jpg",
+     "page": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-4-t.jpg",
+     "orig": "https://jazz.dk/wp-content/uploads/2026/09/481342325_1139907227834689_6495415897231980810_n-3-1-1466x942.jpg",
+     "page": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://jazz.dk/en/vinterjazz-2027/about-the-festival/practical-information/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://jazz.dk/vinterjazz-2027/presse/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://jazz.dk/en/copenhagen-jazz-festival-2027/frontpage/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "rank": 10,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: København, Københavns Kommune, Region Hovedstaden, 1357, Danmark (query: Copenhagen, Denmark).",
+   "source_accessed_at": "2026-11-24T04:00:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-24",
+   "id": "copenhagen-jazz-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/vinterjazz",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/vinterjazz",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/cphjazz",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/user/cphjazzfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -186312,6 +186833,118 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-san-fermin-2027",
+   "slug": "san-fermin-2027",
+   "name": "San Fermín 2027",
+   "website_url": "https://www.sanfermin.com/en/",
+   "start_date": "2027-07-06",
+   "end_date": "2027-07-14",
+   "city": "Pamplona",
+   "country": "Spain",
+   "region": "europe",
+   "venue": null,
+   "industry": "Culture",
+   "format": "In-person",
+   "organizer": "Ayuntamiento de Pamplona",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.sanfermin.com/en/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Spain official tourism: Fiestas de San Fermín 6-14 July 2027; Pamplona city lists 6-9 and 12-14 July as local fiesta days.",
+   "lat": 42.815686,
+   "lng": -1.6522353,
+   "precise": false,
+   "category": "culture",
+   "topics": [
+    "fiesta",
+    "encierro"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-fermin-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-fermin-2027-1-t.jpg",
+     "orig": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Primer_encierro_sanfermines_2019_(28904498487).jpg",
+     "credit": "Photo: San Fermin Pamplona Navarra / Wikimedia Commons / CC0",
+     "caption": "An overhead view of a running of the bulls in Pamplona’s old town during San Fermín. The Commons file is titled as the first encierro of 2019; the embedded date is 7 July 2018."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.sanfermin.com/en/",
+     "field": "official"
+    },
+    {
+     "label": "Official tourism",
+     "url": "https://www.spain.info/es/agenda/fiestas-san-fermin/",
+     "field": "official tourism"
+    },
+    {
+     "label": "Official city",
+     "url": "https://www.pamplona.es/ayuntamiento/varios/calendario-fiestas-laborales-del-ayuntamiento-de-pamplona-2027",
+     "field": "official city"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Pamplona / Iruña, Iruñerria, Navarra, Navarra / Nafarroa, España (query: Pamplona, Spain).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "san-fermin-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": "Photo: San Fermin Pamplona Navarra / Wikimedia Commons / CC0",
+   "rank": 16,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/live/b4tE5aKhtlg",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sanfermin.com/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/Sanfermin.encierros",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sanfermin.com/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/sanferminlive",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sanfermin.com/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/sanferminlive",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.sanfermin.com/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-signal-week-2027",
    "slug": "signal-week-2027",
    "name": "Signal Week 2027 (formerly Paris Blockchain Week)",
@@ -187421,6 +188054,134 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://machinasummit.com/",
      "accessed_at": "2026-11-24T14:27:38+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-mad-cool-2027",
+   "slug": "mad-cool-2027",
+   "name": "Mad Cool Festival 2027",
+   "website_url": "https://madcoolfestival.es/",
+   "start_date": "2027-07-07",
+   "end_date": "2027-07-10",
+   "city": "Madrid",
+   "country": "Spain",
+   "region": "europe",
+   "venue": "Iberdrola Music, Villaverde, Madrid",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Mad Cool Festival",
+   "expected_attendance": null,
+   "ticket_price_min": 99.0,
+   "ticket_price_max": 450.0,
+   "currency": "EUR",
+   "ticket_price_text": "Opening Day GA €99, Opening Day VIP €180, 3-Day GA pass €230, 3-Day VIP pass €450, GA day ticket (Thu/Fri/Sat) €99; all + booking fees (official ticket news, on sale from 2 Dec 2026).",
+   "ticket_url": "https://madcooltickets.com",
+   "price_source_url": "https://madcoolfestival.es/noticia/mad-cool-by-zurich-2027-tickets",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://madcoolfestival.es/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official news 30 Nov 2026: Mad Cool by Zurich 2027, 7-10 July 2027; Wed 7 July is a standalone Opening Day with separate tickets, three-day pass covers 8-10 July.",
+   "lat": 40.3290892,
+   "lng": -3.7124261,
+   "precise": true,
+   "category": "music",
+   "topics": [
+    "rock",
+    "indie",
+    "pop"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://madcoolfestival.es/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.madcoolfestival.es/noticias",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://madcoolfestival.es/noticia/line-up-mad-cool-by-zurich-2027",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://madcoolfestival.es/noticia/mad-cool-by-zurich-2027-tickets",
+     "field": "official"
+    },
+    {
+     "label": "Official venue",
+     "url": "https://iberdrolamusic.com/eventos/mad-cool-2027/",
+     "field": "official venue"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "Official homepage recap figure for the most recent (10th anniversary / 2026) edition, not a 2027 forecast.",
+   "attendance_source_url": "https://madcoolfestival.es/",
+   "price_checked_at": "2026-12-07",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Iberdrola Music, Calle de La Acebeda, Polígono Marconi, Villaverde Alto, Casco Histórico de Villaverde, Villaverde, Madrid, Comunidad de Madrid, 28903, España (query: Iberdrola Music, Madrid, Spain).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "mad-cool-2027",
+   "also_categories": [],
+   "price_eur_min": 99.0,
+   "price_eur_max": 450.0,
+   "has_price": true,
+   "photoCredit": null,
+   "rank": 15,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@madcoolfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://madcoolfestival.es/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/madcoolfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://madcoolfestival.es/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/channel/UCeLGJ1X-Ysy253F8WSUA5QA",
+     "verified_via": "official_site_checked",
+     "source_url": "https://madcoolfestival.es/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/madcoolfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://madcoolfestival.es/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/madcoolfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://madcoolfestival.es/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "telegram",
+     "url": "https://t.me/lonelymads",
+     "verified_via": "official_site_checked",
+     "source_url": "https://madcoolfestival.es/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -189025,26 +189786,26 @@ window.ATLASDATA={
    "city": "Algés",
    "country": "Portugal",
    "region": "europe",
-   "venue": "Passeio Marítimo de Algés",
+   "venue": "Passeio Marítimo de Algés, Oeiras",
    "industry": "Music",
    "format": "In-person",
    "organizer": "Alles – And Then Some / NOS Alive",
    "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
+   "ticket_price_min": 89.0,
+   "ticket_price_max": 210.0,
+   "currency": "EUR",
+   "ticket_price_text": "Daily ticket €89 (8, 9 or 10 July); 2-day €178; 3-day €210 (official ticket office, international sales).",
+   "ticket_url": "https://nosalive.com/en/ticket-office/",
+   "price_source_url": "https://nosalive.com/en/ticket-office/",
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://nosalive.com/",
-   "last_scraped_at": "2026-11-24T03:00:00+01:00",
-   "notes": "19th edition of NOS Alive, returning to the Passeio Marítimo de Algés. Dates are local to the host city (Western European Time, UTC+0 / UTC+1 in summer).",
-   "lat": 38.6983839,
-   "lng": -9.2294545,
-   "precise": false,
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official ticket office lists 8, 9 and 10 July 2027 (NOS Alive'27). Venue Passeio Marítimo de Algés per RTP report of the organiser announcement; not stated on the ticket page.",
+   "lat": 38.6982228,
+   "lng": -9.2346305,
+   "precise": true,
    "category": "music",
    "topics": [
     "rock",
@@ -189085,6 +189846,11 @@ window.ATLASDATA={
     },
     {
      "label": "Official",
+     "url": "https://nosalive.com/en/ticket-office/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
      "url": "https://nosalive.com/en/",
      "field": "official"
     },
@@ -189096,23 +189862,23 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
-   "rank": 2,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Algés, Avenida Marginal, Baixa de Algés, Algés, Linda-a-Velha e Cruz Quebrada-Dafundo, Oeiras, Lisboa, 1495-064, Portugal (query: Algés, Portugal).",
-   "source_accessed_at": "2026-11-24T03:00:00+01:00",
+   "price_checked_at": "2026-12-07",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Passeio Marítimo de Algés, Baixa de Algés, Algés, Linda-a-Velha e Cruz Quebrada-Dafundo, Oeiras, Lisboa, 1495-165, Portugal (query: Passeio Marítimo de Algés, Oeiras, Portugal).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-07",
    "id": "nos-alive-2027",
    "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
+   "price_eur_min": 89.0,
+   "price_eur_max": 210.0,
+   "has_price": true,
    "photoCredit": null,
+   "rank": 2,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "socials": [
     {
      "platform": "facebook",
@@ -192840,6 +193606,102 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-parklife-2027",
+   "slug": "parklife-2027",
+   "name": "Parklife 2027",
+   "website_url": "https://parklife.uk.com/",
+   "start_date": "2027-07-10",
+   "end_date": "2027-07-11",
+   "city": "Manchester",
+   "country": "United Kingdom",
+   "region": "europe",
+   "venue": "Heaton Park, Manchester",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Parklife / The Warehouse Project",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://parklife.uk.com/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official site says July '27, Heaton Park; official ticket partner Live Nation lists 10-11 July 2027.",
+   "lat": 53.534625,
+   "lng": -2.2560869,
+   "precise": true,
+   "category": "music",
+   "topics": [
+    "electronic",
+    "hip-hop",
+    "dance"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://parklife.uk.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official ticket partner",
+     "url": "https://www.livenation.co.uk/event/pepsi-max-presents-parklife-2027-manchester-tickets-edp1699481",
+     "field": "official ticket partner"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Heaton Park, Manchester, Greater Manchester, England, United Kingdom (query: Heaton Park, Manchester, Manchester, United Kingdom).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "parklife-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/parklife_festival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://parklife.uk.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@parklifefestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://parklife.uk.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/parklifefestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://parklife.uk.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/Parklifefest",
+     "verified_via": "official_site_checked",
+     "source_url": "https://parklife.uk.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-golden-apricot-yerevan-international-film-festival-2027",
    "slug": "golden-apricot-yerevan-international-film-festival-2027",
    "name": "Golden Apricot Yerevan International Film Festival 2027 (XXIV)",
@@ -195605,26 +196467,26 @@ window.ATLASDATA={
    "city": "Carhaix-Plouguer",
    "country": "France",
    "region": "europe",
-   "venue": "Site de Kerampuilh, Carhaix-Plouguer",
+   "venue": "Carhaix-Plouguer",
    "industry": "Music",
    "format": "In-person",
    "organizer": "Association les Vieilles Charrues",
    "expected_attendance": null,
-   "ticket_price_min": null,
+   "ticket_price_min": 53.0,
    "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
+   "currency": "EUR",
+   "ticket_price_text": "1-day ticket from €53; 3-day pass from €147 (3-day pass shown sold out) (official ticketing page).",
+   "ticket_url": "https://www.vieillescharrues.asso.fr/billetterie/",
+   "price_source_url": "https://www.vieillescharrues.asso.fr/billetterie/",
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.vieillescharrues.asso.fr/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed). Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official site metadata: 35th edition, 15-16-17-18 July 2027.",
    "lat": 48.2764997,
    "lng": -3.5711477,
-   "precise": false,
+   "precise": true,
    "category": "music",
    "topics": [
     "multi-genre",
@@ -195645,27 +196507,32 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.vieillescharrues.asso.fr/",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.vieillescharrues.asso.fr/billetterie/",
+     "field": "official"
     }
    ],
    "status": "upcoming",
    "kind": "festival",
-   "rank": 13,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Carhaix-Plouguer, Châteaulin, Finistère, Bretagne, France métropolitaine, 29270, France (query: Carhaix-Plouguer, France).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
+   "price_checked_at": "2026-12-07",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Carhaix-Plouguer, Châteaulin, Finistère, Bretagne, France métropolitaine, 29270, France (query: Carhaix-Plouguer, France).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-07",
    "id": "vieilles-charrues-2027",
    "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
+   "price_eur_min": 53.0,
+   "price_eur_max": 53.0,
+   "has_price": true,
    "photoCredit": null,
+   "rank": 13,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "socials": [
     {
      "platform": "facebook",
@@ -196198,6 +197065,161 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://ravnedalenlive.no/",
      "accessed_at": "2026-11-24T15:01:20+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-zwarte-cross-2027",
+   "slug": "zwarte-cross-2027",
+   "name": "Zwarte Cross 2027",
+   "website_url": "https://www.zwartecross.nl/",
+   "start_date": "2027-07-15",
+   "end_date": "2027-07-18",
+   "city": "Lichtenvoorde",
+   "country": "Netherlands",
+   "region": "europe",
+   "venue": "Festivalterrein De Schans, Lichtenvoorde",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Zwarte Cross",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.zwartecross.nl/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official FAQ: Zwarte Cross 15-16-17-18 July 2027.",
+   "lat": 51.9890577,
+   "lng": 6.5716944,
+   "precise": false,
+   "category": "music",
+   "topics": [
+    "rock",
+    "motocross",
+    "multi-genre"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-1-t.jpg",
+     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/tmp/cache/resized-images/7edcc0064400322c630598d6928d8f82.jpg",
+     "page": "https://www.zwartecross.nl/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-2-t.jpg",
+     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/tmp/cache/resized-images/f4d30fccb9f1db0a67288e4fd4df76c5.jpg",
+     "page": "https://www.zwartecross.nl/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-3-t.jpg",
+     "orig": "https://www.zwartecross.nl/wp-content/uploads/sites/3/2026/07/ZC-Data-App.png",
+     "page": "https://www.zwartecross.nl/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-4-t.jpg",
+     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/images/background/elementen/images/algemeen_4.png",
+     "page": "https://www.zwartecross.nl/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-5-t.jpg",
+     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/images/background/elementen/images/algemeen_5.png",
+     "page": "https://www.zwartecross.nl/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-6-t.jpg",
+     "orig": "https://www.zwartecross.nl/wp-content/uploads/sites/3/2026/11/ZC_Ik-ga-naar-de-Zwarte-Cross-2027-9-16-scaled.jpg",
+     "page": "https://www.zwartecross.nl/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.zwartecross.nl/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.zwartecross.nl/veelgestelde-vragen/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Lichtenvoorde, Oost Gelre, Gelderland, Nederland (query: Lichtenvoorde, Netherlands).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "zwarte-cross-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 9,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/zwartecross",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.zwartecross.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/zwartecross",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.zwartecross.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/zwartecross",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.zwartecross.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/channel/UCgQwkjQ3O0uxY4Tmy3JjE9A",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.zwartecross.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@zwartecrossfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.zwartecross.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -202243,6 +203265,16 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.bayreuther-festspiele.de/en/programme/programme/",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.bayreuther-festspiele.de/programm/spielplan/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.bayreuther-festspiele.de/programm/auffuehrungen/festspiel-open-air/",
+     "field": "official"
     }
    ],
    "status": "upcoming",
@@ -203058,6 +204090,99 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null
+  },
+  {
+   "event_id": "GCE-dekmantel-2027",
+   "slug": "dekmantel-2027",
+   "name": "Dekmantel Festival 2027",
+   "website_url": "https://www.dekmantelfestival.com/",
+   "start_date": "2027-07-28",
+   "end_date": "2027-08-01",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "region": "europe",
+   "venue": "Amsterdamse Bos (main festival Fri 30 Jul - Sun 1 Aug) and Amsterdam venues",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Dekmantel",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.dekmantelfestival.com/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official FAQ: Dekmantel Festival unfolds 28 July - 1 August 2027 at various locations in Amsterdam; Amsterdamse Bos is Friday-Sunday 30 July - 1 August.",
+   "lat": 52.3115707,
+   "lng": 4.8283374,
+   "precise": true,
+   "category": "music",
+   "topics": [
+    "electronic",
+    "experimental"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/dekmantel-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/dekmantel-2027-1-t.jpg",
+     "orig": "https://dekmantelfestival.com/videos/background-poster.jpg",
+     "page": "https://www.dekmantelfestival.com/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.dekmantelfestival.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://dekmantelfestival.com/faq",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Amsterdamse Bos, Amstelveen, Noord-Holland, Nederland (query: Amsterdamse Bos, Amsterdam, Netherlands).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "dekmantel-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 28,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/dkmntl",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.dekmantelfestival.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/@dkmntl",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.dekmantelfestival.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
   },
   {
    "event_id": "GCE-infocomm-asia-2027",
@@ -205084,6 +206209,129 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://saltwave.pl/",
      "accessed_at": "2026-11-24T15:01:20+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-festival-interceltique-2027",
+   "slug": "festival-interceltique-2027",
+   "name": "Festival Interceltique de Lorient 2027",
+   "website_url": "https://www.festival-interceltique.bzh/",
+   "start_date": "2027-07-30",
+   "end_date": "2027-08-08",
+   "city": "Lorient",
+   "country": "France",
+   "region": "europe",
+   "venue": "Lorient",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Festival Interceltique de Lorient",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.festival-interceltique.bzh/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official programme page: 56th edition, 30 July - 8 August 2027 (theme: Les femmes des pays celtes).",
+   "lat": 47.7477336,
+   "lng": -3.3660907,
+   "precise": true,
+   "category": "music",
+   "topics": [
+    "Celtic",
+    "folk",
+    "world music"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-5-t.jpg",
+     "orig": "https://www.festival-interceltique.bzh/wp-content/uploads/2026/11/2026-08-10-OFF-12-JM-5-scaled.jpg",
+     "page": "https://www.festival-interceltique.bzh/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-6-t.jpg",
+     "orig": "https://www.festival-interceltique.bzh/wp-content/uploads/2026/10/Jack-Fossard-Fete-entre-Celtes-03082014-24-Donal-Lunny-scaled.jpg",
+     "page": "https://www.festival-interceltique.bzh/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.festival-interceltique.bzh/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.festival-interceltique.bzh/programmation-2027/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Lorient, Morbihan, Bretagne, France métropolitaine, 56100, France (query: Lorient, France).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "festival-interceltique-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 16,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/user/interceltiquelorient",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.festival-interceltique.bzh/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/festival.interceltique.lorient",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.festival-interceltique.bzh/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/FESTIVALLORIENT",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.festival-interceltique.bzh/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/festivalinterceltiquelorient",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.festival-interceltique.bzh/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/26269403",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.festival-interceltique.bzh/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -208381,6 +209629,133 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.stockholmpride.org/",
      "accessed_at": "2026-11-24T15:01:20+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-boardmasters-2027",
+   "slug": "boardmasters-2027",
+   "name": "Boardmasters 2027",
+   "website_url": "https://www.boardmasters.com/",
+   "start_date": "2027-08-04",
+   "end_date": "2027-08-08",
+   "city": "Newquay",
+   "country": "United Kingdom",
+   "region": "europe",
+   "venue": "Watergate Bay and Fistral Beach, Newquay",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Boardmasters",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.boardmasters.com/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Boardmasters 2027: 4-8 August 2027 per BBC News (19 Nov 2026, organiser announcement); official ticket page confirms 2027 sales with return coaches on Mon 9 Aug 2027. Camping tickets \"from £295\" (Child from £45) on the official page; no single festival price recorded.",
+   "lat": 50.4451496,
+   "lng": -5.0559785,
+   "precise": true,
+   "category": "music",
+   "topics": [
+    "surf",
+    "pop",
+    "electronic"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-3-t.jpg",
+     "orig": "https://boardmasters.com/wp-content/uploads/2026/11/102970050005_RT-2-760x626.jpg",
+     "page": "https://www.boardmasters.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-4-t.jpg",
+     "orig": "https://boardmasters.com/wp-content/uploads/2026/10/260808_BOARDMASTERS_2026_DaisyDenham_@",
+     "page": "https://www.boardmasters.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-5-t.jpg",
+     "orig": "https://boardmasters.com/wp-content/uploads/2026/10/260805_BOARDMASTERS_2026_JakeDavis_@",
+     "page": "https://www.boardmasters.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-6-t.jpg",
+     "orig": "https://boardmasters.com/wp-content/uploads/2026/10/260806_BOARDMASTERS_RobJones_@",
+     "page": "https://www.boardmasters.com/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.boardmasters.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://boardmasters.com/book-tickets-2027/",
+     "field": "official"
+    },
+    {
+     "label": "Press (BBC News 19 Nov 2026, quotes organiser)",
+     "url": "https://www.bbc.co.uk/news/articles/cmjwj41qlqylo",
+     "field": "press (BBC News 19 Nov 2026, quotes organiser)"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Watergate Bay, Tregurrian, Newquay, Kernow / Cornwall, England, United Kingdom (query: Watergate Bay, Newquay, United Kingdom).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "boardmasters-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/boardmasters",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.boardmasters.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/boardmastersfestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.boardmasters.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@boardmastersofficial",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.boardmasters.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -214735,10 +216110,10 @@ window.ATLASDATA={
    "expected_attendance": null,
    "ticket_price_min": null,
    "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
+   "currency": "SEK",
+   "ticket_price_text": "Official ticket page (SEK incl. all fees): 3-day VIP 18+ 5495 SEK; other tiers listed on page, 1-day tickets on sale. No single minimum recorded.",
+   "ticket_url": "https://www.wayoutwest.se/tickets/",
+   "price_source_url": "https://www.wayoutwest.se/tickets/",
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
@@ -214829,7 +216204,7 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": null,
+   "price_checked_at": "2026-12-07",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Slottsskogen, Centrum, Göteborg, Göteborgs Stad, Västra Götalands län, Sverige (query: Slottsskogen, Gothenburg, Gothenburg, Sweden).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
@@ -224610,7 +225985,7 @@ window.ATLASDATA={
    "city": "Haarlemmermeer",
    "country": "Netherlands",
    "region": "europe",
-   "venue": null,
+   "venue": "Haarlemmermeer",
    "industry": "Music",
    "format": "In-person",
    "organizer": "ID&T / Mysteryland",
@@ -224649,6 +226024,11 @@ window.ATLASDATA={
     {
      "label": "Official",
      "url": "https://mysteryland.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.mysteryland.nl/info",
      "field": "official"
     }
    ],
@@ -256030,6 +257410,117 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-ade-2027",
+   "slug": "ade-2027",
+   "name": "Amsterdam Dance Event 2027",
+   "website_url": "https://www.amsterdam-dance-event.nl/",
+   "start_date": "2027-10-20",
+   "end_date": "2027-10-24",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "region": "europe",
+   "venue": null,
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Amsterdam Dance Event",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.amsterdam-dance-event.nl/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official ADE news 26 Oct 2026: ADE 2027 takes place 20-24 October 2027.",
+   "lat": 52.3730796,
+   "lng": 4.8924534,
+   "precise": false,
+   "category": "music",
+   "topics": [
+    "electronic",
+    "conference",
+    "club festival"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.amsterdam-dance-event.nl/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.amsterdam-dance-event.nl/en/news/amsterdam-dance-event-concludes-monumental-30-year-anniversary-and-sets-dates-for-ade-2027/2967954/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.amsterdam-dance-event.nl/en/faq-and-contact/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "ade-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 8,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/amsterdamdanceevent",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.amsterdam-dance-event.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/ADE_NL",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.amsterdam-dance-event.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/amsterdamdanceevent",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.amsterdam-dance-event.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/amsterdam-dance-event",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.amsterdam-dance-event.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "github",
+     "url": "https://github.com/aFarkas",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.amsterdam-dance-event.nl/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-bergen-international-film-festival-2027",
    "slug": "bergen-international-film-festival-2027",
    "name": "Bergen International Film Festival 2027",
@@ -264685,6 +266176,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://sigma.world/summits/",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://sigmaworld.zendesk.com/hc/en-us/articles/51497214898321-SiGMA-Europe-Event-Information",
+     "field": "official"
     }
    ],
    "status": "upcoming",
@@ -268094,6 +269590,146 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.europeantour.com/dpworld-tour/dp-world-tour-championship-dubai-2027/",
      "accessed_at": "2026-11-24T14:44:01+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-idfa-2027",
+   "slug": "idfa-2027",
+   "name": "IDFA 2027",
+   "website_url": "https://www.idfa.nl/en/",
+   "start_date": "2027-11-11",
+   "end_date": "2027-11-21",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "region": "europe",
+   "venue": null,
+   "industry": "Film",
+   "format": "In-person",
+   "organizer": "International Documentary Film Festival Amsterdam",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.idfa.nl/en/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official IDFA festival site: November 11-21, 2027.",
+   "lat": 52.3730796,
+   "lng": 4.8924534,
+   "precise": false,
+   "category": "film",
+   "topics": [
+    "documentary",
+    "film festival"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-1-t.jpg",
+     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/Still_2026_09_26_215245_1.268.2.jpg?w=3832&h=2007&auto=compress%2Cformat&fit=crop&dm=1795425574&s=eaf3b331403e5807304f08a0e1fd00eb",
+     "page": "https://www.idfa.nl/en/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-2-t.jpg",
+     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/CD20261119-IDFA-Awards-Ceremony-winners-06.jpg?w=1200&h=800&auto=compress%2Cformat&fit=crop&dm=1795124600&s=74b8022f98e0d053098ee4872a9ab505",
+     "page": "https://www.idfa.nl/en/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-3-t.jpg",
+     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/CD20261119-IDFA-Awards-Ceremony-winners-03.jpg?w=1200&h=800&auto=compress%2Cformat&fit=crop&dm=1795425100&s=3c55f83d6f4feb4009f47a6fac19f8b7",
+     "page": "https://www.idfa.nl/en/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-4-t.jpg",
+     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/1_TATIANA-HUEZO.jpeg?w=4000&h=2667&auto=compress%2Cformat&fit=crop&crop=focalpoint&fp-x=0.3985&fp-y=0.7219&dm=1789478575&s=93728abc8d29e158fa4b0e5c4d32bdd0",
+     "page": "https://www.idfa.nl/en/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-5-t.jpg",
+     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/360_image_3.jpg?w=1951&h=1314&auto=compress%2Cformat&fit=crop&dm=1789477090&s=383f53b67114ac765dc04ef3a4381dc9",
+     "page": "https://www.idfa.nl/en/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-6-t.jpg",
+     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/The_Balcony_Movie_still_8.jpeg?w=4000&h=2258&auto=compress%2Cformat&fit=crop&dm=1789477147&s=0c4635a127382902123b2f2ea61f2d3f",
+     "page": "https://www.idfa.nl/en/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.idfa.nl/en/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://festival.idfa.nl/en/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
+   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-07",
+   "id": "idfa-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 30,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
+   "socials": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/@IDFA",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.idfa.nl/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/idfafestival",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.idfa.nl/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/idfa.nl",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.idfa.nl/en/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -281307,107 +282943,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-ade-2027",
-   "slug": "ade-2027",
-   "name": "Amsterdam Dance Event 2027",
-   "website_url": "https://www.amsterdam-dance-event.nl/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Amsterdam Dance Event",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.amsterdam-dance-event.nl/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official site offered pre-registration for ADE 2027 after the 2026 edition. The homepage still showed '21–––25/10' without a 2027 year, so those days were not stored as 2027 dates.",
-   "lat": 52.3730796,
-   "lng": 4.8924534,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "electronic",
-    "conference",
-    "club festival"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.amsterdam-dance-event.nl/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 8,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "ade-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/amsterdamdanceevent",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.amsterdam-dance-event.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/ADE_NL",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.amsterdam-dance-event.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/amsterdamdanceevent",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.amsterdam-dance-event.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/amsterdam-dance-event",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.amsterdam-dance-event.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "github",
-     "url": "https://github.com/aFarkas",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.amsterdam-dance-event.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-andong-maskdance-festival-2027",
    "slug": "andong-maskdance-festival-2027",
    "name": "Andong International Mask Dance Festival 2027",
@@ -282783,7 +284318,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Royal Albert Hall, 4, Kensington Gore, Knightsbridge, City of Westminster, Greater London, England, SW7 2AP, United Kingdom (query: Royal Albert Hall, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "bbc-proms-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -284450,123 +285985,6 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://blockchainsummit.la/",
      "accessed_at": "2026-11-24T14:13:37+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-boardmasters-2027",
-   "slug": "boardmasters-2027",
-   "name": "Boardmasters 2027",
-   "website_url": "https://www.boardmasters.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Newquay",
-   "country": "United Kingdom",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Boardmasters",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.boardmasters.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 50.4134414,
-   "lng": -5.0848836,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "surf",
-    "pop",
-    "electronic"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-3-t.jpg",
-     "orig": "https://boardmasters.com/wp-content/uploads/2026/11/102970050005_RT-2-760x626.jpg",
-     "page": "https://www.boardmasters.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-4-t.jpg",
-     "orig": "https://boardmasters.com/wp-content/uploads/2026/10/260808_BOARDMASTERS_2026_DaisyDenham_@",
-     "page": "https://www.boardmasters.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-5-t.jpg",
-     "orig": "https://boardmasters.com/wp-content/uploads/2026/10/260805_BOARDMASTERS_2026_JakeDavis_@",
-     "page": "https://www.boardmasters.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/boardmasters-2027-6-t.jpg",
-     "orig": "https://boardmasters.com/wp-content/uploads/2026/10/260806_BOARDMASTERS_RobJones_@",
-     "page": "https://www.boardmasters.com/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.boardmasters.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Newquay, Kernow / Cornwall, England, United Kingdom (query: Newquay, United Kingdom).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "boardmasters-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/boardmasters",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.boardmasters.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/boardmastersfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.boardmasters.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@boardmastersofficial",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.boardmasters.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -288220,125 +289638,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-copenhagen-jazz-2027",
-   "slug": "copenhagen-jazz-2027",
-   "name": "Copenhagen Jazz Festival 2027",
-   "website_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Copenhagen",
-   "country": "Denmark",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Copenhagen Jazz Festival",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-   "last_scraped_at": "2026-11-24T04:00:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 55.6867243,
-   "lng": 12.5700724,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "jazz"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-1-t.jpg",
-     "orig": "https://jazz.dk/wp-content/uploads/2026/09/481342325_1139907227834689_6495415897231980810_n-3-1-1466x942.jpg",
-     "page": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/copenhagen-jazz-2027-4-t.jpg",
-     "orig": "https://jazz.dk/wp-content/uploads/2026/09/481342325_1139907227834689_6495415897231980810_n-3-1-1466x942.jpg",
-     "page": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://jazz.dk/en/vinterjazz-2027/about-the-festival/practical-information/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://jazz.dk/vinterjazz-2027/presse/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 10,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: København, Københavns Kommune, Region Hovedstaden, 1357, Danmark (query: Copenhagen, Denmark).",
-   "source_accessed_at": "2026-11-24T04:00:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "copenhagen-jazz-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/vinterjazz",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/vinterjazz",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/cphjazz",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/user/cphjazzfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-copenhagen-photo-festival-2027",
    "slug": "copenhagen-photo-festival-2027",
    "name": "Copenhagen Photo Festival 2027",
@@ -289418,94 +290717,6 @@ window.ATLASDATA={
      "url": "https://www.facebook.com/DavisCupTennis",
      "verified_via": "official_site_checked",
      "source_url": "https://www.daviscup.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-dekmantel-2027",
-   "slug": "dekmantel-2027",
-   "name": "Dekmantel Festival 2027",
-   "website_url": "https://www.dekmantelfestival.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "region": "europe",
-   "venue": "Amsterdamse Bos, Amsterdam",
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Dekmantel",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.dekmantelfestival.com/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 52.3730796,
-   "lng": 4.8924534,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "electronic",
-    "experimental"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/dekmantel-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/dekmantel-2027-1-t.jpg",
-     "orig": "https://dekmantelfestival.com/videos/background-poster.jpg",
-     "page": "https://www.dekmantelfestival.com/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.dekmantelfestival.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 28,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "dekmantel-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/dkmntl",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.dekmantelfestival.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/@dkmntl",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.dekmantelfestival.com/",
      "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
@@ -291192,161 +292403,6 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://ethtaipei.org/",
      "accessed_at": "2026-11-24T14:13:37+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-exit-2027",
-   "slug": "exit-2027",
-   "name": "EXIT Festival 2027",
-   "website_url": "https://www.exitfest.org/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Novi Sad",
-   "country": "Serbia",
-   "region": "europe",
-   "venue": "Petrovaradin Fortress, Novi Sad",
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "EXIT Festival",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.exitfest.org/",
-   "last_scraped_at": "2026-11-24T05:20:00+01:00",
-   "notes": "Official pages announce 'EXIT 2027 – next year at the fortress / EXIT is coming home' (29 Oct 2026 news). No official 2027 calendar dates were published in the fetched HTML (headers still showed 10–13 July 2025). Dates left blank.",
-   "lat": 45.2521551,
-   "lng": 19.8638279,
-   "precise": true,
-   "category": "music",
-   "topics": [
-    "electronic",
-    "rock",
-    "multi-genre"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-2-t.jpg",
-     "orig": "https://www.exitfest.org/wp-content/uploads/2026/10/exit-is-coming-home-750x422.jpg",
-     "page": "https://www.exitfest.org/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-3-t.jpg",
-     "orig": "https://www.exitfest.org/wp-content/uploads/2026/10/Naslovna-750x500.jpg",
-     "page": "https://www.exitfest.org/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/exit-2027-4-t.jpg",
-     "orig": "https://www.exitfest.org/wp-content/uploads/2026/10/gala-exit-festival-750x422.jpg",
-     "page": "https://www.exitfest.org/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.exitfest.org/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://www.exitfest.org/exit-2027",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://www.exitfest.org/en",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://www.exitfest.org/en/next-year-at-the-fortress-exit-is-coming-home",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 3,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Петроварадинска тврђава, Београдска, Подграђе, Стари Мајур, МЗ Петроварадин, Петроварадин, Град Нови Сад, Јужнобачки управни округ, Војводина, 21111, Србија (query: Petrovaradin Fortress, Novi Sad, Serbia).",
-   "source_accessed_at": "2026-11-24T05:20:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "exit-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/exit.festival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/exitfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/user/EXITFestivalTV",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/exitfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@exit_festival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "discord",
-     "url": "https://discord.com/invite/exit-nft-collections",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/exit-festival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.exitfest.org/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -294065,124 +295121,6 @@ window.ATLASDATA={
      "url": "https://www.youtube.com/channel/UCqLf5kKUwyBl0AEbCl2rhbA",
      "verified_via": "official_site_checked",
      "source_url": "https://www.fuga.gov.co/noticias/festival-centro-2027-abre-convocatoria",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-festival-interceltique-2027",
-   "slug": "festival-interceltique-2027",
-   "name": "Festival Interceltique de Lorient 2027",
-   "website_url": "https://www.festival-interceltique.bzh/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Lorient",
-   "country": "France",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Festival Interceltique de Lorient",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.festival-interceltique.bzh/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 47.7477336,
-   "lng": -3.3660907,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "Celtic",
-    "folk",
-    "world music"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-5-t.jpg",
-     "orig": "https://www.festival-interceltique.bzh/wp-content/uploads/2026/11/2026-08-10-OFF-12-JM-5-scaled.jpg",
-     "page": "https://www.festival-interceltique.bzh/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-interceltique-2027-6-t.jpg",
-     "orig": "https://www.festival-interceltique.bzh/wp-content/uploads/2026/10/Jack-Fossard-Fete-entre-Celtes-03082014-24-Donal-Lunny-scaled.jpg",
-     "page": "https://www.festival-interceltique.bzh/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.festival-interceltique.bzh/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 16,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Lorient, Morbihan, Bretagne, France métropolitaine, 56100, France (query: Lorient, France).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "festival-interceltique-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/user/interceltiquelorient",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.festival-interceltique.bzh/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/festival.interceltique.lorient",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.festival-interceltique.bzh/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/FESTIVALLORIENT",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.festival-interceltique.bzh/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/festivalinterceltiquelorient",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.festival-interceltique.bzh/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/26269403",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.festival-interceltique.bzh/",
      "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
@@ -298462,144 +299400,6 @@ window.ATLASDATA={
    "photoCredit": null
   },
   {
-   "event_id": "GCE-glyndebourne-2027",
-   "slug": "glyndebourne-2027",
-   "name": "Glyndebourne Festival 2027",
-   "website_url": "https://www.glyndebourne.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Lewes",
-   "country": "United Kingdom",
-   "region": "europe",
-   "venue": "Glyndebourne, East Sussex",
-   "industry": "Arts",
-   "format": "In-person",
-   "organizer": "Glyndebourne",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.glyndebourne.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 50.8777566,
-   "lng": 0.0635412,
-   "precise": true,
-   "category": "arts",
-   "topics": [
-    "opera"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-1-t.jpg",
-     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2019/01/28174449/House-2-Lucy-E-1-e1548844584601.jpg?auto=format&q=75",
-     "page": "https://www.glyndebourne.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-2-t.jpg",
-     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2024/05/22143654/picnic-green-3-800x589.jpg?auto=format&fit=crop&h=800&q=75&w=800",
-     "page": "https://www.glyndebourne.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-3-t.jpg",
-     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2018/08/28173801/161012_0418-butterfly-adj-800x800.jpg?auto=format&fit=crop&h=800&q=75&w=800",
-     "page": "https://www.glyndebourne.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-4-t.jpg",
-     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2022/02/22171620/D3S6651-scaled-hp-800x800.jpg?auto=format&fit=crop&h=800&q=75&w=800",
-     "page": "https://www.glyndebourne.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-5-t.jpg",
-     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2026/08/27125549/A26-homepage-banner-left.jpg?auto=format&fit=crop&h=656&q=75&w=1920",
-     "page": "https://www.glyndebourne.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/glyndebourne-2027-6-t.jpg",
-     "orig": "https://glyndebourne-prod-assets.imgix.net/wp-content/uploads/2026/08/27125559/MBR-homepage-banner-middle.jpg?auto=format&fit=crop&h=656&q=75&w=1920",
-     "page": "https://www.glyndebourne.com/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.glyndebourne.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Glyndebourne, New Road, Glyndeside Cottages, Glynde, Ringmer, Lewes, East Sussex, England, BN8 5UU, United Kingdom (query: Glyndebourne, East Sussex, Lewes, United Kingdom).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "glyndebourne-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "x",
-     "url": "https://x.com/glyndebourne",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.glyndebourne.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "http://www.youtube.com/user/Glyndebourne",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.glyndebourne.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/glyndebourne",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.glyndebourne.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/glyndebourne",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.glyndebourne.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-monaco-historic-grand-prix-2028",
    "slug": "monaco-historic-grand-prix-2028",
    "name": "Grand Prix de Monaco Historique 2028",
@@ -300990,141 +301790,6 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.idc.com/events",
      "accessed_at": "2026-11-24T14:13:37+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-idfa-2027",
-   "slug": "idfa-2027",
-   "name": "IDFA 2027",
-   "website_url": "https://www.idfa.nl/en/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "region": "europe",
-   "venue": null,
-   "industry": "Film",
-   "format": "In-person",
-   "organizer": "International Documentary Film Festival Amsterdam",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.idfa.nl/en/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 52.3730796,
-   "lng": 4.8924534,
-   "precise": false,
-   "category": "film",
-   "topics": [
-    "documentary",
-    "film festival"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-1-t.jpg",
-     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/Still_2026_09_26_215245_1.268.2.jpg?w=3832&h=2007&auto=compress%2Cformat&fit=crop&dm=1795425574&s=eaf3b331403e5807304f08a0e1fd00eb",
-     "page": "https://www.idfa.nl/en/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-2-t.jpg",
-     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/CD20261119-IDFA-Awards-Ceremony-winners-06.jpg?w=1200&h=800&auto=compress%2Cformat&fit=crop&dm=1795124600&s=74b8022f98e0d053098ee4872a9ab505",
-     "page": "https://www.idfa.nl/en/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-3-t.jpg",
-     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/CD20261119-IDFA-Awards-Ceremony-winners-03.jpg?w=1200&h=800&auto=compress%2Cformat&fit=crop&dm=1795425100&s=3c55f83d6f4feb4009f47a6fac19f8b7",
-     "page": "https://www.idfa.nl/en/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-4-t.jpg",
-     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/1_TATIANA-HUEZO.jpeg?w=4000&h=2667&auto=compress%2Cformat&fit=crop&crop=focalpoint&fp-x=0.3985&fp-y=0.7219&dm=1789478575&s=93728abc8d29e158fa4b0e5c4d32bdd0",
-     "page": "https://www.idfa.nl/en/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-5-t.jpg",
-     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/360_image_3.jpg?w=1951&h=1314&auto=compress%2Cformat&fit=crop&dm=1789477090&s=383f53b67114ac765dc04ef3a4381dc9",
-     "page": "https://www.idfa.nl/en/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/idfa-2027-6-t.jpg",
-     "orig": "https://optimise2.assets-servd.host/idfa-cms/production/uploads/The_Balcony_Movie_still_8.jpeg?w=4000&h=2258&auto=compress%2Cformat&fit=crop&dm=1789477147&s=0c4635a127382902123b2f2ea61f2d3f",
-     "page": "https://www.idfa.nl/en/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.idfa.nl/en/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 30,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "idfa-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/@IDFA",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.idfa.nl/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/idfafestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.idfa.nl/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/idfa.nl",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.idfa.nl/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -308718,119 +309383,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-mad-cool-2027",
-   "slug": "mad-cool-2027",
-   "name": "Mad Cool Festival 2027",
-   "website_url": "https://madcoolfestival.es/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Madrid",
-   "country": "Spain",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Mad Cool Festival",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://madcoolfestival.es/",
-   "last_scraped_at": "2026-11-24T03:15:00+01:00",
-   "notes": "Official homepage and news section fetched 23 Nov 2026 still focused on the 2026 10th-anniversary edition. No official 2027 dates were published there.",
-   "lat": 40.416782,
-   "lng": -3.703507,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "rock",
-    "indie",
-    "pop"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://madcoolfestival.es/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://www.madcoolfestival.es/noticias",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 15,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "Official Mad Cool site (fetched 24 Nov 2026) recaps the previous edition as “215,000 ATTENDEES • 5 STAGES • 4 DAYS.” That is a past-edition figure, not used as 2027 expected attendance. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits).",
-   "attendance_source_url": "https://madcoolfestival.es/",
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Madrid, Comunidad de Madrid, España (query: Madrid, Spain).",
-   "source_accessed_at": "2026-11-24T03:15:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "mad-cool-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@madcoolfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://madcoolfestival.es/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/madcoolfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://madcoolfestival.es/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/channel/UCeLGJ1X-Ysy253F8WSUA5QA",
-     "verified_via": "official_site_checked",
-     "source_url": "https://madcoolfestival.es/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/madcoolfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://madcoolfestival.es/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/madcoolfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://madcoolfestival.es/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "telegram",
-     "url": "https://t.me/lonelymads",
-     "verified_via": "official_site_checked",
-     "source_url": "https://madcoolfestival.es/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-magnetic-fields-2027",
    "slug": "magnetic-fields-2027",
    "name": "Magnetic Fields 2027",
@@ -313229,97 +313781,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null
-  },
-  {
-   "event_id": "GCE-parklife-2027",
-   "slug": "parklife-2027",
-   "name": "Parklife 2027",
-   "website_url": "https://parklife.uk.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Manchester",
-   "country": "United Kingdom",
-   "region": "europe",
-   "venue": "Heaton Park, Manchester",
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Parklife / The Warehouse Project",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://parklife.uk.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 53.534625,
-   "lng": -2.2560869,
-   "precise": true,
-   "category": "music",
-   "topics": [
-    "electronic",
-    "hip-hop",
-    "dance"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://parklife.uk.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Heaton Park, Manchester, Greater Manchester, England, United Kingdom (query: Heaton Park, Manchester, Manchester, United Kingdom).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "parklife-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/parklife_festival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://parklife.uk.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@parklifefestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://parklife.uk.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/parklifefestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://parklife.uk.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/Parklifefest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://parklife.uk.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
   },
   {
    "event_id": "GCE-kaamatan-2027",
@@ -318135,108 +318596,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-san-fermin-2027",
-   "slug": "san-fermin-2027",
-   "name": "San Fermín 2027",
-   "website_url": "https://www.sanfermin.com/en/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Pamplona",
-   "country": "Spain",
-   "region": "europe",
-   "venue": null,
-   "industry": "Culture",
-   "format": "In-person",
-   "organizer": "Ayuntamiento de Pamplona",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.sanfermin.com/en/",
-   "last_scraped_at": "2026-11-24T03:15:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 42.815686,
-   "lng": -1.6522353,
-   "precise": false,
-   "category": "culture",
-   "topics": [
-    "fiesta",
-    "encierro"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-fermin-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/san-fermin-2027-1-t.jpg",
-     "orig": null,
-     "page": "https://commons.wikimedia.org/wiki/File:Primer_encierro_sanfermines_2019_(28904498487).jpg",
-     "credit": "Photo: San Fermin Pamplona Navarra / Wikimedia Commons / CC0",
-     "caption": "An overhead view of a running of the bulls in Pamplona’s old town during San Fermín. The Commons file is titled as the first encierro of 2019; the embedded date is 7 July 2018."
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.sanfermin.com/en/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 16,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Pamplona / Iruña, Iruñerria, Navarra, Navarra / Nafarroa, España (query: Pamplona, Spain).",
-   "source_accessed_at": "2026-11-24T03:15:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "san-fermin-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": "Photo: San Fermin Pamplona Navarra / Wikimedia Commons / CC0",
-   "socials": [
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/live/b4tE5aKhtlg",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sanfermin.com/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/Sanfermin.encierros",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sanfermin.com/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/sanferminlive",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sanfermin.com/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/sanferminlive",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.sanfermin.com/en/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-san-sebastian-film-2027",
    "slug": "san-sebastian-film-2027",
    "name": "San Sebastián International Film Festival 2027",
@@ -318673,7 +319032,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Budva, Opština Budva, Crna Gora / Црна Гора (query: Budva, Montenegro).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "sea-dance-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -321458,7 +321817,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Glasgow Green, Oatlands, Glasgow, Glasgow City, Alba / Scotland, United Kingdom (query: Glasgow Green, Glasgow, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "trnsmt-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -322525,7 +322884,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: The Regent's Park, Marylebone, City of Westminster, Greater London, England, NW1 4NR, United Kingdom (query: Regent's Park, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "taste-of-london-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -326210,7 +326569,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Finsbury Park, Spiral 4 Southbound, Finsbury Park, London Borough of Islington, Greater London, England, N4 2DH, United Kingdom (query: Finsbury Park, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-07",
    "id": "wireless-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -327323,156 +327682,6 @@ window.ATLASDATA={
      "url": "https://www.youtube.com/zirofestival",
      "verified_via": "official_site_checked",
      "source_url": "https://www.zirofestival.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-zwarte-cross-2027",
-   "slug": "zwarte-cross-2027",
-   "name": "Zwarte Cross 2027",
-   "website_url": "https://www.zwartecross.nl/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Lichtenvoorde",
-   "country": "Netherlands",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Zwarte Cross",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.zwartecross.nl/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 51.9890577,
-   "lng": 6.5716944,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "rock",
-    "motocross",
-    "multi-genre"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-1-t.jpg",
-     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/tmp/cache/resized-images/7edcc0064400322c630598d6928d8f82.jpg",
-     "page": "https://www.zwartecross.nl/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-2-t.jpg",
-     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/tmp/cache/resized-images/f4d30fccb9f1db0a67288e4fd4df76c5.jpg",
-     "page": "https://www.zwartecross.nl/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-3-t.jpg",
-     "orig": "https://www.zwartecross.nl/wp-content/uploads/sites/3/2026/07/ZC-Data-App.png",
-     "page": "https://www.zwartecross.nl/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-4-t.jpg",
-     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/images/background/elementen/images/algemeen_4.png",
-     "page": "https://www.zwartecross.nl/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-5-t.jpg",
-     "orig": "https://www.zwartecross.nl/wp-content/themes/fuzeZwarteCross/images/background/elementen/images/algemeen_5.png",
-     "page": "https://www.zwartecross.nl/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/zwarte-cross-2027-6-t.jpg",
-     "orig": "https://www.zwartecross.nl/wp-content/uploads/sites/3/2026/11/ZC_Ik-ga-naar-de-Zwarte-Cross-2027-9-16-scaled.jpg",
-     "page": "https://www.zwartecross.nl/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.zwartecross.nl/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 9,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Lichtenvoorde, Oost Gelre, Gelderland, Nederland (query: Lichtenvoorde, Netherlands).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "zwarte-cross-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/zwartecross",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.zwartecross.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/zwartecross",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.zwartecross.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/zwartecross",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.zwartecross.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/channel/UCgQwkjQ3O0uxY4Tmy3JjE9A",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.zwartecross.nl/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@zwartecrossfestival",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.zwartecross.nl/",
      "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
@@ -429720,15 +429929,15 @@ window.ATLASDATA={
  ],
  "sourceMissing": [],
  "counts": {
-  "conference": 1391,
+  "conference": 1392,
   "festival": 1531,
   "sports": 203,
-  "dated": 2565,
-  "dates_tba": 557,
+  "dated": 2578,
+  "dates_tba": 545,
   "postponed": 3,
-  "duplicates_merged": 270,
+  "duplicates_merged": 271,
   "regions": {
-   "europe": 1354,
+   "europe": 1355,
    "asia": 541,
    "middle_east": 157,
    "africa": 180,
@@ -429740,7 +429949,7 @@ window.ATLASDATA={
   "expo": 191,
   "hotels": 1087,
   "venues": 577,
-  "europe": 1354,
+  "europe": 1355,
   "asia": 541,
   "middle_east": 157,
   "africa": 180,
