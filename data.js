@@ -1,6 +1,6 @@
 window.ATLASDATA={
- "updated": "2026-12-07",
- "generated": "2026-12-07T08:05:18Z",
+ "updated": "2026-12-10",
+ "generated": "2026-12-10T08:23:14Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -18097,7 +18097,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
@@ -22470,9 +22470,14 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.dwtc.com/en/events/international-summit-for-aviation-training-isat-2026/",
      "field": "official"
+    },
+    {
+     "label": "Official (postponement notice)",
+     "url": "https://www.isat.aero/",
+     "field": "official (postponement notice)"
     }
    ],
-   "status": "upcoming",
+   "status": "postponed",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
@@ -41730,6 +41735,96 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://aricafuerzadelsol.cl/",
      "accessed_at": "2026-11-24T13:15:00+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-tenerife-carnival-2027",
+   "slug": "tenerife-carnival-2027",
+   "name": "Carnival of Santa Cruz de Tenerife 2027",
+   "website_url": "https://www.carnavaldetenerife.com/",
+   "start_date": "2027-01-22",
+   "end_date": "2027-02-28",
+   "city": "Santa Cruz de Tenerife",
+   "country": "Spain",
+   "region": "europe",
+   "venue": null,
+   "industry": "Culture",
+   "format": "In-person",
+   "organizer": "Ayuntamiento de Santa Cruz de Tenerife",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.carnavaldetenerife.com/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
+   "lat": 28.467178,
+   "lng": -16.2507843,
+   "precise": false,
+   "category": "culture",
+   "topics": [
+    "carnival"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.carnavaldetenerife.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://carnavaldetenerife.com/wp-content/uploads/2026/06/programa_carnaval_27.pdf",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Santa Cruz de Tenerife, Canarias, España (query: Santa Cruz de Tenerife, Spain).",
+   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "tenerife-carnival-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 13,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/carnavaldetenerife",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.carnavaldetenerife.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/carnavaldetenerife",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.carnavaldetenerife.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@carnavaltenerifeoficial",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.carnavaldetenerife.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
   },
@@ -62392,6 +62487,11 @@ window.ATLASDATA={
     {
      "label": "Official",
      "url": "https://www.fasnacht.ch/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.fasnachts-comite.ch/kalender/",
      "field": "official"
     }
    ],
@@ -107269,6 +107369,64 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-iaapa-expo-middle-east-2027",
+   "slug": "iaapa-expo-middle-east-2027",
+   "name": "IAAPA Expo Middle East 2027",
+   "website_url": "https://iaapa.org/expos-and-events/expo-middle-east",
+   "start_date": "2027-04-12",
+   "end_date": "2027-04-15",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "region": "uae",
+   "venue": "ADNEC Centre Abu Dhabi",
+   "industry": "Leisure, Sport and Travel",
+   "format": "In-person",
+   "organizer": "IAAPA (Global Association for the Attractions Industry)",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://iaapa.org/expos-and-events/expo-middle-east",
+   "last_scraped_at": "2026-12-10T09:30:00+01:00",
+   "notes": "Inaugural IAAPA Expo in the Middle East. Official page: education 12–15 April 2027, show floor 13–15 April 2027, ADNEC Centre Abu Dhabi. UAE dates are local (Gulf Standard Time, UTC+4).",
+   "lat": 24.4155908,
+   "lng": 54.4389723,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "attractions industry",
+    "amusement",
+    "leisure"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://iaapa.org/expos-and-events/expo-middle-east",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Pin reused from the existing ADNEC Centre Abu Dhabi geocode in events_uae.json (Nominatim, 2026-11-23: ADNEC Marina Hall, Khaleej Al Arabi Street, Abu Dhabi).",
+   "source_accessed_at": "2026-12-10T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "iaapa-expo-middle-east-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
+  },
+  {
    "event_id": "GCE-imf-world-bank-spring-meetings-2027",
    "slug": "imf-world-bank-spring-meetings-2027",
    "name": "IMF–World Bank Spring Meetings 2027",
@@ -108846,10 +109004,10 @@ window.ATLASDATA={
    "format": "In-person",
    "organizer": "InfoQ / C4Media",
    "expected_attendance": null,
-   "ticket_price_min": 2490.0,
-   "ticket_price_max": 2490.0,
+   "ticket_price_min": 2590.0,
+   "ticket_price_max": 2590.0,
    "currency": "GBP",
-   "ticket_price_text": "Conference (3 days): £2,490. A video-only pass is also mentioned. Official homepage, 23 Nov 2026.",
+   "ticket_price_text": "Conference (3 days): £2,590 (13% off, early-bird price valid until 12 January 2027; increases to £2,690 after that). Video-only pass £515. Official registration page, 10 Dec 2026.",
    "ticket_url": "https://qconlondon.com/registration/event/apr2027",
    "price_source_url": "https://qconlondon.com/",
    "sponsor_page_url": null,
@@ -108918,15 +109076,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "conference",
-   "price_checked_at": "2026-11-23",
+   "price_checked_at": "2026-12-10",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Queen Elizabeth II Conference Centre, 56, Broad Sanctuary, Westminster, Millbank, City of Westminster, Greater London, England, SW1P 3EE, United Kingdom (query: Queen Elizabeth II Conference Centre, Broad Sanctuary, London).",
    "source_accessed_at": "2026-11-23T18:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-23",
    "id": "qcon-london-2027",
    "also_categories": [],
-   "price_eur_min": 2888.4,
-   "price_eur_max": 2888.4,
+   "price_eur_min": 3004.4,
+   "price_eur_max": 3004.4,
    "has_price": true,
    "photoCredit": null,
    "socials": [
@@ -153666,6 +153824,69 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-bettercode-agentic-ai-summit-2027",
+   "slug": "bettercode-agentic-ai-summit-2027",
+   "name": "betterCode Agentic AI Summit 2027",
+   "website_url": "https://agenticai-summit.bettercode.eu/",
+   "start_date": "2027-06-01",
+   "end_date": "2027-06-02",
+   "city": "Munich",
+   "country": "Germany",
+   "region": "europe",
+   "venue": "IHK München und Oberbayern, Max-Joseph-Straße 2, 80333 München",
+   "industry": "AI",
+   "format": "In-person and online",
+   "organizer": "dpunkt.verlag / Rheinwerk Verlag and Heise Medien (betterCode)",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://agenticai-summit.bettercode.eu/",
+   "last_scraped_at": "2026-12-10T09:30:00+01:00",
+   "notes": "Official homepage: \"Agentic AI Summit 1. und 2. Juni 2027 · München\". The 2026 premiere ran as betterCode GenAI Summit in Mannheim. Ticket page says tickets go online in January; no prices published.",
+   "lat": 48.1425535,
+   "lng": 11.5709727,
+   "precise": true,
+   "category": "ai",
+   "topics": [
+    "agentic AI",
+    "software development",
+    "AI"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://agenticai-summit.bettercode.eu/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://agenticai-summit.bettercode.eu/location.php",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-10: 2, Max-Joseph-Straße, Maxvorstadt, München, Bayern, 80333, Deutschland (query: Max-Joseph-Straße 2, 80333 München). Pin is the official venue address (IHK München).",
+   "source_accessed_at": "2026-12-10T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "bettercode-agentic-ai-summit-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
+  },
+  {
    "event_id": "GCE-aisek-2027",
    "slug": "aisek-2027",
    "name": "AiSEK 2027",
@@ -155713,6 +155934,73 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:56:06+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-holland-festival-2027",
+   "slug": "holland-festival-2027",
+   "name": "Holland Festival 2027",
+   "website_url": "https://www.hollandfestival.nl/en",
+   "start_date": "2027-06-03",
+   "end_date": "2027-06-27",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "region": "europe",
+   "venue": null,
+   "industry": "Arts",
+   "format": "In-person",
+   "organizer": "Holland Festival",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.hollandfestival.nl/en",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
+   "lat": 52.3730796,
+   "lng": 4.8924534,
+   "precise": false,
+   "category": "arts",
+   "topics": [
+    "performing arts"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.hollandfestival.nl/en",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.hollandfestival.nl/nl/faq",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
+   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "holland-festival-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 29,
+   "ranking_basis": "estimate",
+   "size_estimate": "large"
   },
   {
    "event_id": "GCE-meremess-2027",
@@ -159762,6 +160050,65 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:28:00+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-waib-summit-monaco-2027",
+   "slug": "waib-summit-monaco-2027",
+   "name": "WAIB Summit Monaco 2027",
+   "website_url": "https://www.waibsummit.com/",
+   "start_date": "2027-06-07",
+   "end_date": "2027-06-08",
+   "city": "Monaco",
+   "country": "Monaco",
+   "region": "europe",
+   "venue": "One Monte-Carlo, Monaco",
+   "industry": "Crypto",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.waibsummit.com/",
+   "last_scraped_at": "2026-12-10T09:30:00+01:00",
+   "notes": "Third edition. Official homepage: \"June 7-8, 2027 One Monte-Carlo, Monaco... WAIB Summit Monaco 2027\". No ticket prices on the homepage.",
+   "lat": 43.7393907,
+   "lng": 7.4263367,
+   "precise": true,
+   "category": "crypto",
+   "topics": [
+    "web3",
+    "digital assets",
+    "AI",
+    "investment"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.waibsummit.com/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-10: One Monte-Carlo, Monte-Carlo, Monaco (query: One Monte-Carlo, Monaco). Pin is the official venue (One Monte-Carlo).",
+   "source_accessed_at": "2026-12-10T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "waib-summit-monaco-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-webinale-london-2027",
@@ -181835,7 +182182,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Петроварадинска тврђава, Прерадовићева, Подграђе, Стари Мајур, МЗ Петроварадин, Петроварадин, Град Нови Сад, Јужнобачки управни округ, Војводина, 21131, Србија (query: Petrovaradin Fortress, Novi Sad, Serbia).",
    "source_accessed_at": "2026-12-07T09:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-07",
+   "last_verified_at": "2026-12-10",
    "id": "exit-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -197224,6 +197571,80 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-bbc-proms-2027",
+   "slug": "bbc-proms-2027",
+   "name": "BBC Proms 2027",
+   "website_url": "https://www.bbc.co.uk/proms",
+   "start_date": "2027-07-16",
+   "end_date": "2027-09-11",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "europe",
+   "venue": "Royal Albert Hall, London",
+   "industry": "Arts",
+   "format": "In-person",
+   "organizer": "BBC",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.bbc.co.uk/proms",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
+   "lat": 51.501007,
+   "lng": -0.1774058,
+   "precise": true,
+   "category": "arts",
+   "topics": [
+    "classical music",
+    "concert series"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.bbc.co.uk/proms",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.bbc.co.uk/programmes/articles/2kSNxH9Cj9PT62ZzTnvWpYZ/the-bbc-proms-whats-it-all-about",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Royal Albert Hall, 4, Kensington Gore, Knightsbridge, City of Westminster, Greater London, England, SW7 2AP, United Kingdom (query: Royal Albert Hall, London, London, United Kingdom).",
+   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "bbc-proms-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "github",
+     "url": "https://github.com/facebook",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.bbc.co.uk/proms",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-bsides-cdmx-2027",
    "slug": "bsides-cdmx-2027",
    "name": "BSides CDMX 2027",
@@ -208508,6 +208929,74 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-monegros-2027",
+   "slug": "monegros-2027",
+   "name": "Monegros Desert Festival 2027",
+   "website_url": "https://www.monegrosfestival.com/",
+   "start_date": "2027-07-31",
+   "end_date": "2027-08-01",
+   "city": "Fraga",
+   "country": "Spain",
+   "region": "europe",
+   "venue": "Monegros Desert, N-II highway KM 416, Fraga (Huesca)",
+   "industry": "Music",
+   "format": "In-person",
+   "organizer": "Monegros Desert Festival",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.monegrosfestival.com/",
+   "last_scraped_at": "2026-11-23T18:45:00+01:00",
+   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
+   "lat": 41.4762813,
+   "lng": 0.2035917,
+   "precise": false,
+   "category": "music",
+   "topics": [
+    "electronic",
+    "techno"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.monegrosfestival.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://monegrosfestival.com/en/faqs",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Fraga, Bajo Cinca / Baix Cinca, Huesca, Aragón, 22520, España (query: Fraga, Spain).",
+   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "monegros-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "rank": 35,
+   "ranking_basis": "estimate",
+   "size_estimate": "large"
+  },
+  {
    "event_id": "GCE-national-eisteddfod-2027",
    "slug": "national-eisteddfod-2027",
    "name": "National Eisteddfod of Wales 2027",
@@ -209728,7 +210217,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Watergate Bay, Tregurrian, Newquay, Kernow / Cornwall, England, United Kingdom (query: Watergate Bay, Newquay, United Kingdom).",
    "source_accessed_at": "2026-12-07T09:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-07",
+   "last_verified_at": "2026-12-10",
    "id": "boardmasters-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -209911,6 +210400,11 @@ window.ATLASDATA={
     {
      "label": "Official",
      "url": "https://www.locarnofestival.ch/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.locarnofestival.ch/LFF/extra/rules-regulations.html",
      "field": "official"
     }
    ],
@@ -231638,6 +232132,65 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:27:38+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-helsinki-blockchain-week-2027",
+   "slug": "helsinki-blockchain-week-2027",
+   "name": "Helsinki Blockchain Week 2027",
+   "website_url": "https://helsinkiblockchainweek.io/",
+   "start_date": "2027-09-08",
+   "end_date": "2027-09-09",
+   "city": "Helsinki",
+   "country": "Finland",
+   "region": "europe",
+   "venue": "Messukeskus, Helsinki",
+   "industry": "Crypto",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": 350.0,
+   "ticket_price_max": 2500.0,
+   "currency": "EUR",
+   "ticket_price_text": "Official homepage, 10 Dec 2026: 'Early-bird passes from €350 · Core €1,000 · VIP €2,500 · Prices rise after the early-bird window.'",
+   "ticket_url": "https://helsinkiblockchainweek.io/",
+   "price_source_url": "https://helsinkiblockchainweek.io/",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://helsinkiblockchainweek.io/",
+   "last_scraped_at": "2026-12-10T09:30:00+01:00",
+   "notes": "Launch edition of Helsinki Blockchain Week. Official site headline: \"Helsinki Blockchain Week · 8–9 September 2027 · Messukeskus, Helsinki\". The site claims 3,000+ attendees (not stored as expected attendance).",
+   "lat": 60.2039049,
+   "lng": 24.9363322,
+   "precise": true,
+   "category": "crypto",
+   "topics": [
+    "blockchain",
+    "digital assets",
+    "web3",
+    "institutional finance"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://helsinkiblockchainweek.io/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": "2026-12-10",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-10: Helsingin Messukeskus, Rautatieläisenkatu, Itä-Pasila, Pasila, Helsinki, 00521, Suomi / Finland (query: Messukeskus, Helsinki, Finland). Pin is the official venue (Messukeskus).",
+   "source_accessed_at": "2026-12-10T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-10",
+   "id": "helsinki-blockchain-week-2027",
+   "also_categories": [],
+   "price_eur_min": 350.0,
+   "price_eur_max": 2500.0,
+   "has_price": true,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-infosek-2027",
@@ -284267,75 +284820,6 @@ window.ATLASDATA={
    "photoCredit": null
   },
   {
-   "event_id": "GCE-bbc-proms-2027",
-   "slug": "bbc-proms-2027",
-   "name": "BBC Proms 2027",
-   "website_url": "https://www.bbc.co.uk/proms",
-   "start_date": null,
-   "end_date": null,
-   "city": "London",
-   "country": "United Kingdom",
-   "region": "europe",
-   "venue": "Royal Albert Hall, London",
-   "industry": "Arts",
-   "format": "In-person",
-   "organizer": "BBC",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.bbc.co.uk/proms",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 51.501007,
-   "lng": -0.1774058,
-   "precise": true,
-   "category": "arts",
-   "topics": [
-    "classical music",
-    "concert series"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.bbc.co.uk/proms",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Royal Albert Hall, 4, Kensington Gore, Knightsbridge, City of Westminster, Greater London, England, SW7 2AP, United Kingdom (query: Royal Albert Hall, London, London, United Kingdom).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-12-07",
-   "id": "bbc-proms-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "github",
-     "url": "https://github.com/facebook",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.bbc.co.uk/proms",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-bigsound-2027",
    "slug": "bigsound-2027",
    "name": "BIGSOUND 2027",
@@ -287900,91 +288384,6 @@ window.ATLASDATA={
      "url": "https://www.youtube.com/user/prefrecife",
      "verified_via": "official_site_checked",
      "source_url": "https://carnaval.recife.pe.gov.br/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-tenerife-carnival-2027",
-   "slug": "tenerife-carnival-2027",
-   "name": "Carnival of Santa Cruz de Tenerife 2027",
-   "website_url": "https://www.carnavaldetenerife.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Santa Cruz de Tenerife",
-   "country": "Spain",
-   "region": "europe",
-   "venue": null,
-   "industry": "Culture",
-   "format": "In-person",
-   "organizer": "Ayuntamiento de Santa Cruz de Tenerife",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.carnavaldetenerife.com/",
-   "last_scraped_at": "2026-11-24T03:15:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 28.467178,
-   "lng": -16.2507843,
-   "precise": false,
-   "category": "culture",
-   "topics": [
-    "carnival"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.carnavaldetenerife.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 13,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Santa Cruz de Tenerife, Canarias, España (query: Santa Cruz de Tenerife, Spain).",
-   "source_accessed_at": "2026-11-24T03:15:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "tenerife-carnival-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/carnavaldetenerife",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.carnavaldetenerife.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/carnavaldetenerife",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.carnavaldetenerife.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@carnavaltenerifeoficial",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.carnavaldetenerife.com/",
      "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
@@ -300953,68 +301352,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-holland-festival-2027",
-   "slug": "holland-festival-2027",
-   "name": "Holland Festival 2027",
-   "website_url": "https://www.hollandfestival.nl/en",
-   "start_date": null,
-   "end_date": null,
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "region": "europe",
-   "venue": null,
-   "industry": "Arts",
-   "format": "In-person",
-   "organizer": "Holland Festival",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.hollandfestival.nl/en",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 52.3730796,
-   "lng": 4.8924534,
-   "precise": false,
-   "category": "arts",
-   "topics": [
-    "performing arts"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.hollandfestival.nl/en",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 29,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "holland-festival-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null
-  },
-  {
    "event_id": "GCE-hong-kong-fintech-week-2027",
    "slug": "hong-kong-fintech-week-2027",
    "name": "Hong Kong FinTech Week x StartmeupHK 2027",
@@ -310422,69 +310759,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-monegros-2027",
-   "slug": "monegros-2027",
-   "name": "Monegros Desert Festival 2027",
-   "website_url": "https://www.monegrosfestival.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Fraga",
-   "country": "Spain",
-   "region": "europe",
-   "venue": null,
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "Monegros Desert Festival",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.monegrosfestival.com/",
-   "last_scraped_at": "2026-11-24T03:15:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 41.4762813,
-   "lng": 0.2035917,
-   "precise": false,
-   "category": "music",
-   "topics": [
-    "electronic",
-    "techno"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.monegrosfestival.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 35,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Fraga, Bajo Cinca / Baix Cinca, Huesca, Aragón, 22520, España (query: Fraga, Spain).",
-   "source_accessed_at": "2026-11-24T03:15:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "monegros-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null
-  },
-  {
    "event_id": "GCE-morocco-gaming-expo-2027",
    "slug": "morocco-gaming-expo-2027",
    "name": "Morocco Gaming Expo 2027",
@@ -319032,7 +319306,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Budva, Opština Budva, Crna Gora / Црна Гора (query: Budva, Montenegro).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-07",
+   "last_verified_at": "2026-12-10",
    "id": "sea-dance-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -321732,130 +322006,6 @@ window.ATLASDATA={
    "photoCredit": null
   },
   {
-   "event_id": "GCE-trnsmt-2027",
-   "slug": "trnsmt-2027",
-   "name": "TRNSMT 2027",
-   "website_url": "https://trnsmtfest.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Glasgow",
-   "country": "United Kingdom",
-   "region": "europe",
-   "venue": "Glasgow Green",
-   "industry": "Music",
-   "format": "In-person",
-   "organizer": "DF Concerts / TRNSMT",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://trnsmtfest.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
-   "lat": 55.8477254,
-   "lng": -4.2344144,
-   "precise": true,
-   "category": "music",
-   "topics": [
-    "indie",
-    "rock",
-    "pop"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-1-t.jpg",
-     "orig": "https://trnsmt-2026.lon1.cdn.digitaloceanspaces.com/LoyleCarner_20.06.26_HopeHolmes--00592.jpg",
-     "page": "https://trnsmtfest.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-2-t.jpg",
-     "orig": "https://trnsmt-2026.lon1.cdn.digitaloceanspaces.com/beluga_lagoon-TRNSMT_2026-DAY_1-ryanjohnstonco-3.jpg",
-     "page": "https://trnsmtfest.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-3-t.jpg",
-     "orig": "https://trnsmt-2026.lon1.cdn.digitaloceanspaces.com/SonnyFodera_20.06.26_HopeHolmes--00358.jpg",
-     "page": "https://trnsmtfest.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/trnsmt-2027-4-t.jpg",
-     "orig": "https://trnsmt-2026.lon1.cdn.digitaloceanspaces.com/BongosBingo_20.06.26_HopeHolmes--00140.jpg",
-     "page": "https://trnsmtfest.com/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://trnsmtfest.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Glasgow Green, Oatlands, Glasgow, Glasgow City, Alba / Scotland, United Kingdom (query: Glasgow Green, Glasgow, United Kingdom).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-12-07",
-   "id": "trnsmt-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/TRNSMTfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://trnsmtfest.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/TRNSMTfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://trnsmtfest.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@trnsmtfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://trnsmtfest.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/TRNSMTfest",
-     "verified_via": "official_site_checked",
-     "source_url": "https://trnsmtfest.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-tai-hang-fire-dragon-dance-2027",
    "slug": "tai-hang-fire-dragon-dance-2027",
    "name": "Tai Hang Fire Dragon Dance 2027",
@@ -322884,7 +323034,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: The Regent's Park, Marylebone, City of Westminster, Greater London, England, NW1 4NR, United Kingdom (query: Regent's Park, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-07",
+   "last_verified_at": "2026-12-10",
    "id": "taste-of-london-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -326569,7 +326719,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Finsbury Park, Spiral 4 Southbound, Finsbury Park, London Borough of Islington, Greater London, England, N4 2DH, United Kingdom (query: Finsbury Park, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-07",
+   "last_verified_at": "2026-12-10",
    "id": "wireless-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -429929,19 +430079,19 @@ window.ATLASDATA={
  ],
  "sourceMissing": [],
  "counts": {
-  "conference": 1392,
-  "festival": 1531,
+  "conference": 1396,
+  "festival": 1530,
   "sports": 203,
-  "dated": 2578,
-  "dates_tba": 545,
-  "postponed": 3,
+  "dated": 2585,
+  "dates_tba": 540,
+  "postponed": 4,
   "duplicates_merged": 271,
   "regions": {
-   "europe": 1355,
+   "europe": 1357,
    "asia": 541,
    "middle_east": 157,
    "africa": 180,
-   "uae": 118,
+   "uae": 119,
    "oceania": 160,
    "north_america": 391,
    "south_america": 224
@@ -429949,11 +430099,11 @@ window.ATLASDATA={
   "expo": 191,
   "hotels": 1087,
   "venues": 577,
-  "europe": 1355,
+  "europe": 1357,
   "asia": 541,
   "middle_east": 157,
   "africa": 180,
-  "uae": 118,
+  "uae": 119,
   "oceania": 160,
   "north_america": 391,
   "south_america": 224
