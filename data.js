@@ -1,6 +1,6 @@
 window.ATLASDATA={
  "updated": "2026-12-10",
- "generated": "2026-12-10T08:23:14Z",
+ "generated": "2026-12-10T08:46:01Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -15639,7 +15639,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -17928,7 +17928,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 19,
    "ranking_basis": "estimate",
@@ -33052,80 +33052,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-industry-days-2027",
-   "slug": "industry-days-2027",
-   "name": "Industry Days by CfC St. Moritz 2027",
-   "website_url": "https://www.industry-days.com/",
-   "start_date": "2027-01-12",
-   "end_date": "2027-01-15",
-   "city": "St. Moritz",
-   "country": "Switzerland",
-   "region": "europe",
-   "venue": "Villa Beaulieu, St. Moritz",
-   "industry": "Crypto",
-   "format": "In-person",
-   "organizer": "Crypto Finance Conference AG",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.industry-days.com/",
-   "last_scraped_at": "2026-11-24T02:45:00+01:00",
-   "notes": "Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
-   "lat": 46.4978958,
-   "lng": 9.8392428,
-   "precise": false,
-   "category": "crypto",
-   "topics": [
-    "digital assets",
-    "finance",
-    "blockchain",
-    "deep tech"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.industry-days.com/",
-     "field": "official"
-    }
-   ],
-   "status": "upcoming",
-   "kind": "conference",
-   "rank": 39,
-   "ranking_basis": "estimate",
-   "size_estimate": "small",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'small' (under 10,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: St. Moritz, Maloja, Graubünden/Grischun/Grigioni, 7500, Schweiz / Suisse / Svizzera / Svizra (query: St. Moritz, Switzerland).",
-   "source_accessed_at": "2026-11-24T02:45:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "industry-days-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/cfc-st-moritz-industry-days",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.industry-days.com/",
-     "accessed_at": "2026-11-24T13:00:00+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-intersec-global-2027",
    "slug": "intersec-global-2027",
    "name": "Intersec Global 2027",
@@ -34941,6 +34867,80 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.igloofest.ca/",
      "accessed_at": "2026-11-24T13:10:00+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-industry-days-2027",
+   "slug": "industry-days-2027",
+   "name": "Industry Days by CfC St. Moritz 2027",
+   "website_url": "https://www.industry-days.com/",
+   "start_date": "2027-01-14",
+   "end_date": "2027-01-16",
+   "city": "St. Moritz",
+   "country": "Switzerland",
+   "region": "europe",
+   "venue": "Villa Beaulieu, St. Moritz",
+   "industry": "Crypto",
+   "format": "In-person",
+   "organizer": "Crypto Finance Conference AG",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.industry-days.com/",
+   "last_scraped_at": "2026-11-24T02:45:00+01:00",
+   "notes": "Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
+   "lat": 46.4978958,
+   "lng": 9.8392428,
+   "precise": false,
+   "category": "crypto",
+   "topics": [
+    "digital assets",
+    "finance",
+    "blockchain",
+    "deep tech"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.industry-days.com/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "rank": 39,
+   "ranking_basis": "estimate",
+   "size_estimate": "small",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'small' (under 10,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: St. Moritz, Maloja, Graubünden/Grischun/Grigioni, 7500, Schweiz / Suisse / Svizzera / Svizra (query: St. Moritz, Switzerland).",
+   "source_accessed_at": "2026-11-24T02:45:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-24",
+   "id": "industry-days-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/cfc-st-moritz-industry-days",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.industry-days.com/",
+     "accessed_at": "2026-11-24T13:00:00+01:00"
     }
    ]
   },
@@ -59964,7 +59964,7 @@ window.ATLASDATA={
    "ticket_price_min": null,
    "ticket_price_max": null,
    "currency": null,
-   "ticket_price_text": "Official site offer, accessed 23 Nov 2026: two General Attendee tickets for the price of one at €199 + VAT (until 27 Nov). Unit price not stated separately, so min/max left blank.",
+   "ticket_price_text": "Official site offer, accessed 10 Dec 2026: \"Tickets from €99 + VAT until December 17 only\" (previously: two General Attendee tickets for the price of one at €199 + VAT until 27 Nov, accessed 23 Nov 2026). Unit/regular price not stated, so min/max left blank.",
    "ticket_url": null,
    "price_source_url": "https://en.aifestival.it/",
    "sponsor_page_url": null,
