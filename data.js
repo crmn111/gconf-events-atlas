@@ -1,6 +1,6 @@
 window.ATLASDATA={
- "updated": "2026-12-10",
- "generated": "2026-12-10T08:46:01Z",
+ "updated": "2026-12-17",
+ "generated": "2026-12-17T08:21:16Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -17184,7 +17184,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 6,
    "ranking_basis": "estimate",
@@ -17266,7 +17266,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Excel, 1, Western Gateway, Custom House, London E16 1XL, United Kingdom (Nominatim type: conference_centre) (query: ExCeL, 1 Western Gateway, London E16).",
@@ -17612,7 +17612,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Dubai Exhibition Centre North, Exhibition Boulevard, مدينة إكسبو دبي, منطقة إكسبو 2020, دبي, الإمارات العربية المتحدة (query: Dubai Exhibition Centre, Expo City Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre (The GITEX Summit, 7 Dec) and Dubai Exhibition Centre, Expo City Dubai (expo, 8-11 Dec)).",
@@ -18320,7 +18320,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Dubai Exhibition Centre North, Exhibition Boulevard, مدينة إكسبو دبي, منطقة إكسبو 2020, دبي, الإمارات العربية المتحدة (query: Dubai Exhibition Centre, Expo City Dubai, United Arab Emirates). Pin is the official venue (Dubai Exhibition Centre, Expo City Dubai).",
@@ -18495,7 +18495,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Dubai Exhibition Centre North, Exhibition Boulevard, مدينة إكسبو دبي, منطقة إكسبو 2020, دبي, الإمارات العربية المتحدة (query: Dubai Exhibition Centre, Expo City Dubai, United Arab Emirates). Pin is the official venue (Dubai Exhibition Centre, Expo City Dubai).",
@@ -18575,7 +18575,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 7,
    "ranking_basis": "estimate",
@@ -18798,7 +18798,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: مركز إكسبو الشارقة, شارع التعاون, الخان, مدينة الشارقة, الشارقة, الإمارات العربية المتحدة (query: Expo Centre Sharjah, Sharjah, United Arab Emirates). Pin is the official venue (Expo Centre Sharjah).",
@@ -18876,7 +18876,7 @@ window.ATLASDATA={
      "field": "Previous listing (ADNEC venue calendar)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: ADNEC Marina Hall, Khaleej Al Arabi Street, Abu Dhabi (query: ADNEC, Abu Dhabi, United Arab Emirates). OSM has no single polygon named ADNEC Centre Abu Dhabi; this pin is the official ADNEC campus events_venue (Marina Hall) on Khaleej Al Arabi Street. Events may occupy other halls on the same campus.",
@@ -19501,7 +19501,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 48,
    "ranking_basis": "estimate",
@@ -43592,7 +43592,7 @@ window.ATLASDATA={
    "city": "Antwerp",
    "country": "Belgium",
    "region": "europe",
-   "venue": null,
+   "venue": "Hotel Ter Elst, Kattenbroek 1, 2650 Edegem (Antwerp)",
    "industry": "Tech",
    "format": "In-person",
    "organizer": "PHPBenelux",
@@ -43609,9 +43609,9 @@ window.ATLASDATA={
    "source_url": "https://phpcon.eu/",
    "last_scraped_at": "2026-11-24T03:00:00+01:00",
    "notes": "Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
-   "lat": 51.2211097,
-   "lng": 4.3997081,
-   "precise": false,
+   "lat": 51.1504642,
+   "lng": 4.4330083,
+   "precise": true,
    "category": "tech",
    "topics": [
     "PHP",
@@ -43632,6 +43632,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://phpcon.eu/",
      "field": "official"
+    },
+    {
+     "label": "Official (venue)",
+     "url": "https://phpcon.eu/venue",
+     "field": "official (venue)"
     }
    ],
    "status": "upcoming",
@@ -43643,7 +43648,7 @@ window.ATLASDATA={
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'small' (under 10,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Antwerpen, Vlaanderen, België / Belgique / Belgien (query: Antwerp, Belgium).",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-17: Ter Elst, 1, Kattenbroek, Edegem, Antwerpen, 2650, België (query: Hotel Ter Elst, Edegem). Pin is the official venue (Hotel Ter Elst).",
    "source_accessed_at": "2026-11-24T03:00:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-24",
@@ -53493,7 +53498,7 @@ window.ATLASDATA={
    "city": "Munich",
    "country": "Germany",
    "region": "europe",
-   "venue": null,
+   "venue": "Science Congress Center Munich (SCC München), Walther-von-Dyck-Straße 10, 85748 Garching bei München",
    "industry": "Tech",
    "format": "In-person",
    "organizer": "heise",
@@ -53510,9 +53515,9 @@ window.ATLASDATA={
    "source_url": "https://www.oop-konferenz.de/en",
    "last_scraped_at": "2026-11-24T02:30:00+01:00",
    "notes": "Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
-   "lat": 48.1371079,
-   "lng": 11.5753822,
-   "precise": false,
+   "lat": 48.2652571,
+   "lng": 11.6722122,
+   "precise": true,
    "category": "tech",
    "topics": [
     "software architecture",
@@ -53524,6 +53529,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.oop-konferenz.de/en",
      "field": "official"
+    },
+    {
+     "label": "Official (venue)",
+     "url": "https://tickets.heise-conferences.de/OOP2027/",
+     "field": "official (venue)"
     }
    ],
    "status": "upcoming",
@@ -53535,7 +53545,7 @@ window.ATLASDATA={
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'small' (under 10,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: München, Bayern, Deutschland (query: Munich, Germany).",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-17: Science Congress Center Munich, Walther-von-Dyck-Straße, Hochschul- und Forschungszentrum, Garching bei München, 85748 (query: Science Congress Center Munich). Pin is the official venue (SCC Munich).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-24",
@@ -94001,6 +94011,63 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-hipther-ai-summit-prague-2027",
+   "slug": "hipther-ai-summit-prague-2027",
+   "name": "HIPTHER AI Summit 2027",
+   "website_url": "https://hipther.com/events/prague/ai-summit/",
+   "start_date": "2027-03-25",
+   "end_date": "2027-03-25",
+   "city": "Prague",
+   "country": "Czech Republic",
+   "region": "europe",
+   "venue": "OREA Hotel Andel's Prague",
+   "industry": "AI",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": 199.0,
+   "ticket_price_max": 199.0,
+   "currency": "EUR",
+   "ticket_price_text": "Official event page, 17 Dec 2026: \"Admission: €199 (EUR)\".",
+   "ticket_url": "https://hipther.com/events/prague/ai-summit/",
+   "price_source_url": "https://hipther.com/events/prague/ai-summit/",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://hipther.com/events/prague/ai-summit/",
+   "last_scraped_at": "2026-12-17T09:30:00+01:00",
+   "notes": "One-day summit. Official page: \"25 March 2027 · Prague. One day. Strictly AI and cybersecurity.\" Venue: OREA Hotel Andels Praha. Part of HIPTHER's Prague week (Prague Summit 23–24 March).",
+   "lat": 50.0709484,
+   "lng": 14.4026011,
+   "precise": true,
+   "category": "ai",
+   "topics": [
+    "AI",
+    "cybersecurity"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://hipther.com/events/prague/ai-summit/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": "2026-12-17",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-17: OREA Hotel Andel's, Stroupežnického, Smíchov, Praha 5 (query: OREA Hotel Anděl Praha). Pin is the official venue.",
+   "source_accessed_at": "2026-12-17T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "hipther-ai-summit-prague-2027",
+   "also_categories": [],
+   "price_eur_min": 199.0,
+   "price_eur_max": 199.0,
+   "has_price": true,
+   "photoCredit": null
+  },
+  {
    "event_id": "GCE-inferno-metal-festival-2027",
    "slug": "inferno-metal-festival-2027",
    "name": "Inferno Metal Festival 2027",
@@ -106968,10 +107035,10 @@ window.ATLASDATA={
    "format": "In-person",
    "organizer": "Ethereum France",
    "expected_attendance": 8000,
-   "ticket_price_min": 590.0,
+   "ticket_price_min": 490.0,
    "ticket_price_max": 990.0,
    "currency": "EUR",
-   "ticket_price_text": "Full Pass currently 590 € incl. VAT (Wave 2, 16 Oct 2026–31 Jan 2027). Later waves: Late Pass 750 € (1 Feb–29 Mar 2027); Last Call 990 € (30 Mar–15 Apr 2027). Day Pass 200 € in Wave 3 and 320 € in Wave 4. Wave 1 Early Bird 390 € is sold out. Prices as published on ethcc.io, 23 Nov 2026.",
+   "ticket_price_text": "Full Pass currently 490 € incl. VAT (Christmas sale until 19 December 2026, then 590 € Wave 2 price until 31 Jan 2027). Later waves: Late Pass 750 € (1 Feb–29 Mar 2027); Last Call 990 € (30 Mar–15 Apr 2027). Day Pass 200 € in Wave 3 and 320 € in Wave 4. Prices as published on ethcc.io, 17 Dec 2026.",
    "ticket_url": "https://ethcc.io/",
    "price_source_url": "https://ethcc.io/",
    "sponsor_page_url": null,
@@ -107014,14 +107081,14 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "Official EthCC site (already recorded as “8000+”, re-checked 24 Nov 2026). Stored as 8,000 (organiser minimum).",
    "attendance_source_url": "https://ethcc.io/",
-   "price_checked_at": "2026-11-23",
+   "price_checked_at": "2026-12-17",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Palais des Festivals et des Congrès, 1, Boulevard de la Croisette, La Lepre, Cannes, Grasse, Alpes-Maritimes, Provence-Alpes-Côte d'Azur, France métropolitaine, 06400, France (query: Palais des Festivals, 1 Boulevard de la Croisette, Cannes).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-24",
    "id": "ethcc-10-2027",
    "also_categories": [],
-   "price_eur_min": 590.0,
+   "price_eur_min": 490.0,
    "price_eur_max": 990.0,
    "has_price": true,
    "photoCredit": null,
@@ -108449,6 +108516,89 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:49:06+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-genai-summit-eu-2027",
+   "slug": "genai-summit-eu-2027",
+   "name": "GenAI Summit EU 2027",
+   "website_url": "https://genaisummit.eu/",
+   "start_date": "2027-04-13",
+   "end_date": "2027-04-14",
+   "city": "Valencia",
+   "country": "Spain",
+   "region": "europe",
+   "venue": "Museu de les Ciències, Av. del Professor López Piñero 7, València",
+   "industry": "AI",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": 299.0,
+   "ticket_price_max": 599.0,
+   "currency": "EUR",
+   "ticket_price_text": "Official homepage, 17 Dec 2026: General Pass 299 € (launch price), Tech Lead pass 599 € (launch price), VAT included. Digital Streaming 99 € (online only, not counted in min/max).",
+   "ticket_url": "https://genaisummit.eu/",
+   "price_source_url": "https://genaisummit.eu/",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://genaisummit.eu/",
+   "last_scraped_at": "2026-12-17T09:30:00+01:00",
+   "notes": "Official homepage: \"April 13-14, 2027 · Museu de les Ciències, Valencia\" (JSON-LD startDate 2027-04-13, endDate 2027-04-14). Photos are from the 2026 edition on the official site.",
+   "lat": 39.4556449,
+   "lng": -0.3513033,
+   "precise": true,
+   "category": "ai",
+   "topics": [
+    "generative AI",
+    "AI agents",
+    "AI engineering"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/genai-summit-eu-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/genai-summit-eu-2027-1-t.jpg",
+     "orig": "https://genaisummit.eu/_astro/forum-panel-2026.AufGatHS_Z1vCOsB.webp?dpl=dpl_6ueExbm7L6UVns6a84FuVLUqiNet",
+     "page": "https://genaisummit.eu/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/genai-summit-eu-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/genai-summit-eu-2027-2-t.jpg",
+     "orig": "https://genaisummit.eu/_astro/tech-lead-audience-2026.DG1nQ4Ew_1aJROb.webp?dpl=dpl_6ueExbm7L6UVns6a84FuVLUqiNet",
+     "page": "https://genaisummit.eu/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/genai-summit-eu-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/genai-summit-eu-2027-3-t.jpg",
+     "orig": "https://genaisummit.eu/_astro/tech-lead-conversation-2026.B93AcgPP_Z2aHNaI.webp?dpl=dpl_6ueExbm7L6UVns6a84FuVLUqiNet",
+     "page": "https://genaisummit.eu/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://genaisummit.eu/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": "2026-12-17",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-17: Museu de les Ciències «Príncep Felip», Avinguda del Professor López Piñero, València (query: Museo de las Ciencias Príncipe Felipe). Pin is the official venue.",
+   "source_accessed_at": "2026-12-17T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "genai-summit-eu-2027",
+   "also_categories": [],
+   "price_eur_min": 299.0,
+   "price_eur_max": 599.0,
+   "has_price": true,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-google-cloud-next-2027",
@@ -115378,6 +115528,64 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:14:00+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-esann-2027",
+   "slug": "esann-2027",
+   "name": "ESANN 2027 – European Symposium on Artificial Neural Networks",
+   "website_url": "https://www.esann.org/home",
+   "start_date": "2027-04-21",
+   "end_date": "2027-04-23",
+   "city": "Bruges",
+   "country": "Belgium",
+   "region": "europe",
+   "venue": null,
+   "industry": "AI",
+   "format": "In-person and online",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.esann.org/home",
+   "last_scraped_at": "2026-12-17T09:30:00+01:00",
+   "notes": "Official homepage: \"Bruges (Belgium) and Online 21-23 April 2027... organized in hybrid mode, from Wednesday 21 to Friday 23 April 2027.\" Venue building not named.",
+   "lat": 51.2085526,
+   "lng": 3.226772,
+   "precise": false,
+   "category": "ai",
+   "topics": [
+    "artificial neural networks",
+    "machine learning",
+    "computational intelligence"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.esann.org/home",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-17: Brugge, West-Vlaanderen, België (query: Bruges, Belgium). City-level pin: the official page names Bruges but no building.",
+   "source_accessed_at": "2026-12-17T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "esann-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-eurofi-high-level-seminar-2027",
@@ -126738,12 +126946,12 @@ window.ATLASDATA={
    "format": "In-person",
    "organizer": "OMR",
    "expected_attendance": null,
-   "ticket_price_min": 499.0,
+   "ticket_price_min": 569.0,
    "ticket_price_max": 1999.0,
    "currency": "EUR",
-   "ticket_price_text": "OMR27 Festival Pass €499; OMR27 Black Pass €1,999 (official JSON-LD offers, tickets.omr.com/omr27).",
+   "ticket_price_text": "OMR27 Festival Pass €569 (shop shows €569.00, crossed-out €649.00); OMR27 Festival Black Pass €1,999. Official ticket shop tickets.omr.com/omr27 (rendered), 17 Dec 2026. The homepage JSON-LD still lists €499 (stale).",
    "ticket_url": "https://tickets.omr.com/omr27/",
-   "price_source_url": "https://omr.com/en/events/festival/",
+   "price_source_url": "https://tickets.omr.com/omr27/",
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
@@ -126814,6 +127022,11 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://omr.com/en/events/festival/",
      "field": "official"
+    },
+    {
+     "label": "Ticket price",
+     "url": "https://tickets.omr.com/omr27/",
+     "field": "ticket_price"
     }
    ],
    "status": "upcoming",
@@ -126824,14 +127037,14 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": "2026-11-23",
+   "price_checked_at": "2026-12-17",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Hamburg Messe und Congress GmbH, 1, Messeplatz, Hamburg Messe, St. Pauli, Hamburg-Mitte, Hamburg, 20357, Deutschland (query: Hamburg Messe, Messeplatz 1, Hamburg).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-24",
    "id": "omr-festival-2027",
    "also_categories": [],
-   "price_eur_min": 499.0,
+   "price_eur_min": 569.0,
    "price_eur_max": 1999.0,
    "has_price": true,
    "photoCredit": null,
@@ -127763,110 +127976,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null
-  },
-  {
-   "event_id": "GCE-gisec-global-2027",
-   "slug": "gisec-global-2027",
-   "name": "GISEC GLOBAL 2027",
-   "website_url": "https://gisec.ae/",
-   "start_date": "2027-05-04",
-   "end_date": "2027-05-06",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "region": "uae",
-   "venue": "Dubai Exhibition Centre, Expo City Dubai",
-   "industry": "Cybersecurity",
-   "format": "In-person",
-   "organizer": "inD Events",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://gisec.ae/",
-   "last_scraped_at": "2026-11-23T19:20:00+01:00",
-   "notes": "Official organiser site titles the 2027 edition GISEC GLOBAL I 4-6 May 2027 I Dubai. The official DEC venue listing JSON-LD instead gives 22-24 Jun 2027; the organiser dates are used and the conflict is recorded here. Venue is DEC, Expo City Dubai (the official site states the show moved there in 2026; the DEC listing also places the 2027 edition in the South Halls). UAE dates are local (Gulf Standard Time, UTC+4).",
-   "lat": 24.9661396,
-   "lng": 55.1496625,
-   "precise": true,
-   "category": "tech",
-   "topics": [
-    "cybersecurity",
-    "information security",
-    "technology"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/gisec-global-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/gisec-global-2027-1-t.jpg",
-     "orig": "https://gisec.ae/contents/theme-3/images/gallery/galleryimg243.jpg",
-     "page": "https://gisec.ae/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://gisec.ae/",
-     "field": "official"
-    }
-   ],
-   "status": "upcoming",
-   "kind": "conference",
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Dubai Exhibition Centre North, Exhibition Boulevard, مدينة إكسبو دبي, منطقة إكسبو 2020, دبي, الإمارات العربية المتحدة (query: Dubai Exhibition Centre, Expo City Dubai, United Arab Emirates). Pin is the official venue (Dubai Exhibition Centre, Expo City Dubai).",
-   "source_accessed_at": "2026-11-23T19:20:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "gisec-global-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/GISECDUBAI",
-     "verified_via": "official_site_checked",
-     "source_url": "https://gisec.ae/",
-     "accessed_at": "2026-11-24T14:14:00+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/GISECGlobal",
-     "verified_via": "official_site_checked",
-     "source_url": "https://gisec.ae/",
-     "accessed_at": "2026-11-24T14:14:00+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/channel/UCce8TfdocEHnUc76opaIh6w",
-     "verified_via": "official_site_checked",
-     "source_url": "https://gisec.ae/",
-     "accessed_at": "2026-11-24T14:14:00+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/gisecglobal",
-     "verified_via": "official_site_checked",
-     "source_url": "https://gisec.ae/",
-     "accessed_at": "2026-11-24T14:14:00+01:00"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/gisec-global",
-     "verified_via": "official_site_checked",
-     "source_url": "https://gisec.ae/",
-     "accessed_at": "2026-11-24T14:14:00+01:00"
-    }
-   ]
   },
   {
    "event_id": "GCE-industry-days-budapest-2027",
@@ -162790,7 +162899,7 @@ window.ATLASDATA={
    "ticket_price_min": null,
    "ticket_price_max": null,
    "currency": "EUR",
-   "ticket_price_text": "Festivalpass from EUR 279.99 incl. camping/parking/waste; VIP Festivalpass EUR 489.99 (via oeticket, official ticket page).",
+   "ticket_price_text": "Festivalpass EUR 289.99 incl. camping/parking/waste; Buddy & Me Festivalpass EUR 279.99; VIP Festivalpass EUR 499.99 (via oeticket, official ticket page novarock.at/tickets, 17 Dec 2026).",
    "ticket_url": "https://www.novarock.at/tickets/",
    "price_source_url": "https://www.novarock.at/tickets/",
    "sponsor_page_url": null,
@@ -162847,7 +162956,7 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": "2026-12-07",
+   "price_checked_at": "2026-12-17",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Pannonia Fields II, Katastralgemeinde Nickelsdorf, Nickelsdorf, Bezirk Neusiedl am See, Burgenland, 2425, Österreich (query: Pannonia Fields, Nickelsdorf, Nickelsdorf, Austria).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
@@ -162856,7 +162965,7 @@ window.ATLASDATA={
    "also_categories": [],
    "price_eur_min": null,
    "price_eur_max": null,
-   "has_price": false,
+   "has_price": true,
    "photoCredit": "Photo: Alfred Nitsch / Wikimedia Commons / CC BY-SA 3.0",
    "socials": [
     {
@@ -165894,6 +166003,64 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:56:06+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-ai4x-2027",
+   "slug": "ai4x-2027",
+   "name": "AI4X 2027 – AI for Science Conference",
+   "website_url": "https://ai4x.cc/2027",
+   "start_date": "2027-06-12",
+   "end_date": "2027-06-17",
+   "city": "Bremen",
+   "country": "Germany",
+   "region": "europe",
+   "venue": "Constructor University Campus, Bremen",
+   "industry": "AI",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://ai4x.cc/2027",
+   "last_scraped_at": "2026-12-17T09:30:00+01:00",
+   "notes": "Official page: \"Tutorial Weekend June 12–13, 2027 · Conference June 14–17, 2027 · Constructor University Campus, Bremen, Germany\". Third edition, first in Europe. Stored range 12–17 June covers the tutorial weekend and the conference.",
+   "lat": 53.1675194,
+   "lng": 8.6511191,
+   "precise": true,
+   "category": "ai",
+   "topics": [
+    "AI for science",
+    "deep tech",
+    "machine learning research"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://ai4x.cc/2027",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-17: Constructor University, 1, Campus Ring, Bremen (query: Constructor University, Campus Ring 1, Bremen, Germany). Pin is the official campus.",
+   "source_accessed_at": "2026-12-17T09:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "ai4x-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-kulturos-naktis-2027",
@@ -180314,6 +180481,110 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-gisec-global-2027",
+   "slug": "gisec-global-2027",
+   "name": "GISEC GLOBAL 2027",
+   "website_url": "https://gisec.ae/",
+   "start_date": "2027-06-29",
+   "end_date": "2027-07-01",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "region": "uae",
+   "venue": "Dubai Exhibition Centre, Expo City Dubai",
+   "industry": "Cybersecurity",
+   "format": "In-person",
+   "organizer": "inD Events",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://gisec.ae/",
+   "last_scraped_at": "2026-11-23T19:20:00+01:00",
+   "notes": "Official organiser site titles the 2027 edition GISEC GLOBAL I 4-6 May 2027 I Dubai. The official DEC venue listing JSON-LD instead gives 22-24 Jun 2027; the organiser dates are used and the conflict is recorded here. Venue is DEC, Expo City Dubai (the official site states the show moved there in 2026; the DEC listing also places the 2027 edition in the South Halls). UAE dates are local (Gulf Standard Time, UTC+4).",
+   "lat": 24.9661396,
+   "lng": 55.1496625,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "cybersecurity",
+    "information security",
+    "technology"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/gisec-global-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/gisec-global-2027-1-t.jpg",
+     "orig": "https://gisec.ae/contents/theme-3/images/gallery/galleryimg243.jpg",
+     "page": "https://gisec.ae/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://gisec.ae/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Dubai Exhibition Centre North, Exhibition Boulevard, مدينة إكسبو دبي, منطقة إكسبو 2020, دبي, الإمارات العربية المتحدة (query: Dubai Exhibition Centre, Expo City Dubai, United Arab Emirates). Pin is the official venue (Dubai Exhibition Centre, Expo City Dubai).",
+   "source_accessed_at": "2026-11-23T19:20:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "gisec-global-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/GISECDUBAI",
+     "verified_via": "official_site_checked",
+     "source_url": "https://gisec.ae/",
+     "accessed_at": "2026-11-24T14:14:00+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/GISECGlobal",
+     "verified_via": "official_site_checked",
+     "source_url": "https://gisec.ae/",
+     "accessed_at": "2026-11-24T14:14:00+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/channel/UCce8TfdocEHnUc76opaIh6w",
+     "verified_via": "official_site_checked",
+     "source_url": "https://gisec.ae/",
+     "accessed_at": "2026-11-24T14:14:00+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/gisecglobal",
+     "verified_via": "official_site_checked",
+     "source_url": "https://gisec.ae/",
+     "accessed_at": "2026-11-24T14:14:00+01:00"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/gisec-global",
+     "verified_via": "official_site_checked",
+     "source_url": "https://gisec.ae/",
+     "accessed_at": "2026-11-24T14:14:00+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-hideout-festival-2027",
    "slug": "hideout-festival-2027",
    "name": "Hideout Festival 2027",
@@ -185776,6 +186047,132 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-festival-avignon-2027",
+   "slug": "festival-avignon-2027",
+   "name": "Festival d'Avignon 2027",
+   "website_url": "https://festival-avignon.com/",
+   "start_date": "2027-07-03",
+   "end_date": "2027-07-24",
+   "city": "Avignon",
+   "country": "France",
+   "region": "europe",
+   "venue": null,
+   "industry": "Arts",
+   "format": "In-person",
+   "organizer": "Festival d'Avignon",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://festival-avignon.com/",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
+   "lat": 43.9492493,
+   "lng": 4.8059012,
+   "precise": false,
+   "category": "arts",
+   "topics": [
+    "theatre",
+    "performing arts"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-2-t.jpg",
+     "orig": "https://festival-avignon.com/storage/image/3/3_6a6767a5ec59b.jpeg",
+     "page": "https://festival-avignon.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-3-t.jpg",
+     "orig": "https://festival-avignon.com/storage/image/3/3_6a6767a5e8b84.jpeg",
+     "page": "https://festival-avignon.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-4-t.jpg",
+     "orig": "https://festival-avignon.com/storage/image/6/357806_6a673086b1b47.jpeg",
+     "page": "https://festival-avignon.com/",
+     "credit": null,
+     "caption": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-5-t.jpg",
+     "orig": "https://festival-avignon.com/storage/image/27/356527_6a1d581c26de9.jpeg",
+     "page": "https://festival-avignon.com/",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://festival-avignon.com/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "rank": 17,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84000, France (query: Avignon, France).",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-24",
+   "id": "festival-avignon-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/festival.avignon",
+     "verified_via": "official_site_checked",
+     "source_url": "https://festival-avignon.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/festivaldavignon",
+     "verified_via": "official_site_checked",
+     "source_url": "https://festival-avignon.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/festival-d%27avignon",
+     "verified_via": "official_site_checked",
+     "source_url": "https://festival-avignon.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@festivalavignon",
+     "verified_via": "official_site_checked",
+     "source_url": "https://festival-avignon.com/",
+     "accessed_at": "2026-11-24T14:43:53+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-film-festival-rathausplatz-2027",
    "slug": "film-festival-rathausplatz-2027",
    "name": "Film Festival Rathausplatz 2027",
@@ -187306,10 +187703,10 @@ window.ATLASDATA={
    "format": "In-person",
    "organizer": "Signal Week (formerly Paris Blockchain Week)",
    "expected_attendance": null,
-   "ticket_price_min": 799.0,
-   "ticket_price_max": 799.0,
+   "ticket_price_min": 849.0,
+   "ticket_price_max": 849.0,
    "currency": "EUR",
-   "ticket_price_text": "Pro, Summit Access: €799 (official JSON-LD offer, priceValidUntil 2026-11-25). Check the official ticket page for the current wave after that date.",
+   "ticket_price_text": "Pro, Summit Access: €849 +VAT (Super Early Bird), official tickets page https://www.signalweek.com/tickets, 17 Dec 2026. Other tiers on the same page: €1,799 +VAT and €3,499. JSON-LD offer €799 had priceValidUntil 2026-11-25 (stale).",
    "ticket_url": "https://www.signalweek.com/tickets",
    "price_source_url": "https://www.signalweek.com/",
    "sponsor_page_url": null,
@@ -187397,15 +187794,15 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "Official Signal Week / former Paris Blockchain Week pages (fetched 24 Nov 2026) stated “10,000+ Attendees” / “10K+ Attendees from 100+ countries.” Stored as 10,000 (organiser minimum). Paris Blockchain Week has been renamed Signal Week; this reused slug is that event.",
    "attendance_source_url": "https://www.signalweek.com/",
-   "price_checked_at": "2026-11-23",
+   "price_checked_at": "2026-12-17",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Palais des Congrès, Place de la Porte Maillot, Paris 17e, 75017, France (query: Palais des Congrès de Paris, Porte Maillot, Paris).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-24",
    "id": "signal-week-2027",
    "also_categories": [],
-   "price_eur_min": 799.0,
-   "price_eur_max": 799.0,
+   "price_eur_min": 849.0,
+   "price_eur_max": 849.0,
    "has_price": true,
    "photoCredit": null,
    "socials": [
@@ -253234,106 +253631,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-middle-east-cosmetics-show-2027",
-   "slug": "middle-east-cosmetics-show-2027",
-   "name": "Middle East Cosmetics Show 2027",
-   "website_url": "https://expo-centre.ae/event/middle-east-cosmetics-show-2027/",
-   "start_date": "2027-10-08",
-   "end_date": "2027-10-17",
-   "city": "Sharjah",
-   "country": "United Arab Emirates",
-   "region": "uae",
-   "venue": "Expo Centre Sharjah",
-   "industry": "Beauty",
-   "format": "In-person",
-   "organizer": null,
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://expo-centre.ae/event/middle-east-cosmetics-show-2027/",
-   "last_scraped_at": "2026-11-23T19:20:00+01:00",
-   "notes": "Odd clock times in some official JSON-LD records (for example 11:09:19) were treated as CMS artefacts; only the calendar dates were stored. UAE dates are local (Gulf Standard Time, UTC+4).",
-   "lat": 25.3115282,
-   "lng": 55.3707709,
-   "precise": true,
-   "category": "tech",
-   "topics": [
-    "cosmetics",
-    "beauty"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-1-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-2-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-3-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-4-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-5-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-6-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://expo-centre.ae/event/middle-east-cosmetics-show-2027/",
-     "field": "official"
-    }
-   ],
-   "status": "upcoming",
-   "kind": "conference",
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: مركز إكسبو الشارقة, شارع التعاون, الخان, مدينة الشارقة, الشارقة, الإمارات العربية المتحدة (query: Expo Centre Sharjah, Sharjah, United Arab Emirates). Pin is the official venue (Expo Centre Sharjah).",
-   "source_accessed_at": "2026-11-23T19:20:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "middle-east-cosmetics-show-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null
-  },
-  {
    "event_id": "GCE-pax-aus-2027",
    "slug": "pax-aus-2027",
    "name": "PAX Aus 2027",
@@ -274348,6 +274645,106 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-middle-east-cosmetics-show-2027",
+   "slug": "middle-east-cosmetics-show-2027",
+   "name": "Middle East Cosmetics Show 2027",
+   "website_url": "https://expo-centre.ae/event/middle-east-cosmetics-show-2027/",
+   "start_date": "2027-11-26",
+   "end_date": "2027-12-05",
+   "city": "Sharjah",
+   "country": "United Arab Emirates",
+   "region": "uae",
+   "venue": "Expo Centre Sharjah",
+   "industry": "Beauty",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://expo-centre.ae/event/middle-east-cosmetics-show-2027/",
+   "last_scraped_at": "2026-11-23T19:20:00+01:00",
+   "notes": "Odd clock times in some official JSON-LD records (for example 11:09:19) were treated as CMS artefacts; only the calendar dates were stored. UAE dates are local (Gulf Standard Time, UTC+4).",
+   "lat": 25.3115282,
+   "lng": 55.3707709,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "cosmetics",
+    "beauty"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-1-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-2-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-3-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-4-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-5-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/middle-east-cosmetics-show-2027-6-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://expo-centre.ae/event/middle-east-cosmetics-show-2027/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: مركز إكسبو الشارقة, شارع التعاون, الخان, مدينة الشارقة, الشارقة, الإمارات العربية المتحدة (query: Expo Centre Sharjah, Sharjah, United Arab Emirates). Pin is the official venue (Expo Centre Sharjah).",
+   "source_accessed_at": "2026-11-23T19:20:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "middle-east-cosmetics-show-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
+  },
+  {
    "event_id": "GCE-motogp-valencia-2027",
    "slug": "motogp-valencia-2027",
    "name": "MotoGP Grand Prix of Valencia 2027",
@@ -275117,17 +275514,17 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-surfex-2027",
-   "slug": "surfex-2027",
-   "name": "Surfex 2027",
-   "website_url": "https://expo-centre.ae/event/surfex-2027/",
-   "start_date": "2027-12-07",
+   "event_id": "GCE-gitex-global-2027",
+   "slug": "gitex-global-2027",
+   "name": "GITEX GLOBAL 2027",
+   "website_url": "https://www.gitex.com/",
+   "start_date": "2027-12-06",
    "end_date": "2027-12-09",
-   "city": "Sharjah",
+   "city": "Dubai",
    "country": "United Arab Emirates",
    "region": "uae",
-   "venue": "Expo Centre Sharjah",
-   "industry": "Coatings / Surface finishing",
+   "venue": "Dubai Exhibition Centre, Expo City Dubai",
+   "industry": "Tech",
    "format": "In-person",
    "organizer": null,
    "expected_attendance": null,
@@ -275140,76 +275537,43 @@ window.ATLASDATA={
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
-   "source_url": "https://expo-centre.ae/event/surfex-2027/",
-   "last_scraped_at": "2026-11-23T19:20:00+01:00",
-   "notes": "Odd clock times in some official JSON-LD records (for example 11:09:19) were treated as CMS artefacts; only the calendar dates were stored. UAE dates are local (Gulf Standard Time, UTC+4).",
-   "lat": 25.3115282,
-   "lng": 55.3707709,
+   "source_url": "https://www.gitex.com/about",
+   "last_scraped_at": "2026-12-17T09:30:00+01:00",
+   "notes": "Official About page: \"ABOUT GITEX GLOBAL 2027... 6–9 December 2027 | Dubai Exhibition Centre, Expo City Dubai\" and \"GITEX SUMMIT | 6 December 2027\". The photo shows the GITEX GLOBAL 2025 floor from the official site. UAE dates are local (Gulf Standard Time, UTC+4).",
+   "lat": 24.9661396,
+   "lng": 55.1496625,
    "precise": true,
    "category": "tech",
    "topics": [
-    "coatings",
-    "surface technology"
+    "technology",
+    "AI",
+    "digital economy"
    ],
    "photos": [
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-1-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-2-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-3-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-4-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-5-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-6-t.jpg",
-     "orig": null,
-     "page": null,
-     "credit": null
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/gitex-global-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/gitex-global-2027-1-t.jpg",
+     "orig": "https://www.gitex.com/theme26/images/GitexAbout-provocative.jpg",
+     "page": "https://www.gitex.com/about",
+     "credit": null,
+     "caption": null
     }
    ],
    "sources": [
     {
      "label": "Official",
-     "url": "https://expo-centre.ae/event/surfex-2027/",
+     "url": "https://www.gitex.com/about",
      "field": "official"
     }
    ],
    "status": "upcoming",
    "kind": "conference",
    "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: مركز إكسبو الشارقة, شارع التعاون, الخان, مدينة الشارقة, الشارقة, الإمارات العربية المتحدة (query: Expo Centre Sharjah, Sharjah, United Arab Emirates). Pin is the official venue (Expo Centre Sharjah).",
-   "source_accessed_at": "2026-11-23T19:20:00+01:00",
+   "geo_note": "Pin reused from the existing Dubai Exhibition Centre, Expo City Dubai geocode in events_uae.json.",
+   "source_accessed_at": "2026-12-17T09:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
-   "id": "surfex-2027",
+   "last_verified_at": "2026-12-17",
+   "id": "gitex-global-2027",
    "also_categories": [],
    "price_eur_min": null,
    "price_eur_max": null,
@@ -275422,6 +275786,106 @@ window.ATLASDATA={
      "accessed_at": "2026-11-24T14:44:01+01:00"
     }
    ]
+  },
+  {
+   "event_id": "GCE-surfex-2027",
+   "slug": "surfex-2027",
+   "name": "Surfex 2027",
+   "website_url": "https://expo-centre.ae/event/surfex-2027/",
+   "start_date": "2027-12-13",
+   "end_date": "2027-12-15",
+   "city": "Sharjah",
+   "country": "United Arab Emirates",
+   "region": "uae",
+   "venue": "Expo Centre Sharjah",
+   "industry": "Coatings / Surface finishing",
+   "format": "In-person",
+   "organizer": null,
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://expo-centre.ae/event/surfex-2027/",
+   "last_scraped_at": "2026-11-23T19:20:00+01:00",
+   "notes": "Odd clock times in some official JSON-LD records (for example 11:09:19) were treated as CMS artefacts; only the calendar dates were stored. UAE dates are local (Gulf Standard Time, UTC+4).",
+   "lat": 25.3115282,
+   "lng": 55.3707709,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "coatings",
+    "surface technology"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-1-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-2-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-3-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-4-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-5-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    },
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/surfex-2027-6-t.jpg",
+     "orig": null,
+     "page": null,
+     "credit": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://expo-centre.ae/event/surfex-2027/",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: مركز إكسبو الشارقة, شارع التعاون, الخان, مدينة الشارقة, الشارقة, الإمارات العربية المتحدة (query: Expo Centre Sharjah, Sharjah, United Arab Emirates). Pin is the official venue (Expo Centre Sharjah).",
+   "source_accessed_at": "2026-11-23T19:20:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-17",
+   "id": "surfex-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null
   },
   {
    "event_id": "GCE-afc-asian-cup-2027",
@@ -296845,132 +297309,6 @@ window.ATLASDATA={
      "url": "https://www.youtube.com/@desarrollabiobio2826",
      "verified_via": "official_site_checked",
      "source_url": "https://desarrollabiobio.cl/aprueban-fondos-para-las-proximas-tres-versiones-del-rec-a-cargo-de-desarrolla-biobio/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-festival-avignon-2027",
-   "slug": "festival-avignon-2027",
-   "name": "Festival d'Avignon 2027",
-   "website_url": "https://festival-avignon.com/",
-   "start_date": null,
-   "end_date": null,
-   "city": "Avignon",
-   "country": "France",
-   "region": "europe",
-   "venue": null,
-   "industry": "Arts",
-   "format": "In-person",
-   "organizer": "Festival d'Avignon",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://festival-avignon.com/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
-   "lat": 43.9492493,
-   "lng": 4.8059012,
-   "precise": false,
-   "category": "arts",
-   "topics": [
-    "theatre",
-    "performing arts"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-2-t.jpg",
-     "orig": "https://festival-avignon.com/storage/image/3/3_6a6767a5ec59b.jpeg",
-     "page": "https://festival-avignon.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-3-t.jpg",
-     "orig": "https://festival-avignon.com/storage/image/3/3_6a6767a5e8b84.jpeg",
-     "page": "https://festival-avignon.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-4-t.jpg",
-     "orig": "https://festival-avignon.com/storage/image/6/357806_6a673086b1b47.jpeg",
-     "page": "https://festival-avignon.com/",
-     "credit": null,
-     "caption": null
-    },
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/festival-avignon-2027-5-t.jpg",
-     "orig": "https://festival-avignon.com/storage/image/27/356527_6a1d581c26de9.jpeg",
-     "page": "https://festival-avignon.com/",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://festival-avignon.com/",
-     "field": "official"
-    }
-   ],
-   "status": "dates TBA",
-   "kind": "festival",
-   "rank": 17,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Avignon, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84000, France (query: Avignon, France).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "festival-avignon-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/festival.avignon",
-     "verified_via": "official_site_checked",
-     "source_url": "https://festival-avignon.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/festivaldavignon",
-     "verified_via": "official_site_checked",
-     "source_url": "https://festival-avignon.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/festival-d%27avignon",
-     "verified_via": "official_site_checked",
-     "source_url": "https://festival-avignon.com/",
-     "accessed_at": "2026-11-24T14:43:53+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@festivalavignon",
-     "verified_via": "official_site_checked",
-     "source_url": "https://festival-avignon.com/",
      "accessed_at": "2026-11-24T14:43:53+01:00"
     }
    ]
@@ -319306,7 +319644,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Budva, Opština Budva, Crna Gora / Црна Гора (query: Budva, Montenegro).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-10",
+   "last_verified_at": "2026-12-17",
    "id": "sea-dance-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -323034,7 +323372,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: The Regent's Park, Marylebone, City of Westminster, Greater London, England, NW1 4NR, United Kingdom (query: Regent's Park, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-10",
+   "last_verified_at": "2026-12-17",
    "id": "taste-of-london-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -326719,7 +327057,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Finsbury Park, Spiral 4 Southbound, Finsbury Park, London Borough of Islington, Greater London, England, N4 2DH, United Kingdom (query: Finsbury Park, London, London, United Kingdom).",
    "source_accessed_at": "2026-11-23T18:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-10",
+   "last_verified_at": "2026-12-17",
    "id": "wireless-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -430079,19 +430417,19 @@ window.ATLASDATA={
  ],
  "sourceMissing": [],
  "counts": {
-  "conference": 1396,
+  "conference": 1401,
   "festival": 1530,
   "sports": 203,
-  "dated": 2585,
-  "dates_tba": 540,
+  "dated": 2591,
+  "dates_tba": 539,
   "postponed": 4,
   "duplicates_merged": 271,
   "regions": {
-   "europe": 1357,
+   "europe": 1361,
    "asia": 541,
    "middle_east": 157,
    "africa": 180,
-   "uae": 119,
+   "uae": 120,
    "oceania": 160,
    "north_america": 391,
    "south_america": 224
@@ -430099,11 +430437,11 @@ window.ATLASDATA={
   "expo": 191,
   "hotels": 1087,
   "venues": 577,
-  "europe": 1357,
+  "europe": 1361,
   "asia": 541,
   "middle_east": 157,
   "africa": 180,
-  "uae": 119,
+  "uae": 120,
   "oceania": 160,
   "north_america": 391,
   "south_america": 224
