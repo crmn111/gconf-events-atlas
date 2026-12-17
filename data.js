@@ -1,6 +1,6 @@
 window.ATLASDATA={
  "updated": "2026-12-17",
- "generated": "2026-12-17T08:21:16Z",
+ "generated": "2026-12-17T08:27:38Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -19268,7 +19268,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 19,
    "ranking_basis": "estimate",
