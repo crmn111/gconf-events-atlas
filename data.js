@@ -1,6 +1,6 @@
 window.ATLASDATA={
- "updated": "2026-12-17",
- "generated": "2026-12-17T08:27:38Z",
+ "updated": "2026-12-21",
+ "generated": "2026-12-21T08:08:53Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -22564,13 +22564,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-21",
    "id": "asia-baby-children-maternity-exhibition-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -22699,13 +22699,13 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-21",
    "id": "china-home-life-2026-1",
    "also_categories": [],
    "price_eur_min": null,
@@ -22810,13 +22810,13 @@ window.ATLASDATA={
      "field": "Previous listing"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheikh Rashid Tower, شارع الشيخ خليفة بن زايد, Sheikh Zayed Road, مركز التجاري 2, المركز التجاري, دبي, الإمارات العربية المتحدة (query: Dubai World Trade Centre, Sheikh Zayed Road, Dubai, United Arab Emirates). Pin is the official venue (Dubai World Trade Centre).",
    "source_accessed_at": "2026-11-23T19:20:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-21",
    "id": "international-appliance-and-electronics-show-2026-1",
    "also_categories": [],
    "price_eur_min": null,
