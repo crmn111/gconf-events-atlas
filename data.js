@@ -1,6 +1,6 @@
 window.ATLASDATA={
  "updated": "2026-12-28",
- "generated": "2026-12-28T08:19:09Z",
+ "generated": "2026-12-28T08:22:38Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -59974,7 +59974,7 @@ window.ATLASDATA={
    "ticket_price_min": null,
    "ticket_price_max": null,
    "currency": null,
-   "ticket_price_text": "Official site offer, accessed 10 Dec 2026: \"Tickets from €99 + VAT until December 17 only\" (previously: two General Attendee tickets for the price of one at €199 + VAT until 27 Nov, accessed 23 Nov 2026). Unit/regular price not stated, so min/max left blank.",
+   "ticket_price_text": "Official site offer, accessed 28 Dec 2026: \"ENDS ON JAN. 21: Tickets on offer starting from 149€+vat!\" (previously: \"Tickets from €99 + VAT until December 17 only\", accessed 10 Dec 2026). Unit/regular price not stated, so min/max left blank.",
    "ticket_url": null,
    "price_source_url": "https://en.aifestival.it/",
    "sponsor_page_url": null,
@@ -60007,7 +60007,7 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": "2026-11-23",
+   "price_checked_at": "2026-12-28",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Milano, Rodano, Milano, Lombardia, Italia (query: Milan, Italy).",
    "source_accessed_at": "2026-11-24T02:40:00+01:00",
    "x_handle": null,
@@ -107098,10 +107098,10 @@ window.ATLASDATA={
    "format": "In-person",
    "organizer": "Ethereum France",
    "expected_attendance": 8000,
-   "ticket_price_min": 490.0,
+   "ticket_price_min": 590.0,
    "ticket_price_max": 990.0,
    "currency": "EUR",
-   "ticket_price_text": "Full Pass currently 490 € incl. VAT (Christmas sale until 19 December 2026, then 590 € Wave 2 price until 31 Jan 2027). Later waves: Late Pass 750 € (1 Feb–29 Mar 2027); Last Call 990 € (30 Mar–15 Apr 2027). Day Pass 200 € in Wave 3 and 320 € in Wave 4. Prices as published on ethcc.io, 17 Dec 2026.",
+   "ticket_price_text": "Full Pass currently 590 € incl. VAT (Wave 2, on sale until 31 Jan 2027). Later waves: Late Pass 750 € (1 Feb–29 Mar 2027); Last Call 990 € (30 Mar–15 Apr 2027). Day Pass 200 € in Wave 3 and 320 € in Wave 4. Prices as published on ethcc.io, 28 Dec 2026.",
    "ticket_url": "https://ethcc.io/",
    "price_source_url": "https://ethcc.io/",
    "sponsor_page_url": null,
@@ -107144,14 +107144,14 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "Official EthCC site (already recorded as “8000+”, re-checked 24 Nov 2026). Stored as 8,000 (organiser minimum).",
    "attendance_source_url": "https://ethcc.io/",
-   "price_checked_at": "2026-12-17",
+   "price_checked_at": "2026-12-28",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Palais des Festivals et des Congrès, 1, Boulevard de la Croisette, La Lepre, Cannes, Grasse, Alpes-Maritimes, Provence-Alpes-Côte d'Azur, France métropolitaine, 06400, France (query: Palais des Festivals, 1 Boulevard de la Croisette, Cannes).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-11-24",
    "id": "ethcc-10-2027",
    "also_categories": [],
-   "price_eur_min": 490.0,
+   "price_eur_min": 590.0,
    "price_eur_max": 990.0,
    "has_price": true,
    "photoCredit": null,
@@ -188880,106 +188880,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-machina-summit-2027",
-   "slug": "machina-summit-2027",
-   "name": "MACHINA Summit 2027",
-   "website_url": "https://machinasummit.com/",
-   "start_date": "2027-07-07",
-   "end_date": "2027-07-08",
-   "city": "Paris",
-   "country": "France",
-   "region": "europe",
-   "venue": "Palais des Congrès de Paris, 2 Place de la Porte Maillot, 75017 Paris",
-   "industry": "AI",
-   "format": "In-person",
-   "organizer": "MACHINA / RAISE",
-   "expected_attendance": null,
-   "ticket_price_min": 799.0,
-   "ticket_price_max": 3499.0,
-   "currency": "EUR",
-   "ticket_price_text": "Pro pass €799 excl. VAT; further official JSON-LD / ticket-page tiers include Premium and VIP (Premium €1,799 and VIP €3,499 excl. VAT were listed on the official tickets page). Official ticket URL https://machinasummit.com/checkout.",
-   "ticket_url": "https://machinasummit.com/tickets",
-   "price_source_url": "https://machinasummit.com/tickets",
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://machinasummit.com/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "A MACHINA Gala is listed on 8 July 2027 at Château de Versailles; that is a related evening event, not a change of the summit venue. Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
-   "lat": 48.87845,
-   "lng": 2.28376,
-   "precise": true,
-   "category": "ai",
-   "topics": [
-    "physical AI",
-    "robotics"
-   ],
-   "photos": [
-    {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/machina-summit-2027-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/machina-summit-2027-1-t.jpg",
-     "orig": "https://machinasummit.com/_next/image?url=%2Fimages%2Fvenues%2Fversailles-gala-fireworks.jpg&w=3840&q=75&dpl=dpl_5udoy7TsspBU91GG6UC7546pWrjy",
-     "page": "https://machinasummit.com/tickets",
-     "credit": null,
-     "caption": null
-    }
-   ],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://machinasummit.com/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://machinasummit.com/tickets",
-     "field": "official"
-    }
-   ],
-   "status": "upcoming",
-   "kind": "conference",
-   "rank": 59,
-   "ranking_basis": "estimate",
-   "size_estimate": "medium",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'medium' (10,000-30,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": "2026-11-23",
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Palais des Congrès, Place de la Porte Maillot, Paris 17e, 75017, France (query: Palais des Congrès de Paris, Porte Maillot, Paris).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "machina-summit-2027",
-   "also_categories": [],
-   "price_eur_min": 799.0,
-   "price_eur_max": 3499.0,
-   "has_price": true,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/machinasummit",
-     "verified_via": "official_site_checked",
-     "source_url": "https://machinasummit.com/",
-     "accessed_at": "2026-11-24T14:27:38+01:00"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/MACHINASUMMIT",
-     "verified_via": "official_site_checked",
-     "source_url": "https://machinasummit.com/",
-     "accessed_at": "2026-11-24T14:27:38+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/machinasummit",
-     "verified_via": "official_site_checked",
-     "source_url": "https://machinasummit.com/",
-     "accessed_at": "2026-11-24T14:27:38+01:00"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-mad-cool-2027",
    "slug": "mad-cool-2027",
    "name": "Mad Cool Festival 2027",
@@ -190502,6 +190402,106 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://paris.japan-expo.com/en",
      "accessed_at": "2026-11-24T15:04:37+01:00"
+    }
+   ]
+  },
+  {
+   "event_id": "GCE-machina-summit-2027",
+   "slug": "machina-summit-2027",
+   "name": "MACHINA Summit 2027",
+   "website_url": "https://machinasummit.com/",
+   "start_date": "2027-07-08",
+   "end_date": "2027-07-09",
+   "city": "Paris",
+   "country": "France",
+   "region": "europe",
+   "venue": "Palais des Congrès de Paris, 2 Place de la Porte Maillot, 75017 Paris",
+   "industry": "AI",
+   "format": "In-person",
+   "organizer": "MACHINA / RAISE",
+   "expected_attendance": null,
+   "ticket_price_min": 949.0,
+   "ticket_price_max": 3999.0,
+   "currency": "EUR",
+   "ticket_price_text": "Early Bird, official tickets page 28 Dec 2026, excl. VAT: Pro €949 (full price €1,099); Premium €2,099 (full price €2,499); VIP €3,999 (full price €4,699).",
+   "ticket_url": "https://machinasummit.com/tickets",
+   "price_source_url": "https://machinasummit.com/tickets",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://machinasummit.com/",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "A MACHINA Gala is listed on 8 July 2027 at Château de Versailles; that is a related evening event, not a change of the summit venue. Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
+   "lat": 48.87845,
+   "lng": 2.28376,
+   "precise": true,
+   "category": "ai",
+   "topics": [
+    "physical AI",
+    "robotics"
+   ],
+   "photos": [
+    {
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/machina-summit-2027-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/machina-summit-2027-1-t.jpg",
+     "orig": "https://machinasummit.com/_next/image?url=%2Fimages%2Fvenues%2Fversailles-gala-fireworks.jpg&w=3840&q=75&dpl=dpl_5udoy7TsspBU91GG6UC7546pWrjy",
+     "page": "https://machinasummit.com/tickets",
+     "credit": null,
+     "caption": null
+    }
+   ],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://machinasummit.com/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://machinasummit.com/tickets",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "rank": 59,
+   "ranking_basis": "estimate",
+   "size_estimate": "medium",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'medium' (10,000-30,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": "2026-12-28",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Palais des Congrès, Place de la Porte Maillot, Paris 17e, 75017, France (query: Palais des Congrès de Paris, Porte Maillot, Paris).",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-11-24",
+   "id": "machina-summit-2027",
+   "also_categories": [],
+   "price_eur_min": 949.0,
+   "price_eur_max": 3999.0,
+   "has_price": true,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/machinasummit",
+     "verified_via": "official_site_checked",
+     "source_url": "https://machinasummit.com/",
+     "accessed_at": "2026-11-24T14:27:38+01:00"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/MACHINASUMMIT",
+     "verified_via": "official_site_checked",
+     "source_url": "https://machinasummit.com/",
+     "accessed_at": "2026-11-24T14:27:38+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/machinasummit",
+     "verified_via": "official_site_checked",
+     "source_url": "https://machinasummit.com/",
+     "accessed_at": "2026-11-24T14:27:38+01:00"
     }
    ]
   },
