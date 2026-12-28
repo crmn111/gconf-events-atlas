@@ -1,6 +1,6 @@
 window.ATLASDATA={
  "updated": "2026-12-28",
- "generated": "2026-12-28T08:22:38Z",
+ "generated": "2026-12-28T08:25:44Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -276001,48 +276001,48 @@ window.ATLASDATA={
    ],
    "photos": [
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-1.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-1-t.jpg",
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-1.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-1-t.jpg",
      "orig": "https://media.umbraco.io/dwtc-new/ltihm503/1-1.jpg",
      "page": "https://www.dwtc.com/en/events/china-home-life-2026-1/",
      "credit": null,
      "caption": null
     },
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-2.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-2-t.jpg",
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-2.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-2-t.jpg",
      "orig": "https://media.umbraco.io/dwtc-new/pp4d1oxq/2-1.jpg",
      "page": "https://www.dwtc.com/en/events/china-home-life-2026-1/",
      "credit": null,
      "caption": null
     },
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-3.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-3-t.jpg",
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-3.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-3-t.jpg",
      "orig": "https://media.umbraco.io/dwtc-new/i2wa3hfo/3.png",
      "page": "https://www.dwtc.com/en/events/china-home-life-2026-1/",
      "credit": null,
      "caption": null
     },
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-4.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-4-t.jpg",
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-4.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-4-t.jpg",
      "orig": "https://media.umbraco.io/dwtc-new/243boej5/4.png",
      "page": "https://www.dwtc.com/en/events/china-home-life-2026-1/",
      "credit": null,
      "caption": null
     },
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-5.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-5-t.jpg",
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-5.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-5-t.jpg",
      "orig": "https://media.umbraco.io/dwtc-new/mxtpp5wa/5.png",
      "page": "https://www.dwtc.com/en/events/china-home-life-2026-1/",
      "credit": null,
      "caption": null
     },
     {
-     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-6.jpg",
-     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2027-12-6-t.jpg",
+     "src": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-6.jpg",
+     "thumb": "https://pub-e858463479f64cd7bcc799a8cb8dd93c.r2.dev/img/events/china-home-life-2026-1-6-t.jpg",
      "orig": "https://media.umbraco.io/dwtc-new/g53dazcg/6.png",
      "page": "https://www.dwtc.com/en/events/china-home-life-2026-1/",
      "credit": null,
