@@ -1,6 +1,6 @@
 window.ATLASDATA={
  "updated": "2026-12-31",
- "generated": "2026-12-31T08:11:19Z",
+ "generated": "2026-12-31T08:22:46Z",
  "scope": "Conferences, festivals and sports in Europe, the UAE, the Middle East, North America, South America, Oceania, Asia, and Africa",
  "regions": [
   "europe",
@@ -80,7 +80,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 7,
    "ranking_basis": "estimate",
@@ -92,7 +92,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Tallinn, Harju County, Estonia (query: Tallinn, Estonia). Official pages describe a city-wide biennale in Tallinn (opening week 9–13 September 2026); the pin is city-level. Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "tab-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -316,7 +316,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 3,
    "ranking_basis": "estimate",
@@ -328,7 +328,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Istanbul, Fatih, Istanbul, Marmara Region, 34122, Turkey (query: Istanbul, Turkey). Official 30th edition spans many Istanbul stages (Zorlu PSM, Alan Kadıköy and others). City-level pin. Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T04:40:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "istanbul-theatre-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -761,7 +761,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 18,
    "ranking_basis": "estimate",
@@ -773,7 +773,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Great Pyramid of Giza, Abou Al Houl Al Syahi Street, Nazlet al Batran, Giza, Aj Jiza, 12125, Egypt (query: Great Pyramid of Giza). Official venue pin. Exact pin for the Great Pyramid of Giza, the official site of the exhibition on the Giza Plateau.",
    "source_accessed_at": "2026-11-24T03:19:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "forever-is-now-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -868,7 +868,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -880,7 +880,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: New Taipei City Hall, 161, Section 1, Jhongshan Road, Shenqiu Village, Banqiao District, Xinban Special District, New Taipei, 22041, Taiwan (query: 新北市政府). Pin on New Taipei City Hall, beside the Civic Plaza - approximate.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "new-taipei-christmasland-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -960,7 +960,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -972,7 +972,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Eko Atlantic, Eti Osa, Lagos State, 500001, Nigeria (query: Eko Atlantic, Lagos). Official page names the city or an area rather than a single geocodable venue, or Nominatim did not return the exact site; approximate pin. The exhibition is staged in a biennial tent at Eko Atlantic rather than a named building; town-level pin for Eko Atlantic.",
    "source_accessed_at": "2026-11-24T03:49:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "lagos-biennial-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -1145,7 +1145,7 @@ window.ATLASDATA={
      "field": "press (quoting KUNA, state news agency)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 4,
    "ranking_basis": "estimate",
@@ -1157,7 +1157,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Mishref, Hawalli Governorate, Kuwait (query: Mishref). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "kuwait-international-book-fair-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -1317,7 +1317,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -1329,7 +1329,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Cairo, Egypt (query: Cairo, Egypt). Official page names the city or an area rather than a single geocodable venue, or Nominatim did not return the exact site; approximate pin. City-level pin: the official programme is spread across three Cairo districts rather than a single geocodable venue.",
    "source_accessed_at": "2026-11-24T03:19:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "cairo-design-week-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -1405,7 +1405,7 @@ window.ATLASDATA={
      "field": "official (Biennale de Dakar / Ministry of Culture, organiser)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -1417,7 +1417,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-26: Dakar, Dakar Region, Senegal (query: Dakar). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-26T21:15:49+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-26",
+   "last_verified_at": "2026-12-31",
    "id": "biennale-de-dakar-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -1474,7 +1474,7 @@ window.ATLASDATA={
      "field": "official-tourism-calendar"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 8,
    "ranking_basis": "estimate",
@@ -1486,7 +1486,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Doha, Qatar (query: Doha). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "doha-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -1609,7 +1609,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 15,
    "ranking_basis": "estimate",
@@ -1621,7 +1621,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Panaji, Tiswadi, North Goa, Goa, 403001, India (query: Panaji). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "iffi-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -1883,7 +1883,7 @@ window.ATLASDATA={
      "field": "Previous listing"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 16,
    "ranking_basis": "estimate",
@@ -1895,7 +1895,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Esplanade Theatres on the Bay, 8, Raffles Avenue, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 039802, Singapore (query: Esplanade - Theatres on the Bay).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "kalaa-utsavam-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -2022,7 +2022,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 18,
    "ranking_basis": "estimate",
@@ -2034,7 +2034,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Palais des Congrès, Boulevard Mohammed VI, L'Hivernage, Guéliz, Marrakesh, Morocco (query: Palais des Congres Marrakech). Official venue pin. Nominatim Palais des Congrès pin in Hivernage, the festival’s principal indoor venue. Other official screening sites (Le Colisée, Musée Yves Saint Laurent, Jemaa el-Fnaa) are elsewhere in the city.",
    "source_accessed_at": "2026-11-24T03:10:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "marrakech-international-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -2659,7 +2659,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 7,
    "ranking_basis": "estimate",
@@ -2671,7 +2671,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Kigali Conference and Exhibition Village, KN 3 Avenue, Nyamirambo, Nyarugenge District, City of Kigali, Rwanda (query: Kigali Conference and Exhibition Village). Official venue pin. Exact pin for Kigali Conference and Exhibition Village, one of the official named venues. The festival also screens at Century Cinema, Bora Bora Cine and Serena Hotel.",
    "source_accessed_at": "2026-11-24T03:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "mashariki-african-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -2773,7 +2773,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -2785,7 +2785,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Gospodarsko razstavišče, 18, Dunajska cesta, Četrtna skupnost Bežigrad, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenia (query: Gospodarsko razstavišče, Dunajska cesta 18, Ljubljana, Slovenia).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "slovenian-book-fair-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -2858,7 +2858,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -2870,7 +2870,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: 강남구, 서울특별시, 대한민국 (Nominatim type: administrative) (query: Gangnam-gu, Seoul, South Korea). District-level pin for Gangnam-gu. Nominatim did not return Centerfield EAST; official pages name that venue in Gangnam.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-seoul",
    "also_categories": [],
    "price_eur_min": null,
@@ -3009,7 +3009,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 6,
    "ranking_basis": "estimate",
@@ -3021,7 +3021,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Crowne Plaza, 568/2, Hodžovo námestie, Oblasť Žilinská, Bratislava, District of Bratislava I, Bratislava, Region of Bratislava, 811 06, Slovakia (query: Crowne Plaza, Bratislava, Slovakia). Official English page names Crowne Plaza Bratislava as the 2026 venue (Hodžovo námestie 2).",
    "source_accessed_at": "2026-11-24T06:40:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "autumn-itapa-2026",
    "also_categories": [],
    "price_eur_min": 110.0,
@@ -3113,7 +3113,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "sports",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -3125,7 +3125,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Trade Fair Bologna, San Donato, San Donato-San Vitale, Dozza, Bologna, Emilia-Romagna, Italy (query: Fiera di Bologna). Nominatim returns the BolognaFiere exhibition grounds (Fiera di Bologna). The 2026 Final 8 is inside the new BolognaFiere Tennis Arena at Padiglione 35 on those grounds; a separate OSM node for Pavilion 35 was not found.",
    "source_accessed_at": "2026-11-24T06:09:18+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "davis-cup-finals-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -3412,7 +3412,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -3424,7 +3424,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: 敦化南路二段, 德安里, 大安區, 車罾, 臺北市, 10684, 臺灣 (Nominatim type: secondary) (query: 206 Section 2 Dunhua South Road, Taipei). Street-level pin on Dunhua South Road Section 2; Nominatim did not return the 12th-floor building POI.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "taipei-py-meetup",
    "also_categories": [],
    "price_eur_min": null,
@@ -3486,7 +3486,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 39,
    "ranking_basis": "estimate",
@@ -3498,7 +3498,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Seoul, South Korea (query: 서울특별시). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "seoul-independent-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -3707,7 +3707,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 3,
    "ranking_basis": "estimate",
@@ -3719,7 +3719,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Kelburn, Wellington, Wellington City, Wellington, 6040, New Zealand / Aotearoa (Nominatim type: suburb) (query: Kelburn, Wellington, New Zealand). Suburb-level pin for Kelburn, the main Victoria University of Wellington campus. Nominatim did not return The Atom / Te Kahu o Te Ao as a named POI.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-wellington",
    "also_categories": [],
    "price_eur_min": null,
@@ -3835,7 +3835,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -3847,7 +3847,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: VIECON, Leopoldstadt, Katastralgemeinde Leopoldstadt, Leopoldstadt, Vienna, Austria (query: Messe Wien, Vienna, Austria). Official visitor-info page names Messe Wien, Hallen D + C, Trabrennstraße (2nd district).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "buch-wien-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -4035,7 +4035,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 12,
    "ranking_basis": "estimate",
@@ -4047,7 +4047,7 @@ window.ATLASDATA={
    "geo_note": "Official site names Valletta but not a venue building; pin is city-level. Geocoded via OpenStreetMap Nominatim on 2026-11-23: Il-Belt Valletta, Reġjun Port, Malta (query: Valletta, Malta).",
    "source_accessed_at": "2026-11-24T03:50:00+01:00",
    "x_handle": "@DeaiSummit",
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "deai-summit-malta-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -4228,7 +4228,7 @@ window.ATLASDATA={
    "year": 2026,
    "source_url": "https://boatshowdubai.com/",
    "last_scraped_at": "2026-11-24T06:33:17+01:00",
-   "notes": "32nd edition, still upcoming as of 24 Nov 2026. Hours 15:00-20:00 (Wed, Thu, Sun) and 15:00-21:00 (Fri, Sat). Existing Atlas slug reused. The official site had not published 2027 dates on 24 Nov 2026 (the show has been moved to a November slot). The 'more than 32,000 visitors' figure on the site refers to a previous edition and is not used as an upcoming-edition organiser attendance number.",
+   "notes": "32nd edition. Hours 15:00-20:00 (Wed, Thu, Sun) and 15:00-21:00 (Fri, Sat). Existing Atlas slug reused. The official site had not published 2027 dates on 24 Nov 2026 (the show has been moved to a November slot). The 'more than 32,000 visitors' figure on the site refers to a previous edition and is not used as an upcoming-edition organiser attendance number.",
    "lat": 25.0956277,
    "lng": 55.1381633,
    "precise": false,
@@ -4247,7 +4247,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -4259,7 +4259,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Dubai Harbour, Emaar Beachfront, Dubai Emirate, United Arab Emirates (query: Dubai Harbour, Dubai, United Arab Emirates). city- or area-level pin; a more specific single official berth was not used.",
    "source_accessed_at": "2026-11-24T06:33:17+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "dubai-international-boat-show-2026",
    "also_categories": [],
    "price_eur_min": 15.0,
@@ -4409,7 +4409,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 23,
    "ranking_basis": "estimate",
@@ -4421,7 +4421,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Mondrian Doha, Lusail Street, Doha, 24685, Qatar (query: Mondrian Doha).",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "idc-cio-summit-qatar-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -4492,7 +4492,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -4504,7 +4504,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: aT Center, Gangnam-daero, Yangjae-dong, Yangjae 2(i)-dong, Seocho-gu, Seoul, 06787, South Korea (query: aT Center, Yangjae, Seoul, South Korea). Address- or grounds-level pin; Nominatim did not return a named stadium/court POI.",
    "source_accessed_at": "2026-11-24T06:35:25+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "korea-fintech-week-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -4554,7 +4554,7 @@ window.ATLASDATA={
    "year": 2026,
    "source_url": "https://www.parisnauticshow.com/",
    "last_scraped_at": "2026-11-24T06:33:17+01:00",
-   "notes": "Revived Paris nautical salon at Le Bourget, still upcoming as of 24 Nov 2026. The official site had not published a 2027 edition on 24 Nov 2026.",
+   "notes": "Revived Paris nautical salon at Le Bourget. The official site had not published a 2027 edition on 24 Nov 2026.",
    "lat": 48.9430979,
    "lng": 2.425245,
    "precise": true,
@@ -4582,7 +4582,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 35,
    "ranking_basis": "estimate",
@@ -4594,7 +4594,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Parc des Expositions du Bourget, Avenue du Maréchal Leclerc de Hauteclocque, Dugny, Le Raincy, Seine-Saint-Denis, Ile-de-France, Metropolitan France, 93440, France (query: Parc des Expositions de Paris-Le Bourget, Le Bourget, France). Venue-level pin.",
    "source_accessed_at": "2026-11-24T06:33:17+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "paris-nautic-show-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -4679,7 +4679,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 4,
    "ranking_basis": "estimate",
@@ -4691,7 +4691,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: library@harbourfront, 1, Sentosa Gateway, Maritime Square, HarbourFront, Bukit Merah, Central Region, Singapore, 098585, Singapore (Nominatim type: library) (query: Harbourfront Library, Singapore). Venue-level pin for library@harbourfront.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "python-user-group-singapore",
    "also_categories": [],
    "price_eur_min": null,
@@ -4769,7 +4769,7 @@ window.ATLASDATA={
      "field": "tickets"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -4781,7 +4781,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Sir John Young Hotel, 557, George Street, Koreatown, Sydney, New South Wales, 2000, Australia (Nominatim type: pub) (query: 557 George Street, Sydney, Australia). Address-level pin at 557 George Street, Sydney. Nominatim names Sir John Young Hotel at this street address, which is the historic building on this site.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "sydjs-sydney",
    "also_categories": [],
    "price_eur_min": null,
@@ -4887,7 +4887,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -4899,7 +4899,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: H. R. MacMillan Space Centre, 1100, Chestnut Street, Kitsilano, Vancouver, Metro Vancouver Regional District, British Columbia, V6J 3J9, Canada (Nominatim type: museum) (query: H.R. MacMillan Space Centre, 1100 Chestnut Street, Vancouver, BC, Canada).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "vancouver-ai-meetup",
    "also_categories": [],
    "price_eur_min": null,
@@ -4993,7 +4993,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 3,
    "ranking_basis": "estimate",
@@ -5005,7 +5005,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Rua Amaro Guerra, Chácara Santo Antônio, Santo Amaro, São Paulo, Região Sudeste, 04714-001, Brasil (Nominatim type: residential) (query: Rua Amaro Guerra 415, São Paulo, Brazil).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-sao-paulo",
    "also_categories": [],
    "price_eur_min": null,
@@ -5088,7 +5088,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 6,
    "ranking_basis": "estimate",
@@ -5100,7 +5100,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: 日本橋, 中央区, 東京都, 103-0027, 日本 (Nominatim type: administrative) (query: Nihonbashi, Tokyo, Japan). District-level pin for Nihonbashi, Tokyo. The official page withholds the exact building address for accepted attendees.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-tokyo",
    "also_categories": [],
    "price_eur_min": null,
@@ -5183,7 +5183,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 4,
    "ranking_basis": "estimate",
@@ -5195,7 +5195,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Ïce Condominums at York Centre, 16, York Street, Harbourfront, Downtown, St Lawrence-East Bayfront-The Islands, Spadina—Fort York, Toronto, Ontario, M5J 0A3, Canada (Nominatim type: apartments) (query: 16 York Street, Toronto, ON M5J 0E6, Canada).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-toronto",
    "also_categories": [],
    "price_eur_min": null,
@@ -5273,7 +5273,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 22,
    "ranking_basis": "estimate",
@@ -5285,7 +5285,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: F1 Pit Building, Marina Promenade, Marina Centre, Civic District, Downtown Core, Central Region, Singapore, 437435, Singapore (query: F1 Pit Building).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "affordable-art-fair-singapore-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -5561,7 +5561,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -5573,7 +5573,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Maraton, 43, Królowej Jadwigi, Łęgi Dębińskie, Wilda, Poznań, województwo wielkopolskie, 61-872, Polska (Nominatim type: commercial) (query: Królowej Jadwigi 43, Poznań, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "brave-ai-poznan",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -5786,7 +5786,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 6,
    "ranking_basis": "estimate",
@@ -5798,7 +5798,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: 3597, José Agustín Iturriaga, La Mondiola, Buceo, Montevideo, 11300, Uruguay (Nominatim type: house) (query: José Agustín Iturriaga 3597, Montevideo, Uruguay).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "claude-meetup-montevideo",
    "also_categories": [],
    "price_eur_min": null,
@@ -5896,7 +5896,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 35,
    "ranking_basis": "estimate",
@@ -5908,7 +5908,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: National Stadium in Warsaw, Aleja Księcia Józefa Poniatowskiego, Kamionek, South Praga, Warsaw, Masovian Voivodeship, 03-903, Poland (query: PGE Narodowy, Warsaw, Poland). Official page places the in-person day at PGE Narodowy; the first day is online.",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "data-science-summit-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -6008,7 +6008,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -6020,7 +6020,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Plaza Centro Ciudad Empresarial, Huechuraba, Santiago, Provincia de Santiago, Santiago Metropolitan Region, 8320000, Chile (query: Parque Ciudad Empresarial, Santiago). Nominatim matched the Plaza Centro Ciudad Empresarial inside the Ciudad Empresarial business park (Huechuraba), not the festival grounds; approximate.",
    "source_accessed_at": "2026-11-24T00:44:25+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "fauna-primavera-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -6256,7 +6256,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 6,
    "ranking_basis": "estimate",
@@ -6268,7 +6268,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Kristalna palača, 8, Ameriška ulica, BTC, Nove Jarše, Četrtna skupnost Jarše, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenia (query: Kristalna palača, Ljubljana, Slovenia). Official page names Kristalna palača, with the Congress Hall on the 2nd floor.",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "makeit-ai-edition-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -6394,7 +6394,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 7,
    "ranking_basis": "estimate",
@@ -6406,7 +6406,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Pizza Hut Express, 56, Kapelanka, Zakrzówek, Dębniki, Kraków, województwo małopolskie, 30-347, Polska (Nominatim type: fast_food) (query: Kapelanka 56, Kraków, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "pykonik-krakow",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -6505,7 +6505,7 @@ window.ATLASDATA={
      "field": "tickets"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 7,
    "ranking_basis": "estimate",
@@ -6517,7 +6517,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Wynyard, York Street, Wynyard, Sydney, New South Wales, 2000, Australia (Nominatim type: station) (query: Wynyard Station, Sydney, Australia). Area pin at Wynyard Station, Sydney. The official page reveals the exact venue only after RSVP.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "sydpy-sydney",
    "also_categories": [],
    "price_eur_min": null,
@@ -6574,7 +6574,7 @@ window.ATLASDATA={
      "field": "venue"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 4,
    "ranking_basis": "estimate",
@@ -6586,7 +6586,7 @@ window.ATLASDATA={
    "geo_note": "Official homepage does not name a city or venue; pin is a country-level Malta location. Geocoded via OpenStreetMap Nominatim on 2026-11-23: Malta (query: Malta).",
    "source_accessed_at": "2026-11-24T03:50:00+01:00",
    "x_handle": "@techxpoeu",
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "techxpo-malta-2026",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -7180,7 +7180,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "sports",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -7192,7 +7192,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Lusail International Circuit, Olympic Cycling Track, Lusail, Al-Daayen, Qatar (query: Lusail International Circuit, Lusail, Qatar). Venue-level pin.",
    "source_accessed_at": "2026-11-24T05:30:13+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "f1-qatar-grand-prix-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -7744,7 +7744,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -7756,7 +7756,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Pattaya Beach, Na Kluea Subdistrict, Pattaya City, Nong Pla Lai, Bang Lamung District, Chon Buri Province, Thailand (query: Pattaya Beach).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "pattaya-international-fireworks-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -7850,7 +7850,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 15,
    "ranking_basis": "estimate",
@@ -7862,7 +7862,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: BITEC, Sukhumvit Road, Bang Na Tai Subdistrict, Bang Na District, Bangkok, 10260, Thailand (query: BITEC).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "together-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8007,7 +8007,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 33,
    "ranking_basis": "estimate",
@@ -8019,7 +8019,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Fourways Mall, Witkoppen Extensions, Johannesburg Ward 94, Randburg, City of Johannesburg Metropolitan Municipality, Gauteng, South Africa (query: Fourways Mall, Johannesburg). Official venue pin. Exact Fourways Mall pin (event is on Level 8).",
    "source_accessed_at": "2026-11-24T02:40:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "rage-nation-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8128,7 +8128,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 18,
    "ranking_basis": "estimate",
@@ -8140,7 +8140,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Queen Sirikit National Convention Center, 60, Ratchadaphisek Road, ชุมชนเจริญสุข, Khlong Toei Subdistrict, Khlong Toei District, Bangkok, 10110, Thailand (query: Queen Sirikit National Convention Center).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "binance-blockchain-week-bangkok-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8254,7 +8254,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 25,
    "ranking_basis": "estimate",
@@ -8266,7 +8266,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Kunsthal Charlottenborg, Nyhavn, Gammelholm, Indre By, Copenhagen, Copenhagen Municipality, Capital Region of Denmark, 1056, Denmark (query: Kunsthal Charlottenborg, Copenhagen, Denmark).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "chart-book-print-fair-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8443,7 +8443,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 71,
    "ranking_basis": "estimate",
@@ -8455,7 +8455,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: International Convention Centre Sydney, Bathurst Street Offramp, Sydney, New South Wales, 2000, Australia (query: International Convention Centre Sydney).",
    "source_accessed_at": "2026-11-23T23:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "cryptocon-sydney-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8539,7 +8539,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 9,
    "ranking_basis": "estimate",
@@ -8551,7 +8551,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: King Hussein Business Park, Dabouq, Al-Jami'ah Sub-District, Al-Jami'ah District, Amman, Jordan (query: King Hussein Business Park). Pin is King Hussein Business Park (the Arc building itself is not geocoded), approximate.",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "devfest-amman-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8630,7 +8630,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 2,
    "ranking_basis": "organiser",
@@ -8642,7 +8642,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Expo Guadalajara, Avenida de las Rosas, Rinconada del Bosque, Guadalajara, Región Centro, Jalisco, 44530, Mexico (query: Expo Guadalajara).",
    "source_accessed_at": "2026-11-23T23:52:29+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "fil-guadalajara-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -8752,7 +8752,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -8764,7 +8764,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Hà Nội, Vietnam (query: Hanoi). Official page names the city/area only (or several venues); city/area-level pin.",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "hanoi-international-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9132,7 +9132,7 @@ window.ATLASDATA={
      "field": "official (Gobierno de la Ciudad de Buenos Aires)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 12,
    "ranking_basis": "estimate",
@@ -9144,7 +9144,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Club Ciudad de Buenos Aires, 7501, Avenida Del Libertador, Núñez, Buenos Aires, Comuna 13, Autonomous City of Buenos Aires, C1428BIN, Argentina (query: Club Ciudad de Buenos Aires).",
    "source_accessed_at": "2026-11-24T01:22:05+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "primavera-sound-buenos-aires-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9264,7 +9264,7 @@ window.ATLASDATA={
      "field": "official (Idartes festival site)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 14,
    "ranking_basis": "estimate",
@@ -9276,7 +9276,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Simón Bolívar Park, Localidad Teusaquillo, Bogota, Bogota, Capital District, RAP (Especial) Central, Colombia (query: Parque Simón Bolívar, Bogotá). Pin is the centroid of Simón Bolívar Park.",
    "source_accessed_at": "2026-11-24T01:06:39+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "salsa-al-parque-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9351,7 +9351,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 93,
    "ranking_basis": "estimate",
@@ -9363,7 +9363,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Rydges, 9, Glenelg Street, South Bank, South Brisbane, Brisbane, Queensland, 4101, Australia (query: Rydges South Bank, South Brisbane).",
    "source_accessed_at": "2026-11-23T23:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "ascilite-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9424,7 +9424,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 23,
    "ranking_basis": "estimate",
@@ -9436,7 +9436,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Princess Nora bint Abdulrahman University, 539, Riyadh governorate, Riyadh Region, 11263, Saudi Arabia (query: جامعة الأميرة نورة).",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "experts-live-saudi-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9518,7 +9518,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -9530,7 +9530,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-26: Tbilisi, Georgia (query: Tbilisi). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-26T21:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-26",
+   "last_verified_at": "2026-12-31",
    "id": "tbilisi-international-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9753,7 +9753,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 7,
    "ranking_basis": "estimate",
@@ -9765,7 +9765,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Kinodvor, 13, Kolodvorska ulica, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljubljana, 1000, Slovenia (query: Kinodvor, Ljubljana, Slovenia). Official 2026 schedule lists Kinodvor as the main screening venue, with further programmes at the Slovenian Cinematheque. VR@Animateka opens 27 Nov at Cukrarna; the record uses the official main-festival dates 30 Nov–6 Dec 2026. The pin is Kinodvor.",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "animateka-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9848,7 +9848,7 @@ window.ATLASDATA={
      "field": "official (Botswana Tech Summit / Thrive 360, organiser)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -9860,7 +9860,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-26: Boipuso Hall, Samora Machel Drive, Gaborone, Botswana (query: Boipuso Hall).",
    "source_accessed_at": "2026-11-26T21:15:49+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-26",
+   "last_verified_at": "2026-12-31",
    "id": "botswana-tech-summit-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -9917,7 +9917,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 8,
    "ranking_basis": "estimate",
@@ -9929,7 +9929,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Tallinn, Harju County, Estonia (query: Tallinn, Estonia). Official programme is a multi-venue concert series in Tallinn (including Alexela Concert Hall); the pin is city-level. Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "christmas-jazz-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -10147,7 +10147,7 @@ window.ATLASDATA={
      "field": "official-host-government"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 15,
    "ranking_basis": "estimate",
@@ -10159,7 +10159,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Waldorf Astoria Lusail, Doha, Street 350, Lusail, Entertainment District, Al-Daayen, Qatar (query: Waldorf Astoria Doha Lusail).",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "wsj-tech-qatar-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -10335,7 +10335,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 9,
    "ranking_basis": "estimate",
@@ -10347,7 +10347,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Gdański Inkubator Przedsiębiorczości, 3B, Lęborska, Mała Warszawa, Przymorze Małe, Gdańsk, województwo pomorskie, 80-386, Polska (Nominatim type: yes) (query: STARTER Gdańsk, Lęborska 3b, Gdańsk, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-salon-gdansk",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -10538,7 +10538,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 31,
    "ranking_basis": "estimate",
@@ -10550,7 +10550,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Brussels city-level pin. Nominatim's only 'Sparks, Brussels' match was a cafe on Rue Ravenstein, which is probably not the event venue, so a precise pin was not used. (query: Brussels, Belgium).",
    "source_accessed_at": "2026-11-24T03:00:00+01:00",
    "x_handle": "@BlockchainforEU",
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "blockchain-for-europe-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -10619,7 +10619,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 21,
    "ranking_basis": "estimate",
@@ -10631,7 +10631,7 @@ window.ATLASDATA={
    "geo_note": "Pin reused from the existing Atlas country-file record for this slug.",
    "source_accessed_at": "2026-11-24T06:35:25+01:00",
    "x_handle": "@fintech_connect",
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "fintech-connect-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -10739,7 +10739,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 91,
    "ranking_basis": "organiser",
@@ -10750,7 +10750,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: InterContinental London - The O2, 1, Waterview Drive, Greenwich Peninsula, Royal Borough of Greenwich, Greater London, England, SE10 0TW, United Kingdom (query: InterContinental London The O2, 1 Waterview Drive, London).",
    "source_accessed_at": "2026-11-23T23:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "generative-ai-summit-london-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -10841,7 +10841,7 @@ window.ATLASDATA={
      "field": "Previous listing"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 30,
    "ranking_basis": "estimate",
@@ -10853,7 +10853,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Konark Sun Temple, NH316, Konark, Puri, Odisha, 752111, India (query: Konark Sun Temple). Pin on the Konark Sun Temple; the open-air auditorium is beside it - approximate.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "konark-dance-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -11031,7 +11031,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -11043,7 +11043,7 @@ window.ATLASDATA={
    "geo_note": "Coordinates reused from /workspace/gconf-atlas/_build/research/geocode_cache.json for query 'EC2, London, United Kingdom'. Previous pin: Greater London, England, United Kingdom City/area-level pin: venues rotate or the next edition address is not published.",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "pydata-london-meetup",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -11123,7 +11123,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 22,
    "ranking_basis": "estimate",
@@ -11135,7 +11135,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: The Westin Cape Town Convention Square, Lower Long Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8000, South Africa (query: The Westin, Cape Town, South Africa). Address- or grounds-level pin; Nominatim did not return a named stadium/court POI.",
    "source_accessed_at": "2026-11-24T06:35:25+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "superreturn-africa-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -11306,7 +11306,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -11318,7 +11318,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Lake Union Building, 1700, Westlake Avenue North, Westlake, Cascade, Fremont, Seattle, King County, Washington, 98109, United States (Nominatim type: yes) (query: 1700 Westlake Avenue North, Seattle, WA 98109, United States).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-seattle",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -11418,7 +11418,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 36,
    "ranking_basis": "estimate",
@@ -11430,7 +11430,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Metropolitan Expo, Σπάτων - Αρτέμιδας, Spata-Loutsa Community, Spata-Loutsa Municipal Unit, Municipality of Spata - Artemida, Regional Unit of East Attica, Attica, 190 19, Greece (query: Metropolitan Expo, Spata, Greece). Venue-level pin.",
    "source_accessed_at": "2026-11-24T06:33:17+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "athens-international-boat-show-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -11609,7 +11609,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 31,
    "ranking_basis": "estimate",
@@ -11621,7 +11621,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Expo Houten, 24, Meidoornkade, Doornkade, Oud-Wulven, Houten, Utrecht, Netherlands, 3992 AE, Netherlands (query: Meidoornkade 24, Houten).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "cloud-expo-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -11992,7 +11992,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 4,
    "ranking_basis": "estimate",
@@ -12004,7 +12004,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Romexpo, Bulevardul Mărăști, Băneasa, Sector 1, Bucharest, 014790, Romania (query: Romexpo, Bulevardul Mărăști, Bucharest).",
    "source_accessed_at": "2026-11-24T04:16:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "gaudeamus-bucharest-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -12088,7 +12088,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 47,
    "ranking_basis": "estimate",
@@ -12100,7 +12100,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: New Delhi, Delhi, India (query: New Delhi). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "global-technology-summit-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -12506,7 +12506,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 31,
    "ranking_basis": "estimate",
@@ -12518,7 +12518,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, Suomi / Finland (query: Helsinki, Finland). Official 2026 announcement names Helsinki but does not pin a single 2026 venue on the pages fetched; city-level pin. Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "vareet-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -12791,7 +12791,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 12,
    "ranking_basis": "estimate",
@@ -12803,7 +12803,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: 466, Geary Street, Union Square, Tenderloin, San Francisco, California, 94108, United States (Nominatim type: house) (query: 466 Geary Street, San Francisco, CA 94102, United States).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-san-francisco",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -12886,7 +12886,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 8,
    "ranking_basis": "estimate",
@@ -12898,7 +12898,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Singapore (query: Singapore). Official page names the city/area only (or several venues); city/area-level pin. City-level pin for Singapore. The official page shares the exact venue only with accepted attendees.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-singapore",
    "also_categories": [],
    "price_eur_min": null,
@@ -12982,7 +12982,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 47,
    "ranking_basis": "estimate",
@@ -12994,7 +12994,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Great Palace, Avenue du Général-Eisenhower, Quartier des Champs-Élysées, 8th Arrondissement of Paris, Paris, Ile-de-France, Metropolitan France, 75008, France (query: Grand Palais Paris).",
    "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "adopt-ai-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -13207,7 +13207,7 @@ window.ATLASDATA={
      "field": "official (CCXP help centre)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -13219,7 +13219,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: São Paulo Expo, Rua Etruscos, Vila Guarani, Jabaquara, São Paulo, Southeast Region, 04317-000, Brazil (query: São Paulo Expo).",
    "source_accessed_at": "2026-11-24T00:25:15+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "ccxp-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -13307,7 +13307,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 20,
    "ranking_basis": "estimate",
@@ -13319,7 +13319,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Montebelo Mosteiro de Alcobaça Historic Hotel, 2, Rua Silvério Raposo, Alcobaça e Vestiaria, Alcobaça, Leiria, 2460-075, Portugal (query: Mosteiro de Alcobaça, Alcobaça, Portugal).",
    "source_accessed_at": "2026-11-24T03:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ieee-icdlt-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -13642,7 +13642,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 13,
    "ranking_basis": "estimate",
@@ -13654,7 +13654,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: 25, Regeringsgatan, Klara, Norrmalm, Norra innerstadens stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 111 53, Sverige (Nominatim type: house) (query: Netlight Consulting, Regeringsgatan 25, Stockholm, Sweden).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "stockholm-mlops-meetup",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -13855,7 +13855,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 13,
    "ranking_basis": "organiser",
@@ -13867,7 +13867,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: KINTEX 1st exhibition center, Hosu-ro, Daehwa-dong, Ilsanseo-gu, Goyang-si, Gyeonggi, 10383, South Korea (query: 킨텍스 제1전시장).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "agf-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -14611,7 +14611,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "sports",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -14623,7 +14623,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Yas Marina Circuit, West Grandstand, Yas Island, Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (query: Yas Marina Circuit, Abu Dhabi, United Arab Emirates). Venue-level pin.",
    "source_accessed_at": "2026-11-24T05:30:13+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "f1-abu-dhabi-grand-prix-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -14740,7 +14740,7 @@ window.ATLASDATA={
      "field": "Previous listing (blog post)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 36,
    "ranking_basis": "estimate",
@@ -14752,7 +14752,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Melbourne, Victoria, Australia (query: Melbourne, Victoria). Official page names the city/area only (or several venues); city/area-level pin.",
    "source_accessed_at": "2026-11-23T23:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "good-things-festival-melbourne-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -14869,7 +14869,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "organiser",
@@ -14881,7 +14881,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Canton Fair Complex, Yuejiang Middle Road, Pazhou Sub-District, Haizhu District, Guangzhou City, Guangdong, 510335, China (query: 广交会展馆). Multi-venue event; pin at the Canton Fair Complex, one of three venues. Approximate pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "guangzhou-design-week-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -15013,7 +15013,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 13,
    "ranking_basis": "estimate",
@@ -15025,7 +15025,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Marina Bay Sands Expo and Convention Centre, Bayfront Avenue, Bayfront Subzone, Civic District, Downtown Core, Central Region, Singapore, 018957, Singapore (query: Marina Bay Sands Expo and Convention Centre).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "singapore-comic-con-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -15115,7 +15115,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 9,
    "ranking_basis": "estimate",
@@ -15127,7 +15127,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Chiang Mai City Municipality, Fa Ham, Mueang Chiang Mai District, Chiang Mai Province, Thailand (query: Chiang Mai). Official page names the city/area only (or several venues); city/area-level pin.",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "chiang-mai-design-week-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -15326,7 +15326,7 @@ window.ATLASDATA={
      "field": "official-tourism-calendar"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 4,
    "ranking_basis": "organiser",
@@ -15338,7 +15338,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Sheraton Doha, Al Funduq Street, West Bay, Al Dafna, Doha, Qatar (query: Sheraton Doha). OSM names the hotel Sheraton Doha (the same West Bay property now branded Sheraton Grand Doha Resort & Convention Hotel).",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "doha-forum-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -15515,7 +15515,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 19,
    "ranking_basis": "estimate",
@@ -15527,7 +15527,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Kaohsiung Yancheng Tourist Wharf, Poyu Road, Xinhua Village, Iamtiaⁿ District, Kaohsiung, 803, Taiwan (query: 駁二藝術特區).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ffk19-pier2-comic-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -15815,7 +15815,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -15827,7 +15827,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-26: Mtatsminda Park, Bombora Street, Okrokana, Mtatsminda, Sololaki, Mtatsminda District, Tbilisi, 0179, Georgia (query: Mtatsminda Park, Tbilisi). Official page names Mtatsminda Hall; OSM has no separate node for the hall, so the pin is Mtatsminda Park (approximate).",
    "source_accessed_at": "2026-11-26T21:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-26",
+   "last_verified_at": "2026-12-31",
    "id": "gtw-2027-official-launch-tbilisi-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -16047,7 +16047,7 @@ window.ATLASDATA={
      "field": "Previous listing"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -16059,7 +16059,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Fira de Barcelona - Gran Via, Carrer del Platí, Sants-Montjuïc / Hospitalet area (Nominatim type: exhibition_centre). Official address is Carrer del Foc, 37, on this campus. (query: Fira de Barcelona Gran Via).",
    "source_accessed_at": "2026-11-24T03:15:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "manga-barcelona-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -16306,7 +16306,7 @@ window.ATLASDATA={
      "field": "official (organiser's ticketing page)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -16318,7 +16318,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Arena 1, Ciclovía Costa Verde Magdalena - San Miguel, Miramar, San Miguel, Province of Lima, Lima Metropolitan Area, Lima, 15032, Peru (query: Arena 1, San Miguel).",
    "source_accessed_at": "2026-11-24T01:38:25+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "peru-comic-con-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -16401,7 +16401,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -16413,7 +16413,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: MTK Sportpark, Kerepesdűlő, 8th district, Budapest, Hungary (query: MTK Sportpark, Budapest).",
    "source_accessed_at": "2026-11-24T03:51:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "playit-budapest-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -16676,7 +16676,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 21,
    "ranking_basis": "estimate",
@@ -16688,7 +16688,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Sanya City, Hainan, China (query: Sanya, China). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "hainan-island-international-film-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -16913,7 +16913,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 84,
    "ranking_basis": "estimate",
@@ -16925,7 +16925,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Hilton Sydney, 488, George Street, Koreatown, Sydney, New South Wales, 2000, Australia (query: Hilton Sydney, George Street).",
    "source_accessed_at": "2026-11-23T23:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "ai-engineer-sydney-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -16998,7 +16998,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 14,
    "ranking_basis": "estimate",
@@ -17010,7 +17010,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Legal Sea Foods, 355, Main Street, MIT, Cambridge, Middlesex County, Massachusetts, 02142, United States (Nominatim type: restaurant) (query: 355 Main Street, Cambridge, MA 02142, United States).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-boston",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -17094,7 +17094,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 15,
    "ranking_basis": "estimate",
@@ -17106,7 +17106,7 @@ window.ATLASDATA={
    "geo_note": "Coordinates reused from /workspace/gconf-atlas/_build/research/geocode_cache.json for query 'Paris, France'. Previous pin: Paris, Île-de-France, France métropolitaine, France City/area-level pin: venues rotate or the next edition address is not published.",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-tinkerers-paris",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -17522,7 +17522,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 12,
    "ranking_basis": "organiser",
@@ -17534,7 +17534,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Corferias, Avenida Calle 24, Quinta Paredes, UPZs de Bogotá, Localidad Teusaquillo, Bogota, Bogota, Capital District, RAP (Especial) Central, 111321, Colombia (query: Corferias, Bogotá).",
    "source_accessed_at": "2026-11-24T01:06:39+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "expoartesanias-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -17798,7 +17798,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 23,
    "ranking_basis": "estimate",
@@ -17810,7 +17810,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates (query: Abu Dhabi, United Arab Emirates). Address- or grounds-level pin; Nominatim did not return a named stadium/court POI.",
    "source_accessed_at": "2026-11-24T06:35:25+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "milken-middle-east-africa-summit-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -18422,7 +18422,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 25,
    "ranking_basis": "estimate",
@@ -18434,7 +18434,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: الرياض, محافظة الرياض, منطقة الرياض, 12643, السعودية (query: Riyadh, Saudi Arabia). Official page names the city only (or the venue is not confirmed officially); city-level pin.",
    "source_accessed_at": "2026-11-23T23:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "gdx-summit-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -18982,7 +18982,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 32,
    "ranking_basis": "estimate",
@@ -18994,7 +18994,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: COEX Convention & Exhibition Center, Samseong-ro 100-gil, Samseong-dong, Samseong 1(il)-dong, Gangnam-gu, Seoul, 06167, South Korea (query: 코엑스).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "comeup-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -19075,7 +19075,7 @@ window.ATLASDATA={
      "field": "Previous listing (IMCINE)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 40,
    "ranking_basis": "estimate",
@@ -19087,7 +19087,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: San José del Cabo, Los Cabos Municipality, Baja California Sur, 20456, Mexico (query: San José del Cabo). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-23T23:52:29+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "ficc-los-cabos-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -19181,7 +19181,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 90,
    "ranking_basis": "estimate",
@@ -19193,7 +19193,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Atlanta, Fulton County, Georgia, United States (query: Atlanta, United States). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-23T23:59:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "neurips-2026-atlanta",
    "also_categories": [],
    "price_eur_min": null,
@@ -19359,9 +19359,14 @@ window.ATLASDATA={
      "label": "Official",
      "url": "https://www.atptour.com/en/tournaments/next-gen-atp-finals/7696/overview",
      "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.nextgenatpfinals.com/",
+     "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "sports",
    "rank": 25,
    "ranking_basis": "estimate",
@@ -19373,7 +19378,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Palasport Pentimele PalaCalafiore, Via Francesco Abbagnara, Archi, Reggio Calabria, Calabria, 89122, Italy (query: PalaCalafiore, Reggio Calabria, Italy). Venue-level pin.",
    "source_accessed_at": "2026-11-24T06:09:18+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "next-gen-atp-finals-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -19706,7 +19711,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 86,
    "ranking_basis": "organiser",
@@ -19718,7 +19723,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Jacob K. Javits Convention Center, 429, 11th Avenue, Hudson Yards, Manhattan Community Board 4, Manhattan, New York County, New York, 10001, United States (query: Javits Center, New York).",
    "source_accessed_at": "2026-11-23T23:59:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "ai-summit-new-york-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -19801,7 +19806,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 17,
    "ranking_basis": "estimate",
@@ -19813,7 +19818,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Wytwórnia Filmów Dokumentalnych i Fabularnych, 21, Sielce, Mokotów, Warszawa, województwo mazowieckie, 00-724, Polska (Nominatim type: industrial) (query: Wytwórnia, Chełmska 19/21, Warsaw, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "warsawjs-meetup",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -19922,7 +19927,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 16,
    "ranking_basis": "estimate",
@@ -19934,7 +19939,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Centrum Edukacyjne Usług Elektronicznych UEP, 55, Towarowa, Stare Miasto, Poznań, województwo wielkopolskie, 61-702, Polska (Nominatim type: yes) (query: Towarowa 55, Poznań, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "n8n-meetup-poznan",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -20021,7 +20026,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 18,
    "ranking_basis": "estimate",
@@ -20033,7 +20038,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: 18, Beera Meiselsa, Kazimierz, Stare Miasto, Kraków, województwo małopolskie, 31-063, Polska (Nominatim type: house) (query: Hevre, Meiselsa 18, Kraków, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "ai-x-voices-krakow",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -20122,7 +20127,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -20134,7 +20139,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Cenco Florida, 6100, Avenida Vicuña Mackenna Oriente, La Florida, Santiago, Provincia de Santiago, Santiago Metropolitan Region, 8320000, Chile (query: Cenco Florida, Santiago).",
    "source_accessed_at": "2026-11-24T00:44:25+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "festigame-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -20233,7 +20238,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 19,
    "ranking_basis": "estimate",
@@ -20245,7 +20250,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: VistaJet, Airport Road, Ħal Luqa, Reġjun Nofsinhar, LQA 4000, Malta (Nominatim type: company) (query: SkyParks Business Centre, Triq l-Ewwel Titjira, Luqa, Malta).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "global-ai-malta-meetup",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -20411,7 +20416,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 20,
    "ranking_basis": "estimate",
@@ -20423,7 +20428,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Mleczarnia, 5, Pawła Włodkowica, Dzielnica Czterech Wyznań, Stare Miasto, Wrocław, województwo dolnośląskie, 50-072, Polska (Nominatim type: cafe) (query: Klubokawiarnia Mleczarnia, Pawła Włodkowica 5, Wrocław, Poland).",
    "source_accessed_at": "2026-11-24T07:55:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "meet-js-wroclaw",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -20526,7 +20531,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 17,
    "ranking_basis": "estimate",
@@ -20538,7 +20543,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Thiruvananthapuram, Kerala, 695001, India (query: Thiruvananthapuram). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "iffk-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -20622,7 +20627,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 27,
    "ranking_basis": "organiser",
@@ -20634,7 +20639,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Intercontinental Medellín, Variante #28-51, Avenida de Las Palmas, Las Lomas Numero 2, Comuna 14 - El Poblado, Medellín, Valle de Aburrá, Antioquia, RAP del Agua y la Montaña, 050020, Colombia (query: Hotel InterContinental, Medellín).",
    "source_accessed_at": "2026-11-24T01:06:39+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "colombia-blockchain-week-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -20721,7 +20726,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 2,
    "ranking_basis": "estimate",
@@ -20733,7 +20738,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Jakarta International Expo, Pademangan Timur, Pademangan, North Jakarta, Special Capital Region of Jakarta, 14410, Indonesia (query: Jakarta International Expo).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "djakarta-warehouse-project-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -20814,7 +20819,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 24,
    "ranking_basis": "estimate",
@@ -20826,7 +20831,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Estádio Estadual Jornalista Edgar Augusto Proença, Via Transmangueirão, Panorama XXI, Mangueirão, Entroncamento, Belém, Pará, North Region, 66630-175, Brazil (query: Mangueirão, Belém). OSM name: Estádio Estadual Jornalista Edgar Augusto Proença (Mangueirão).",
    "source_accessed_at": "2026-11-24T00:25:15+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-23",
+   "last_verified_at": "2026-12-31",
    "id": "psica-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -21275,7 +21280,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 4,
    "ranking_basis": "organiser",
@@ -21287,7 +21292,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Hoàn Kiếm Lake, Hoan Kiem Ward, Hà Nội, 11024, Vietnam (query: Hoan Kiem Lake).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "techfest-vietnam-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -21473,7 +21478,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 7,
    "ranking_basis": "organiser",
@@ -21485,7 +21490,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Wisdom Valley Cycle Trail, บ้านสำนักตะแบก, Khao Mai Kaeo, Bang Lamung District, Chon Buri Province, Thailand (query: Wisdom Valley). Pin at the Wisdom Valley area (Nominatim matched the Wisdom Valley cycle trail), approximate for the festival site.",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "tomorrowland-thailand-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -21573,7 +21578,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 8,
    "ranking_basis": "estimate",
@@ -21585,7 +21590,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: SM Megamall, EDSA, Wack-Wack Greenhills, Mandaluyong, Eastern Manila District, Metro Manila, 1555, Philippines (query: SM Megamall).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "toycon-christmas-toyfair-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -21710,7 +21715,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -21722,7 +21727,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: TÜYAP Fair and Congress Center, Eski Hadımköy Yolu Caddesi, Cumhuriyet Mahallesi, Büyükçekmece, Istanbul, Marmara Region, 34500, Turkey (query: Tüyap Fair and Congress Center, Büyükçekmece, Istanbul).",
    "source_accessed_at": "2026-11-24T04:40:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "istanbul-book-fair-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -21824,7 +21829,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -21836,7 +21841,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Farm ChokChai, Mittraphap Road, Klang Dong, Sima Mongkhon, Pak Chong District, Nakhon Ratchasima Province, 30320, Thailand (query: Farm Chokchai). Pin at Farm Chokchai (main farm); the festival is at Farm Chokchai 3 nearby, approximate.",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "big-mountain-village-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -21889,7 +21894,7 @@ window.ATLASDATA={
      "field": "official (Alcaldía de Panamá, organiser)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -21901,7 +21906,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Cinta Costera, El Chorrillo, Distrito de Panamá, Panamá Province, 0843, Panama (query: Cinta Costera, Panamá). Approximate: a point on the Cinta Costera parade route.",
    "source_accessed_at": "2026-11-24T02:02:17+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "desfile-de-navidad-panama-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -22040,7 +22045,7 @@ window.ATLASDATA={
      "field": "official (Journées Cinématographiques de Carthage, organiser)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 1,
    "ranking_basis": "estimate",
@@ -22052,7 +22057,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-26: Tunis, Tunisia (query: Tunis). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-26T21:15:48+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-26",
+   "last_verified_at": "2026-12-31",
    "id": "journees-cinematographiques-de-carthage-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -22109,7 +22114,7 @@ window.ATLASDATA={
      "field": "tickets"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -22121,7 +22126,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Centre for the Study of Developing Societies (CSDS), 29, Civil Lines, City & Sadar, New Delhi, Old Delhi, Delhi, 110054, India (Nominatim type: commercial) (query: Centre for the Study of Developing Societies, Delhi, India). Venue-level pin for the Centre for the Study of Developing Societies (CSDS), Delhi, which is the institution named as CSDS on the official PyDelhi page.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "pydelhi-meetup",
    "also_categories": [],
    "price_eur_min": null,
@@ -22218,7 +22223,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 58,
    "ranking_basis": "estimate",
@@ -22230,7 +22235,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Beijing, China (query: Beijing, China). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "pytorch-day-china-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -22318,7 +22323,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 6,
    "ranking_basis": "estimate",
@@ -22330,7 +22335,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Panaji, Tiswadi, North Goa, Goa, 403001, India (query: Panaji). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "serendipity-arts-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -22401,7 +22406,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -22413,7 +22418,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: دبي, الإمارات العربية المتحدة (Nominatim type: administrative) (query: Dubai, United Arab Emirates). City-level pin for Dubai. The official next-event page reveals the exact venue only after registration approval.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "cryptomondays-dubai",
    "also_categories": [],
    "price_eur_min": 0.0,
@@ -23169,7 +23174,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 12,
    "ranking_basis": "estimate",
@@ -23181,7 +23186,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: 376, Collins Street, Melbourne, Victoria, 3000, Australia (Nominatim type: house) (query: 376 Collins Street, Melbourne, Australia). Address-level pin for 376 Collins Street, Melbourne, the Queen and Collins Building listed as the Judo Bank venue.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "melbourne-python-meetup",
    "also_categories": [],
    "price_eur_min": null,
@@ -23248,7 +23253,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 45,
    "ranking_basis": "estimate",
@@ -23260,7 +23265,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Expo Centre, Shibo Avenue, Houtan, Shanggang Xincun, Pudong, Shanghai, 200126, China (query: 上海世博中心).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "volcano-engine-force-winter-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -23420,7 +23425,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 13,
    "ranking_basis": "estimate",
@@ -23432,7 +23437,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Hub Tokyo, 3, 目黒二丁目, 目黒, 目黒区, 東京都, 153-0063, 日本 (Nominatim type: coworking_space) (query: 2-chome-11-3 Meguro, Tokyo, Japan). Meguro 2-chome area pin. Nominatim returned Hub Tokyo, a coworking space in 目黒二丁目, near the official Le Wagon address 2-chōme-11-3 Meguro, but did not return that exact building number as a named POI.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "tokyo-python-meetup",
    "also_categories": [],
    "price_eur_min": null,
@@ -23611,7 +23616,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 59,
    "ranking_basis": "estimate",
@@ -23623,7 +23628,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Beijing, China (query: Beijing, China). Nominatim matched a different Crowne Plaza (Sun Palace), so the named hotel was not trusted; city-level pin.",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "aicon-beijing-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -23697,7 +23702,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 11,
    "ranking_basis": "estimate",
@@ -23709,7 +23714,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Phuket Province, Thailand (query: Phuket). Official page names the city/area only (or several venues); city/area-level pin.",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "edc-thailand-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -23865,7 +23870,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 19,
    "ranking_basis": "estimate",
@@ -23877,7 +23882,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Mahalaxmi Racecourse, Keshavrao Khadye Marg, Mahalakshmi, G/S Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400026, India (query: Mahalaxmi Racecourse).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "sunburn-festival-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -24102,7 +24107,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 4,
    "ranking_basis": "organiser",
@@ -24114,7 +24119,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: KLCC Park, Kampung Cendana, Kuala Lumpur, 50088, Malaysia (query: KLCC Park). Pin at KLCC Park, next to the Kuala Lumpur Convention Centre (the convention centre is not resolvable in OSM Nominatim).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "comic-fiesta-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -24203,7 +24208,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 14,
    "ranking_basis": "estimate",
@@ -24215,7 +24220,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: The Greek Campus, 28, Al Falaky Street, El Dawadin, Bab al Luq, Cairo, 11513, Egypt (query: The Greek Campus, Cairo). Official venue pin. Exact pin for The Greek Campus, 28 Al Falaky Street, Bab al Luq, the official venue.",
    "source_accessed_at": "2026-11-24T03:19:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "devfest-cairo-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -24292,7 +24297,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 10,
    "ranking_basis": "estimate",
@@ -24304,7 +24309,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Wyndham Grand Istanbul Levent, 177-183, Büyükdere Caddesi, Zincirlikuyu, Levent Mahallesi, Şişli, Istanbul, Marmara Region, 34394, Turkey (query: Wyndham Grand Istanbul Levent, Büyükdere Caddesi, Şişli, Istanbul).",
    "source_accessed_at": "2026-11-24T04:40:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "devfest-istanbul-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -24399,7 +24404,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 3,
    "ranking_basis": "estimate",
@@ -24411,7 +24416,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Carnegie Mellon University Africa, DR71, Kimironko, Gasabo District, City of Kigali, Rwanda (query: Carnegie Mellon University Africa, Kigali). Official venue pin. Exact pin for Carnegie Mellon University Africa, the official venue named on the GDG event page.",
    "source_accessed_at": "2026-11-24T03:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "devfest-kigali-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -24588,7 +24593,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 8,
    "ranking_basis": "estimate",
@@ -24600,7 +24605,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Makuhari Messe, Nakase 2-chome, Mihama Ward, Chiba, Chiba Prefecture, 261-0023, Japan (query: 幕張メッセ).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "jump-festa-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -25036,7 +25041,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "conference",
    "rank": 15,
    "ranking_basis": "estimate",
@@ -25048,7 +25053,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: 香港城市大學 City University of Hong Kong, 晴碧花園 Sunshine Grove, 圓洲角 Yuen Chau Kok, 沙田區 Sha Tin District, 新界 New Territories, 香港 Hong Kong, 中国 (Nominatim type: university) (query: City University of Hong Kong). Campus-level pin for City University of Hong Kong. Nominatim did not return Yeung Kin Man Academic Building / Room Y4702 as a named POI.",
    "source_accessed_at": "2026-11-24T07:58:52+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "hong-kong-python-user-group",
    "also_categories": [],
    "price_eur_min": null,
@@ -25138,7 +25143,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 14,
    "ranking_basis": "estimate",
@@ -25150,7 +25155,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: COEX Convention & Exhibition Center, Samseong-ro 100-gil, Samseong-dong, Samseong 1(il)-dong, Gangnam-gu, Seoul, 06167, South Korea (query: 코엑스).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "seoul-illustration-fair-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -25214,7 +25219,7 @@ window.ATLASDATA={
      "field": "official (Cali Secretaría de Turismo portal)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 5,
    "ranking_basis": "estimate",
@@ -25226,7 +25231,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Cali, Sur, Valle del Cauca, RAP Pacífico, Colombia (query: Cali). Official page names the city only (or no venue yet); city-level pin.",
    "source_accessed_at": "2026-11-24T01:06:39+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "feria-de-cali-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -25407,7 +25412,7 @@ window.ATLASDATA={
      "field": "Previous listing (Sina media page)"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 22,
    "ranking_basis": "estimate",
@@ -25419,7 +25424,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: National Exhibition and Convention Center (Shanghai), 168, Xujing, Qingpu District, Shanghai, China (query: 国家会展中心（上海）).",
    "source_accessed_at": "2026-11-24T00:45:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "comicup-shanghai-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -25770,7 +25775,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "sports",
    "rank": 26,
    "ranking_basis": "estimate",
@@ -25782,7 +25787,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 24 Nov 2026: Sydney Harbour, Sydney, New South Wales, Australia (query: Sydney Harbour, Sydney, Australia). Address- or grounds-level pin; Nominatim did not return a named stadium/court POI.",
    "source_accessed_at": "2026-11-24T06:38:07+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "sydney-to-hobart-yacht-race-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -26041,7 +26046,7 @@ window.ATLASDATA={
      "field": "official"
     }
    ],
-   "status": "upcoming",
+   "status": "past",
    "kind": "festival",
    "rank": 33,
    "ranking_basis": "estimate",
@@ -26053,7 +26058,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: Riverside Park, Rangatira Park, Taupō, Taupō District, Waikato, New Zealand (query: Riverside Park, Taupo).",
    "source_accessed_at": "2026-11-24T01:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "le-currents-2026",
    "also_categories": [],
    "price_eur_min": null,
@@ -41763,8 +41768,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.carnavaldetenerife.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
+   "last_scraped_at": "2026-11-24T03:15:00+01:00",
+   "notes": "Official dates: 22 January–28 February 2027.",
    "lat": 28.467178,
    "lng": -16.2507843,
    "precise": false,
@@ -41787,23 +41792,23 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 13,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Santa Cruz de Tenerife, Canarias, España (query: Santa Cruz de Tenerife, Spain).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "source_accessed_at": "2026-11-24T03:15:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-10",
+   "last_verified_at": "2026-12-31",
    "id": "tenerife-carnival-2027",
    "also_categories": [],
    "price_eur_min": null,
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 13,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "socials": [
     {
      "platform": "instagram",
@@ -54860,6 +54865,115 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-cologne-carnival-2027",
+   "slug": "cologne-carnival-2027",
+   "name": "Cologne Carnival 2027",
+   "website_url": "https://www.koelnerkarneval.de/",
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-10",
+   "city": "Cologne",
+   "country": "Germany",
+   "region": "europe",
+   "venue": null,
+   "industry": "Culture",
+   "format": "In-person",
+   "organizer": "Festkomitee Kölner Karneval",
+   "expected_attendance": null,
+   "ticket_price_min": null,
+   "ticket_price_max": null,
+   "currency": null,
+   "ticket_price_text": null,
+   "ticket_url": null,
+   "price_source_url": null,
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://www.koelnerkarneval.de/",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 4–10 February 2027. Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
+   "lat": 50.938361,
+   "lng": 6.959974,
+   "precise": false,
+   "category": "culture",
+   "topics": [
+    "carnival"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://www.koelnerkarneval.de/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.koeln.de/karneval/rosenmontagszug-koeln/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://www.stadt-koeln.de/artikel/08212/index.html",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "festival",
+   "rank": 2,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
+   "lineup_url": null,
+   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
+   "attendance_source_url": null,
+   "price_checked_at": null,
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Köln, Nordrhein-Westfalen, Deutschland (query: Cologne, Germany).",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-31",
+   "id": "cologne-carnival-2027",
+   "also_categories": [],
+   "price_eur_min": null,
+   "price_eur_max": null,
+   "has_price": false,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/koelnerkarneval.de",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.koelnerkarneval.de/",
+     "accessed_at": "2026-11-24T14:42:07+01:00"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@koelner_karneval",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.koelnerkarneval.de/",
+     "accessed_at": "2026-11-24T14:42:07+01:00"
+    },
+    {
+     "platform": "whatsapp",
+     "url": "https://whatsapp.com/channel/0029VaiqYA2JUM2SJamUHa0c",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.koelnerkarneval.de/",
+     "accessed_at": "2026-11-24T14:42:07+01:00"
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/koelner_karneval",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.koelnerkarneval.de/",
+     "accessed_at": "2026-11-24T14:42:07+01:00"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/user/koelnerkarnevalde",
+     "verified_via": "official_site_checked",
+     "source_url": "https://www.koelnerkarneval.de/",
+     "accessed_at": "2026-11-24T14:42:07+01:00"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-digital-government-africa-summit-2027",
    "slug": "digital-government-africa-summit-2027",
    "name": "Digital Government Africa Summit 2027 (DGA 2027)",
@@ -58227,115 +58341,6 @@ window.ATLASDATA={
      "verified_via": "official_site_checked",
      "source_url": "https://www.ciscolive.com/emea.html",
      "accessed_at": "2026-11-24T13:27:00+01:00"
-    }
-   ]
-  },
-  {
-   "event_id": "GCE-cologne-carnival-2027",
-   "slug": "cologne-carnival-2027",
-   "name": "Cologne Carnival 2027",
-   "website_url": "https://www.koelnerkarneval.de/",
-   "start_date": "2027-02-08",
-   "end_date": "2027-02-08",
-   "city": "Cologne",
-   "country": "Germany",
-   "region": "europe",
-   "venue": null,
-   "industry": "Culture",
-   "format": "In-person",
-   "organizer": "Festkomitee Kölner Karneval",
-   "expected_attendance": null,
-   "ticket_price_min": null,
-   "ticket_price_max": null,
-   "currency": null,
-   "ticket_price_text": null,
-   "ticket_url": null,
-   "price_source_url": null,
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://www.koelnerkarneval.de/",
-   "last_scraped_at": "2026-11-24T02:30:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank. Dates are local to the host city (Central European Time, UTC+1 / UTC+2 in summer).",
-   "lat": 50.938361,
-   "lng": 6.959974,
-   "precise": false,
-   "category": "culture",
-   "topics": [
-    "carnival"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://www.koelnerkarneval.de/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://www.koeln.de/karneval/rosenmontagszug-koeln/",
-     "field": "official"
-    },
-    {
-     "label": "Official city",
-     "url": "https://www.stadt-koeln.de/artikel/08212/index.html",
-     "field": "official city"
-    }
-   ],
-   "status": "upcoming",
-   "kind": "festival",
-   "rank": 2,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
-   "lineup_url": null,
-   "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
-   "attendance_source_url": null,
-   "price_checked_at": null,
-   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Köln, Nordrhein-Westfalen, Deutschland (query: Cologne, Germany).",
-   "source_accessed_at": "2026-11-24T02:30:00+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "cologne-carnival-2027",
-   "also_categories": [],
-   "price_eur_min": null,
-   "price_eur_max": null,
-   "has_price": false,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/koelnerkarneval.de",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.koelnerkarneval.de/",
-     "accessed_at": "2026-11-24T14:42:07+01:00"
-    },
-    {
-     "platform": "tiktok",
-     "url": "https://www.tiktok.com/@koelner_karneval",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.koelnerkarneval.de/",
-     "accessed_at": "2026-11-24T14:42:07+01:00"
-    },
-    {
-     "platform": "whatsapp",
-     "url": "https://whatsapp.com/channel/0029VaiqYA2JUM2SJamUHa0c",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.koelnerkarneval.de/",
-     "accessed_at": "2026-11-24T14:42:07+01:00"
-    },
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/koelner_karneval",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.koelnerkarneval.de/",
-     "accessed_at": "2026-11-24T14:42:07+01:00"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/user/koelnerkarnevalde",
-     "verified_via": "official_site_checked",
-     "source_url": "https://www.koelnerkarneval.de/",
-     "accessed_at": "2026-11-24T14:42:07+01:00"
     }
    ]
   },
@@ -129517,10 +129522,10 @@ window.ATLASDATA={
    "format": "In-person",
    "organizer": "BTC Prague",
    "expected_attendance": null,
-   "ticket_price_min": 49.0,
-   "ticket_price_max": 1390.0,
+   "ticket_price_min": 53.0,
+   "ticket_price_max": 1490.0,
    "currency": "EUR",
-   "ticket_price_text": "Official homepage ticket offers visible on 23 Nov 2026 include €49, €239, €329 and €1,390. Full tier names were not all labelled clearly in the extracted text; use the official ticket page to confirm the current wave.",
+   "ticket_price_text": "Official BTC Prague page, 31 Dec 2026: Bitcoin Expo (Fri–Sat) €53; 2-day All Access €249; 3-day All Access €339; VIP Pass (Thu–Sat) €1,490.",
    "ticket_url": "https://btcprague.com/",
    "price_source_url": "https://btcprague.com/",
    "sponsor_page_url": null,
@@ -129611,15 +129616,15 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'medium' (10,000-30,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": "2026-11-23",
+   "price_checked_at": "2026-12-31",
    "geo_note": "Official site says the venue will be announced soon; pin is city-level Prague. Geocoded via OpenStreetMap Nominatim on 2026-11-23: Praha, Česko (query: Prague, Czech Republic).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "btc-prague-2027",
    "also_categories": [],
-   "price_eur_min": 49.0,
-   "price_eur_max": 1390.0,
+   "price_eur_min": 53.0,
+   "price_eur_max": 1490.0,
    "has_price": true,
    "photoCredit": null,
    "socials": [
@@ -137493,8 +137498,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://b2b.wien.info/en/traveltrade-salestools/planning-tips/event-highlights-2027-1138854",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 dates confirmed on 31 Dec 2026: https://b2b.wien.info/en/traveltrade-salestools/planning-tips/event-highlights-2027-1138854.",
+   "last_scraped_at": "2026-11-24T04:00:00+01:00",
+   "notes": "Official dates: 14 May–20 June 2027.",
    "lat": 48.2083537,
    "lng": 16.3725042,
    "precise": false,
@@ -137526,12 +137531,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 18,
+   "ranking_basis": "estimate",
+   "size_estimate": "medium",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'medium' (10,000-30,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Wien, Österreich (query: Vienna, Austria).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "wiener-festwochen-2027",
@@ -137540,9 +137548,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 18,
-   "ranking_basis": "estimate",
-   "size_estimate": "medium",
    "socials": [
     {
      "platform": "instagram",
@@ -140897,7 +140902,7 @@ window.ATLASDATA={
    "currency": "EUR",
    "ticket_price_text": "Official tickets page: early bird €160 (VAT included) until 15 Feb 2027, then regular €240 (VAT included); student tickets €80 (VAT included).",
    "ticket_url": "https://jprime.dev/tickets",
-   "price_source_url": "https://jprime.dev/tickets",
+   "price_source_url": "https://jprime.io/tickets",
    "sponsor_page_url": null,
    "sponsorship_prospectus_url": null,
    "year": 2027,
@@ -140952,6 +140957,11 @@ window.ATLASDATA={
     },
     {
      "label": "Official",
+     "url": "https://jprime.io/tickets",
+     "field": "official"
+    },
+    {
+     "label": "Official",
      "url": "https://jprime.io/",
      "field": "official"
     }
@@ -140964,11 +140974,11 @@ window.ATLASDATA={
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'small' (under 10,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
-   "price_checked_at": "2026-11-24",
+   "price_checked_at": "2026-12-31",
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-24: София Тех Парк, Sofia, Mladost District, Stolichna, Sofia-City, 1787, Bulgaria (query: Sofia Tech Park, Sofia, Bulgaria). Official location: Tsarigradsko Shosse 111B, Sofia Tech Park.",
    "source_accessed_at": "2026-11-24T05:50:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "jprime-2027",
    "also_categories": [],
    "price_eur_min": 80.0,
@@ -156368,8 +156378,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.hollandfestival.nl/en",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 dates were not clearly published on the official pages fetched on 23 Nov 2026. Included with status dates TBA; dates left blank.",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 3–27 June 2027.",
    "lat": 52.3730796,
    "lng": 4.8924534,
    "precise": false,
@@ -156392,23 +156402,23 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 29,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-10",
+   "last_verified_at": "2026-12-31",
    "id": "holland-festival-2027",
    "also_categories": [],
    "price_eur_min": null,
    "price_eur_max": null,
    "has_price": false,
-   "photoCredit": null,
-   "rank": 29,
-   "ranking_basis": "estimate",
-   "size_estimate": "large"
+   "photoCredit": null
   },
   {
    "event_id": "GCE-meremess-2027",
@@ -184316,7 +184326,7 @@ window.ATLASDATA={
    "year": 2027,
    "source_url": "https://www.jazz.dk/en/copenhagen-jazz-festival/",
    "last_scraped_at": "2026-11-24T04:00:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
+   "notes": "Official dates: 2–11 July 2027.",
    "lat": 55.6867243,
    "lng": 12.5700724,
    "precise": false,
@@ -184376,7 +184386,7 @@ window.ATLASDATA={
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: København, Københavns Kommune, Region Hovedstaden, 1357, Danmark (query: Copenhagen, Denmark).",
    "source_accessed_at": "2026-11-24T04:00:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-11-24",
+   "last_verified_at": "2026-12-31",
    "id": "copenhagen-jazz-2027",
    "also_categories": [],
    "price_eur_min": null,
@@ -188013,8 +188023,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.sanfermin.com/en/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Spain official tourism: Fiestas de San Fermín 6-14 July 2027; Pamplona city lists 6-9 and 12-14 July as local fiesta days.",
+   "last_scraped_at": "2026-11-24T03:15:00+01:00",
+   "notes": "Official dates: 6–14 July 2027.",
    "lat": 42.815686,
    "lng": -1.6522353,
    "precise": false,
@@ -188040,9 +188050,9 @@ window.ATLASDATA={
      "field": "official"
     },
     {
-     "label": "Official tourism",
+     "label": "Official",
      "url": "https://www.spain.info/es/agenda/fiestas-san-fermin/",
-     "field": "official tourism"
+     "field": "official"
     },
     {
      "label": "Official city",
@@ -188052,12 +188062,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 16,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Pamplona / Iruña, Iruñerria, Navarra, Navarra / Nafarroa, España (query: Pamplona, Spain).",
-   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "source_accessed_at": "2026-11-24T03:15:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "san-fermin-2027",
@@ -188066,9 +188079,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": "Photo: San Fermin Pamplona Navarra / Wikimedia Commons / CC0",
-   "rank": 16,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "socials": [
     {
      "platform": "youtube",
@@ -198258,8 +198268,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.zwartecross.nl/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official FAQ: Zwarte Cross 15-16-17-18 July 2027.",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 15–18 July 2027.",
    "lat": 51.9890577,
    "lng": 6.5716944,
    "precise": false,
@@ -198333,12 +198343,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 9,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Lichtenvoorde, Oost Gelre, Gelderland, Nederland (query: Lichtenvoorde, Netherlands).",
-   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "zwarte-cross-2027",
@@ -198347,9 +198360,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 9,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "socials": [
     {
      "platform": "facebook",
@@ -205429,8 +205439,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.dekmantelfestival.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official FAQ: Dekmantel Festival unfolds 28 July - 1 August 2027 at various locations in Amsterdam; Amsterdamse Bos is Friday-Sunday 30 July - 1 August.",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 28 July–1 August 2027.",
    "lat": 52.3115707,
    "lng": 4.8283374,
    "precise": true,
@@ -205463,12 +205473,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 28,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Amsterdamse Bos, Amstelveen, Noord-Holland, Nederland (query: Amsterdamse Bos, Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "dekmantel-2027",
@@ -205477,9 +205490,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 28,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
    "socials": [
     {
      "platform": "instagram",
@@ -207550,8 +207560,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.festival-interceltique.bzh/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official programme page: 56th edition, 30 July - 8 August 2027 (theme: Les femmes des pays celtes).",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 30 July–8 August 2027.",
    "lat": 47.7477336,
    "lng": -3.3660907,
    "precise": true,
@@ -207593,12 +207603,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 16,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: Lorient, Morbihan, Bretagne, France métropolitaine, 56100, France (query: Lorient, France).",
-   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "festival-interceltique-2027",
@@ -207607,9 +207620,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 16,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "socials": [
     {
      "platform": "youtube",
@@ -209845,8 +209855,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.monegrosfestival.com/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 calendar dates were not clearly published on the official pages fetched on 23 Nov 2026. Included as the next edition with status dates TBA; dates left blank (never guessed).",
+   "last_scraped_at": "2026-11-24T03:15:00+01:00",
+   "notes": "Official dates: 31 July–1 August 2027.",
    "lat": 41.4762813,
    "lng": 0.2035917,
    "precise": false,
@@ -209864,29 +209874,34 @@ window.ATLASDATA={
     },
     {
      "label": "Official",
+     "url": "https://monegrosfestival.com/en/terms-and-conditions?slug=terms-and-conditions",
+     "field": "official"
+    },
+    {
+     "label": "Official",
      "url": "https://monegrosfestival.com/en/faqs",
      "field": "official"
     }
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 35,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Fraga, Bajo Cinca / Baix Cinca, Huesca, Aragón, 22520, España (query: Fraga, Spain).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "source_accessed_at": "2026-11-24T03:15:00+01:00",
    "x_handle": null,
-   "last_verified_at": "2026-12-10",
+   "last_verified_at": "2026-12-31",
    "id": "monegros-2027",
    "also_categories": [],
    "price_eur_min": null,
    "price_eur_max": null,
    "has_price": false,
-   "photoCredit": null,
-   "rank": 35,
-   "ranking_basis": "estimate",
-   "size_estimate": "large"
+   "photoCredit": null
   },
   {
    "event_id": "GCE-national-eisteddfod-2027",
@@ -239450,8 +239465,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.sansebastianfestival.com/es",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official 2027 dates confirmed on 31 Dec 2026: https://www.sansebastianfestival.com/es.",
+   "last_scraped_at": "2026-11-24T03:15:00+01:00",
+   "notes": "Official dates: 17–25 September 2027.",
    "lat": 43.3224219,
    "lng": -1.9838889,
    "precise": false,
@@ -239474,12 +239489,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 37,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Donostia / San Sebastián, Gipuzkoa, Euskadi, España (query: San Sebastián, Spain).",
-   "source_accessed_at": "2026-11-23T18:45:00+01:00",
+   "source_accessed_at": "2026-11-24T03:15:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "san-sebastian-film-2027",
@@ -239488,9 +239506,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 37,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
    "socials": [
     {
      "platform": "tiktok",
@@ -258971,8 +258986,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.amsterdam-dance-event.nl/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official ADE news 26 Oct 2026: ADE 2027 takes place 20-24 October 2027.",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 20–24 October 2027.",
    "lat": 52.3730796,
    "lng": 4.8924534,
    "precise": false,
@@ -259002,12 +259017,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 8,
+   "ranking_basis": "estimate",
+   "size_estimate": "very large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'very large' (100,000+ attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "ade-2027",
@@ -259016,9 +259034,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 8,
-   "ranking_basis": "estimate",
-   "size_estimate": "very large",
    "socials": [
     {
      "platform": "facebook",
@@ -267661,125 +267676,6 @@ window.ATLASDATA={
    ]
   },
   {
-   "event_id": "GCE-sigma-europe-2027",
-   "slug": "sigma-europe-2027",
-   "name": "SiGMA Europe 2027",
-   "website_url": "https://sigma.world/summits/europe/",
-   "start_date": "2027-11-03",
-   "end_date": "2027-11-05",
-   "city": "Ta' Qali",
-   "country": "Malta",
-   "region": "europe",
-   "venue": "Malta Fairs and Conventions Centre (MFCC), Millennium Stand, National Stadium, Ta' Qali ATD 4000",
-   "industry": "iGaming conference and expo",
-   "format": "In-person",
-   "organizer": "SiGMA Group",
-   "expected_attendance": null,
-   "ticket_price_min": 294.0,
-   "ticket_price_max": 419.0,
-   "currency": "EUR",
-   "ticket_price_text": "Official Standard ticket (EUR): sale price €294, door price €419. Other ticket types (including Platinum) are offered; a second priced tier was not extracted from the ticket page.",
-   "ticket_url": "https://tickets.sigma.world/sigma-euro-med-2027/",
-   "price_source_url": "https://tickets.sigma.world/sigma-euro-med-2027/",
-   "sponsor_page_url": null,
-   "sponsorship_prospectus_url": null,
-   "year": 2027,
-   "source_url": "https://tickets.sigma.world/sigma-euro-med-2027/",
-   "last_scraped_at": "2026-11-24T10:47:37+01:00",
-   "notes": "Dates are local to the host city. Official SiGMA Europe ticket page (re-fetched 24 Nov 2026): 3–5 November 2027 at the Malta Fairs and Conventions Centre (MFCC), Millennium Stand, National Stadium, Ta' Qali ATD 4000. Official Global Tour lists the same stop as 1–5 November 2027; the event-specific ticket page still prints '03-05 November 2027' and those ticket-page dates are stored, with the tour-page 1–5 window noted as unresolved (it may include arrival or adjacent days). Official Europe page: daily opening hours have shifted to 10:00; a closing time was not stated. Official Standard ticket prices: sale €294, door €419 (other paid tiers exist; Platinum perks are described but no second price was extracted). Unlabelled '12,000 delegates' / '12K Delegates' marketing was not stored. Expo, conference, awards and side events ('Malta Week'). Same venue period as aibc-malta-2027 (3–5 May 2027, already in the published Atlas), different event. Conference + expo ('both'): category tech, also_categories expo (updated from the earlier staged category expo-only).",
-   "lat": 35.8956127,
-   "lng": 14.4170402,
-   "precise": true,
-   "category": "tech",
-   "topics": [
-    "igaming",
-    "gaming",
-    "affiliates",
-    "payments"
-   ],
-   "photos": [],
-   "sources": [
-    {
-     "label": "Official",
-     "url": "https://tickets.sigma.world/sigma-euro-med-2027/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://sigma.world/summits/europe/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://sigma.world/summits/",
-     "field": "official"
-    },
-    {
-     "label": "Official",
-     "url": "https://sigmaworld.zendesk.com/hc/en-us/articles/51497214898321-SiGMA-Europe-Event-Information",
-     "field": "official"
-    }
-   ],
-   "status": "upcoming",
-   "kind": "conference",
-   "rank": null,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
-   "lineup_url": null,
-   "attendance_note": null,
-   "attendance_source_url": null,
-   "price_checked_at": "2026-11-24",
-   "geo_note": "Reused the OpenStreetMap Nominatim pin already used in the Atlas for MFCC (muzika-muzika-2027) and in the existing staged sigma-europe-2027 record.",
-   "also_categories": [
-    "expo"
-   ],
-   "source_accessed_at": "2026-11-24T10:47:37+01:00",
-   "x_handle": null,
-   "last_verified_at": "2026-11-24",
-   "id": "sigma-europe-2027",
-   "price_eur_min": 294.0,
-   "price_eur_max": 419.0,
-   "has_price": true,
-   "photoCredit": null,
-   "socials": [
-    {
-     "platform": "instagram",
-     "url": "https://www.instagram.com/sigma.world",
-     "verified_via": "linked from official site (browser pass)",
-     "source_url": "https://sigma.world/summits/europe/",
-     "accessed_at": "2026-11-24"
-    },
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/sigmaworld.official",
-     "verified_via": "linked from official site (browser pass)",
-     "source_url": "https://sigma.world/summits/europe/",
-     "accessed_at": "2026-11-24"
-    },
-    {
-     "platform": "linkedin",
-     "url": "https://www.linkedin.com/company/sigma-world",
-     "verified_via": "linked from official site (browser pass)",
-     "source_url": "https://sigma.world/summits/europe/",
-     "accessed_at": "2026-11-24"
-    },
-    {
-     "platform": "x",
-     "url": "https://x.com/SiGMAworld_",
-     "verified_via": "linked from official site (browser pass)",
-     "source_url": "https://sigma.world/summits/europe/",
-     "accessed_at": "2026-11-24"
-    },
-    {
-     "platform": "youtube",
-     "url": "https://www.youtube.com/@sigmaworld.official",
-     "verified_via": "linked from official site (browser pass)",
-     "source_url": "https://sigma.world/summits/europe/",
-     "accessed_at": "2026-11-24"
-    }
-   ]
-  },
-  {
    "event_id": "GCE-art-x-lagos-2027",
    "slug": "art-x-lagos-2027",
    "name": "ART X Lagos 2027",
@@ -269744,6 +269640,125 @@ window.ATLASDATA={
    ]
   },
   {
+   "event_id": "GCE-sigma-europe-2027",
+   "slug": "sigma-europe-2027",
+   "name": "SiGMA Europe 2027",
+   "website_url": "https://sigma.world/summits/europe/",
+   "start_date": "2027-11-08",
+   "end_date": "2027-11-10",
+   "city": "St. Julian's",
+   "country": "Malta",
+   "region": "europe",
+   "venue": "Intercontinental Arena Conference Centre (Malta Fairs and Convention Centre), St. Julian's",
+   "industry": "iGaming conference and expo",
+   "format": "In-person",
+   "organizer": "SiGMA Group",
+   "expected_attendance": null,
+   "ticket_price_min": 307.0,
+   "ticket_price_max": 860.0,
+   "currency": "EUR",
+   "ticket_price_text": "Official SiGMA Europe 2027 ticket page, 31 Dec 2026: Standard €307 (door €419); Premium €458 (door €599); Platinum €860 (door €1,099). Casino operators can register for a complimentary Standard Operator Pass.",
+   "ticket_url": "https://tickets.sigma.world/sigma-euro-med-2027/",
+   "price_source_url": "https://tickets.sigma.world/sigma-euro-med-2027/",
+   "sponsor_page_url": null,
+   "sponsorship_prospectus_url": null,
+   "year": 2027,
+   "source_url": "https://tickets.sigma.world/sigma-euro-med-2027/",
+   "last_scraped_at": "2026-11-24T10:47:37+01:00",
+   "notes": "Official SiGMA event information: 8–10 November 2027 at the Intercontinental Arena Conference Centre (Malta Fairs and Convention Centre), St. Julian's. Dates are local to the host city. Expo, conference, awards and side events.",
+   "lat": 35.9235418,
+   "lng": 14.488087,
+   "precise": true,
+   "category": "tech",
+   "topics": [
+    "igaming",
+    "gaming",
+    "affiliates",
+    "payments"
+   ],
+   "photos": [],
+   "sources": [
+    {
+     "label": "Official",
+     "url": "https://tickets.sigma.world/sigma-euro-med-2027/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://sigma.world/summits/europe/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://sigma.world/summits/",
+     "field": "official"
+    },
+    {
+     "label": "Official",
+     "url": "https://sigmaworld.zendesk.com/hc/en-us/articles/51497214898321-SiGMA-Europe-Event-Information",
+     "field": "official"
+    }
+   ],
+   "status": "upcoming",
+   "kind": "conference",
+   "rank": null,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
+   "lineup_url": null,
+   "attendance_note": null,
+   "attendance_source_url": null,
+   "price_checked_at": "2026-12-31",
+   "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-12-07: InterContinental, Triq San Ġorġ, San Ġiljan, Reġjun Lvant, STJ 3310, Malta (query: InterContinental Malta; the Arena Conference Centre is part of that complex).",
+   "also_categories": [
+    "expo"
+   ],
+   "source_accessed_at": "2026-11-24T10:47:37+01:00",
+   "x_handle": null,
+   "last_verified_at": "2026-12-31",
+   "id": "sigma-europe-2027",
+   "price_eur_min": 307.0,
+   "price_eur_max": 860.0,
+   "has_price": true,
+   "photoCredit": null,
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/sigma.world",
+     "verified_via": "linked from official site (browser pass)",
+     "source_url": "https://sigma.world/summits/europe/",
+     "accessed_at": "2026-11-24"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/sigmaworld.official",
+     "verified_via": "linked from official site (browser pass)",
+     "source_url": "https://sigma.world/summits/europe/",
+     "accessed_at": "2026-11-24"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/sigma-world",
+     "verified_via": "linked from official site (browser pass)",
+     "source_url": "https://sigma.world/summits/europe/",
+     "accessed_at": "2026-11-24"
+    },
+    {
+     "platform": "x",
+     "url": "https://x.com/SiGMAworld_",
+     "verified_via": "linked from official site (browser pass)",
+     "source_url": "https://sigma.world/summits/europe/",
+     "accessed_at": "2026-11-24"
+    },
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/@sigmaworld.official",
+     "verified_via": "linked from official site (browser pass)",
+     "source_url": "https://sigma.world/summits/europe/",
+     "accessed_at": "2026-11-24"
+    }
+   ]
+  },
+  {
    "event_id": "GCE-web-summit-2027",
    "slug": "web-summit-2027",
    "name": "Web Summit 2027 (Lisbon)",
@@ -271155,8 +271170,8 @@ window.ATLASDATA={
    "sponsorship_prospectus_url": null,
    "year": 2027,
    "source_url": "https://www.idfa.nl/en/",
-   "last_scraped_at": "2026-11-23T18:45:00+01:00",
-   "notes": "Official IDFA festival site: November 11-21, 2027.",
+   "last_scraped_at": "2026-11-24T02:30:00+01:00",
+   "notes": "Official dates: 11–21 November 2027.",
    "lat": 52.3730796,
    "lng": 4.8924534,
    "precise": false,
@@ -271229,12 +271244,15 @@ window.ATLASDATA={
    ],
    "status": "upcoming",
    "kind": "festival",
+   "rank": 30,
+   "ranking_basis": "estimate",
+   "size_estimate": "large",
    "lineup_url": null,
    "attendance_note": "No organiser attendance figure found on the official pages fetched 24 Nov 2026. Ranked by our estimated size tier 'large' (30,000-100,000 attendees/visits), a judgement from format, venue and scale, not an official number.",
    "attendance_source_url": null,
    "price_checked_at": null,
    "geo_note": "Geocoded via OpenStreetMap Nominatim on 2026-11-23: Amsterdam, Noord-Holland, Nederland (query: Amsterdam, Netherlands).",
-   "source_accessed_at": "2026-12-07T09:30:00+01:00",
+   "source_accessed_at": "2026-11-24T02:30:00+01:00",
    "x_handle": null,
    "last_verified_at": "2026-12-31",
    "id": "idfa-2027",
@@ -271243,9 +271261,6 @@ window.ATLASDATA={
    "price_eur_max": null,
    "has_price": false,
    "photoCredit": null,
-   "rank": 30,
-   "ranking_basis": "estimate",
-   "size_estimate": "large",
    "socials": [
     {
      "platform": "youtube",
